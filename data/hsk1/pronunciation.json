@@ -1,0 +1,411 @@
+{
+ "standard": "Pinyin (Hán ngữ phổ thông)",
+ "sources": [
+  {
+   "id": "ppt_70_bothu",
+   "title": "70 bộ thủ và ngữ âm (PowerPoint do người dùng cung cấp)"
+  }
+ ],
+ "source_note": "Phần ngữ âm trong PowerPoint (slide 70–132) được scan từ giáo trình 汉语教程 (Hán ngữ) Quyển 1 bài 1–5, KHÔNG phải từ 新HSK教程1. Kiến thức pinyin dùng chung được, nhưng từ vựng/bài đọc trong các slide này (ví dụ 邮局, 银行, 天安门, 取钱...) không thuộc phạm vi HSK 1 (3.0) và không được đưa vào ngân hàng từ vựng HSK 1.",
+ "initials": [
+  {
+   "symbol": "b",
+   "group": "môi",
+   "slide": 71
+  },
+  {
+   "symbol": "p",
+   "group": "môi",
+   "slide": 71
+  },
+  {
+   "symbol": "m",
+   "group": "môi",
+   "slide": 71
+  },
+  {
+   "symbol": "f",
+   "group": "môi",
+   "slide": 71
+  },
+  {
+   "symbol": "d",
+   "group": "đầu lưỡi giữa",
+   "slide": 71
+  },
+  {
+   "symbol": "t",
+   "group": "đầu lưỡi giữa",
+   "slide": 71
+  },
+  {
+   "symbol": "n",
+   "group": "đầu lưỡi giữa",
+   "slide": 71
+  },
+  {
+   "symbol": "l",
+   "group": "đầu lưỡi giữa",
+   "slide": 71
+  },
+  {
+   "symbol": "g",
+   "group": "cuống lưỡi",
+   "slide": 71
+  },
+  {
+   "symbol": "k",
+   "group": "cuống lưỡi",
+   "slide": 71
+  },
+  {
+   "symbol": "h",
+   "group": "cuống lưỡi",
+   "slide": 71
+  },
+  {
+   "symbol": "j",
+   "group": "mặt lưỡi",
+   "slide": 92
+  },
+  {
+   "symbol": "q",
+   "group": "mặt lưỡi",
+   "slide": 92
+  },
+  {
+   "symbol": "x",
+   "group": "mặt lưỡi",
+   "slide": 92
+  },
+  {
+   "symbol": "z",
+   "group": "đầu lưỡi trước",
+   "slide": 105
+  },
+  {
+   "symbol": "c",
+   "group": "đầu lưỡi trước",
+   "slide": 105
+  },
+  {
+   "symbol": "s",
+   "group": "đầu lưỡi trước",
+   "slide": 105
+  },
+  {
+   "symbol": "zh",
+   "group": "đầu lưỡi sau (uốn lưỡi)",
+   "slide": 123
+  },
+  {
+   "symbol": "ch",
+   "group": "đầu lưỡi sau (uốn lưỡi)",
+   "slide": 123
+  },
+  {
+   "symbol": "sh",
+   "group": "đầu lưỡi sau (uốn lưỡi)",
+   "slide": 123
+  },
+  {
+   "symbol": "r",
+   "group": "đầu lưỡi sau (uốn lưỡi)",
+   "slide": 123
+  }
+ ],
+ "finals": {
+  "don": [
+   "a",
+   "o",
+   "e",
+   "i",
+   "u",
+   "ü",
+   "-i[ɿ]",
+   "-i[ʅ]",
+   "er"
+  ],
+  "kep": [
+   "ai",
+   "ei",
+   "ao",
+   "ou",
+   "ia",
+   "ie",
+   "iao",
+   "iou(iu)",
+   "ua",
+   "uo",
+   "uai",
+   "uei(ui)",
+   "üe"
+  ],
+  "mui": [
+   "an",
+   "en",
+   "ang",
+   "eng",
+   "ong",
+   "ian",
+   "in",
+   "iang",
+   "ing",
+   "iong",
+   "uan",
+   "uen(un)",
+   "uang",
+   "ueng",
+   "üan",
+   "ün"
+  ],
+  "slides": [
+   71,
+   84,
+   92,
+   105,
+   123
+  ]
+ },
+ "tones": [
+  {
+   "tone": 1,
+   "contour": "55",
+   "mark": "ā",
+   "vi": "Thanh 1 – cao, bằng"
+  },
+  {
+   "tone": 2,
+   "contour": "35",
+   "mark": "á",
+   "vi": "Thanh 2 – lên"
+  },
+  {
+   "tone": 3,
+   "contour": "214",
+   "mark": "ǎ",
+   "vi": "Thanh 3 – xuống rồi lên"
+  },
+  {
+   "tone": 4,
+   "contour": "51",
+   "mark": "à",
+   "vi": "Thanh 4 – xuống mạnh"
+  },
+  {
+   "tone": 0,
+   "contour": "phụ thuộc âm tiết trước",
+   "mark": "(không dấu)",
+   "vi": "Thanh nhẹ – đọc nhẹ, ngắn, không đánh dấu"
+  }
+ ],
+ "rules": [
+  {
+   "id": "sandhi-33",
+   "name": "Biến điệu thanh 3 + thanh 3",
+   "rule": "Hai âm tiết thanh 3 đi liền nhau thì âm tiết thứ nhất đọc thành thanh 2 (viết vẫn giữ dấu thanh 3).",
+   "examples": [
+    "nǐ hǎo → ní hǎo",
+    "kěyǐ",
+    "yǔfǎ",
+    "fǔdǎo"
+   ],
+   "slides": [
+    76,
+    131
+   ]
+  },
+  {
+   "id": "half-3",
+   "name": "Nửa thanh 3",
+   "rule": "Thanh 3 đứng trước thanh 1, 2, 4 hoặc thanh nhẹ chỉ đọc nửa đầu (phần đi xuống).",
+   "examples": [
+    "hěn gāo",
+    "hěn máng",
+    "wǔfàn",
+    "hǎo ma"
+   ],
+   "slides": [
+    87
+   ]
+  },
+  {
+   "id": "neutral",
+   "name": "Thanh nhẹ",
+   "rule": "Một số âm tiết đọc nhẹ và ngắn, độ cao phụ thuộc thanh đứng trước; khi viết không đánh dấu.",
+   "examples": [
+    "māma",
+    "bái de",
+    "nǐmen",
+    "bàba"
+   ],
+   "slides": [
+    86
+   ]
+  },
+  {
+   "id": "bu",
+   "name": "Biến điệu của 不",
+   "rule": "不 vốn thanh 4; đứng trước âm tiết thanh 4 thì đọc thành thanh 2.",
+   "examples": [
+    "bú qù",
+    "bú xiè",
+    "bú yào",
+    "bú kàn"
+   ],
+   "slides": [
+    100
+   ]
+  },
+  {
+   "id": "yi",
+   "name": "Biến điệu của 一",
+   "rule": "一 đọc riêng, đếm số, đọc số hiệu giữ thanh 1; trước thanh 1/2/3 đọc thanh 4; trước thanh 4 đọc thanh 2.",
+   "examples": [
+    "yìbān",
+    "yì nián",
+    "yì běn",
+    "yí gè",
+    "yí jiàn"
+   ],
+   "slides": [
+    126
+   ]
+  },
+  {
+   "id": "u-umlaut-jqx",
+   "name": "ü sau j, q, x, y",
+   "rule": "ü, üe, üan, ün kết hợp với j, q, x thì bỏ hai chấm; đứng đầu âm tiết thì viết yu, yue, yuan, yun. Sau n, l vẫn viết ü (nǚ, lǜ).",
+   "examples": [
+    "ju",
+    "que",
+    "xuan",
+    "yue",
+    "nǚ"
+   ],
+   "slides": [
+    98,
+    99
+   ]
+  },
+  {
+   "id": "y-w",
+   "name": "Quy tắc viết y, w",
+   "rule": "Âm tiết bắt đầu bằng i viết thành y (ia→ya, in→yin...); bắt đầu bằng u viết thành w (ua→wa, uei→wei...).",
+   "examples": [
+    "ya",
+    "ye",
+    "you",
+    "yin",
+    "wa",
+    "wo",
+    "wei",
+    "wang"
+   ],
+   "slides": [
+    98,
+    114
+   ]
+  },
+  {
+   "id": "contract",
+   "name": "Rút gọn iou, uei, uen",
+   "rule": "Khi có thanh mẫu đứng trước: iou→iu, uei→ui, uen→un.",
+   "examples": [
+    "liù",
+    "duì",
+    "lùn"
+   ],
+   "slides": [
+    99,
+    111
+   ]
+  },
+  {
+   "id": "erhua",
+   "name": "er và vần cuốn lưỡi (儿化)",
+   "rule": "er kết hợp với vần khác tạo vần cuốn lưỡi; pinyin thêm r, chữ Hán thêm 儿.",
+   "examples": [
+    "huàr (画儿)",
+    "nǎr (哪儿)",
+    "wánr (玩儿)"
+   ],
+   "slides": [
+    112,
+    113
+   ]
+  },
+  {
+   "id": "apostrophe",
+   "name": "Dấu cách âm",
+   "rule": "Âm tiết bắt đầu bằng a, o, e đứng sau âm tiết khác mà dễ nhầm ranh giới thì dùng dấu cách âm (').",
+   "examples": [
+    "Tiān'ānmén",
+    "Xī'ān",
+    "nǚ'ér"
+   ],
+   "slides": [
+    115
+   ]
+  }
+ ],
+ "confusable_pairs": [
+  [
+   "b",
+   "p"
+  ],
+  [
+   "d",
+   "t"
+  ],
+  [
+   "g",
+   "k"
+  ],
+  [
+   "j",
+   "q"
+  ],
+  [
+   "z",
+   "c"
+  ],
+  [
+   "zh",
+   "ch"
+  ],
+  [
+   "z",
+   "zh"
+  ],
+  [
+   "c",
+   "ch"
+  ],
+  [
+   "s",
+   "sh"
+  ],
+  [
+   "an",
+   "ang"
+  ],
+  [
+   "en",
+   "eng"
+  ],
+  [
+   "in",
+   "ing"
+  ],
+  [
+   "ian",
+   "iang"
+  ]
+ ],
+ "audio": {
+  "syllables": "audio-cmn (giọng người bản ngữ, CC BY-SA) — xem manifest.audio",
+  "fallback": "Web Speech API (giọng đọc của trình duyệt)"
+ },
+ "review_status": "draft"
+}

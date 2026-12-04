@@ -1,0 +1,927 @@
+{
+ "level": 1,
+ "standard": "HSK 3.0",
+ "count": 40,
+ "items": [
+  {
+   "id": "hsk1-g01",
+   "lesson": 2,
+   "name_zh": "汉语的基本语序",
+   "name_en": "Basic Word Order in Chinese",
+   "name_vi": "Trật tự từ cơ bản: Chủ ngữ + Vị ngữ (+ Tân ngữ)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 2"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g02",
+   "lesson": 3,
+   "name_zh": "\"是\"字句",
+   "name_en": "\"是\" Sentence",
+   "name_vi": "Câu chữ 是",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 3"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g03",
+   "lesson": 3,
+   "name_zh": "结构助词\"的\"",
+   "name_en": "Structural Particle \"的\"",
+   "name_vi": "Trợ từ kết cấu 的",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 3"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g04",
+   "lesson": 3,
+   "name_zh": "用\"吗\"的是非问句",
+   "name_en": "Yes-No Question with \"吗\"",
+   "name_vi": "Câu hỏi có/không dùng 吗",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 3"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g05",
+   "lesson": 4,
+   "name_zh": "\"有\"字句(1)",
+   "name_en": "\"有\" Sentence (1)",
+   "name_vi": "Câu chữ 有 (1)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 4"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g06",
+   "lesson": 4,
+   "name_zh": "数字的表达",
+   "name_en": "Expression of Numbers",
+   "name_vi": "Cách nói số",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 4"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g07",
+   "lesson": 4,
+   "name_zh": "语气助词\"呢\"(1)",
+   "name_en": "Modal Particle \"呢\" (1)",
+   "name_vi": "Trợ từ ngữ khí 呢 (1)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 4"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g08",
+   "lesson": 4,
+   "name_zh": "名量词和[Num+M+(N)]结构",
+   "name_en": "Nominal Measure Words and [Num+M+(N)]",
+   "name_vi": "Lượng từ danh từ và cấu trúc Số + LT + (DT)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 4"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g09",
+   "lesson": 5,
+   "name_zh": "时间的表达(1)",
+   "name_en": "Expression of Time (1)",
+   "name_vi": "Cách nói thời gian (1)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 5"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g10",
+   "lesson": 5,
+   "name_zh": "名词谓语句",
+   "name_en": "Nominal-Predicate Sentences",
+   "name_vi": "Câu vị ngữ danh từ",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 5"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g11",
+   "lesson": 5,
+   "name_zh": "能愿动词\"会\"",
+   "name_en": "Modal Verb \"会\"",
+   "name_vi": "Động từ năng nguyện 会",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 5"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g12",
+   "lesson": 6,
+   "name_zh": "能愿动词\"想\"",
+   "name_en": "Modal Verb \"想\"",
+   "name_vi": "Động từ năng nguyện 想",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 6"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g13",
+   "lesson": 6,
+   "name_zh": "连动句(1)",
+   "name_en": "Serial Verb Sentences (1)",
+   "name_vi": "Câu liên động (1)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 6"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g14",
+   "lesson": 6,
+   "name_zh": "疑问代词\"怎么\"",
+   "name_en": "Interrogative Pronoun \"怎么\"",
+   "name_vi": "Đại từ nghi vấn 怎么",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 6"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g15",
+   "lesson": 7,
+   "name_zh": "时间的表达(2)",
+   "name_en": "Expression of Time (2)",
+   "name_vi": "Cách nói thời gian (2)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 7"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g16",
+   "lesson": 7,
+   "name_zh": "语气助词\"吧\"(1)",
+   "name_en": "Modal Particle \"吧\" (1)",
+   "name_vi": "Trợ từ ngữ khí 吧 (1)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 7"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g17",
+   "lesson": 7,
+   "name_zh": "副词、时间词语作状语的位置",
+   "name_en": "Position of Adverbs and Time Expressions as Adverbials",
+   "name_vi": "Vị trí của phó từ và từ chỉ thời gian làm trạng ngữ",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 7"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g18",
+   "lesson": 7,
+   "name_zh": "语气助词\"呢\"(2)",
+   "name_en": "Modal Particle \"呢\" (2)",
+   "name_vi": "Trợ từ ngữ khí 呢 (2)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 7"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g19",
+   "lesson": 8,
+   "name_zh": "方位词",
+   "name_en": "Positional Words",
+   "name_vi": "Phương vị từ",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 8"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g20",
+   "lesson": 8,
+   "name_zh": "介词\"在\"",
+   "name_en": "Preposition \"在\"",
+   "name_vi": "Giới từ 在",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 8"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g21",
+   "lesson": 8,
+   "name_zh": "能愿动词\"能\"",
+   "name_en": "Modal Verb \"能\"",
+   "name_vi": "Động từ năng nguyện 能",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 8"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g22",
+   "lesson": 9,
+   "name_zh": "存现句(1)",
+   "name_en": "Existential Sentences (1)",
+   "name_vi": "Câu tồn hiện (1)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 9"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g23",
+   "lesson": 9,
+   "name_zh": "时间词语和处所词语同时作状语的顺序",
+   "name_en": "Sequence of Time and Location Expressions as Adverbials",
+   "name_vi": "Thứ tự khi từ chỉ thời gian và nơi chốn cùng làm trạng ngữ",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 9"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g24",
+   "lesson": 9,
+   "name_zh": "表示序数的\"第\"",
+   "name_en": "\"第\" Indicating Ordinal Numbers",
+   "name_vi": "第 chỉ số thứ tự",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 9"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g25",
+   "lesson": 10,
+   "name_zh": "钱数的表达",
+   "name_en": "Expression of Amount of Money",
+   "name_vi": "Cách nói số tiền",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 10"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g26",
+   "lesson": 10,
+   "name_zh": "形容词谓语句",
+   "name_en": "Adjectival-Predicate Sentences",
+   "name_vi": "Câu vị ngữ hình dung từ",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 10"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g27",
+   "lesson": 10,
+   "name_zh": "疑问代词\"怎么样\"",
+   "name_en": "Interrogative Pronoun \"怎么样\"",
+   "name_vi": "Đại từ nghi vấn 怎么样",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 10"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g28",
+   "lesson": 11,
+   "name_zh": "正反问",
+   "name_en": "Affirmative-Negative Questions",
+   "name_vi": "Câu hỏi chính phản",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 11"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g29",
+   "lesson": 11,
+   "name_zh": "时间副词\"在/正在\"",
+   "name_en": "Temporal Adverbs \"在/正在\"",
+   "name_vi": "Phó từ thời gian 在/正在",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 11"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g30",
+   "lesson": 11,
+   "name_zh": "能愿动词\"要\"",
+   "name_en": "Modal Verb \"要\"",
+   "name_vi": "Động từ năng nguyện 要",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 11"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g31",
+   "lesson": 12,
+   "name_zh": "非主谓句",
+   "name_en": "Non-Subject-Predicate Sentences",
+   "name_vi": "Câu không chủ vị",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 12"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g32",
+   "lesson": 12,
+   "name_zh": "语气助词\"了\"(1)",
+   "name_en": "Modal Particle \"了\" (1)",
+   "name_vi": "Trợ từ ngữ khí 了 (1)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 12"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g33",
+   "lesson": 12,
+   "name_zh": "\"太……了\"格式",
+   "name_en": "\"太……了\" Pattern",
+   "name_vi": "Cấu trúc 太……了",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 12"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g34",
+   "lesson": 13,
+   "name_zh": "能愿动词\"可以\"",
+   "name_en": "Modal Verb \"可以\"",
+   "name_vi": "Động từ năng nguyện 可以",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 13"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g35",
+   "lesson": 13,
+   "name_zh": "\"动词+一下\"结构",
+   "name_en": "\"Verb+一下\" Structure",
+   "name_vi": "Cấu trúc Động từ + 一下",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 13"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g36",
+   "lesson": 13,
+   "name_zh": "双宾语句(1)",
+   "name_en": "Double-Object Sentences (1)",
+   "name_vi": "Câu hai tân ngữ (1)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 13"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g37",
+   "lesson": 14,
+   "name_zh": "动态助词\"了\"(2)",
+   "name_en": "Aspect Particle \"了\" (2)",
+   "name_vi": "Trợ từ động thái 了 (2)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 14"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g38",
+   "lesson": 14,
+   "name_zh": "离合词(1)",
+   "name_en": "Separable Words (1)",
+   "name_vi": "Từ ly hợp (1)",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 14"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g39",
+   "lesson": 14,
+   "name_zh": "范围副词\"都\"",
+   "name_en": "Scope Adverb \"都\"",
+   "name_vi": "Phó từ phạm vi 都",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 14"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  },
+  {
+   "id": "hsk1-g40",
+   "lesson": 15,
+   "name_zh": "并列复句\"……，还/也……\"",
+   "name_en": "Coordinate Compound Sentence \"……，还/也……\"",
+   "name_vi": "Câu phức đẳng lập ……，还/也……",
+   "formula": null,
+   "meaning": null,
+   "usage": null,
+   "position": null,
+   "examples": [],
+   "common_mistakes": [],
+   "exercise_ids": [],
+   "source": {
+    "book": "xhsk1_2025",
+    "where": "目录 + 小语讲堂 bài 15"
+   },
+   "verified": {
+    "name": true,
+    "content": false
+   },
+   "review_status": "scope_only"
+  }
+ ]
+}

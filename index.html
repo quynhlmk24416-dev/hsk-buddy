@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#FFFCF8">
+  <title>HSK Buddy · Học tiếng Trung thật dễ dàng!</title>
+  <link rel="icon" href="assets/images/favicon-32.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700&display=swap">
+  <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+  <header data-site-header></header>
+
+  <main class="container">
+    <!-- Hero banner -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-text">
+        <span class="hero-eyebrow" id="greeting">Chào bạn!</span>
+        <h1 id="hero-title">Cùng <span class="accent">HSK Buddy</span><br>chinh phục tiếng Trung!</h1>
+        <p class="hero-sub"><span>Học thông minh</span><span>Ôn hiệu quả</span><span>Tiến bộ mỗi ngày</span></p>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="pages/hsk1.html" id="cta-start">Bắt đầu học ngay <span data-icon="arrow-right"></span></a>
+          <a class="btn btn-secondary" href="#learn">Xem các phân hệ</a>
+        </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img class="deco blossom" src="assets/images/deco/blossom.svg" alt="">
+        <img class="deco cloud-l" src="assets/images/deco/cloud.svg" alt="">
+        <img class="deco cloud-r" src="assets/images/deco/cloud.svg" alt="">
+        <img class="mascot" src="assets/images/mascot/baozi-reading.png" alt="" width="340" height="336">
+      </div>
+    </section>
+
+    <!-- Tiến độ học tập -->
+    <section class="section" id="progress" aria-labelledby="h-progress">
+      <div class="section-head"><h2 id="h-progress"><span data-icon="chart-no-axes-combined"></span>Tiến độ của bạn</h2></div>
+      <div id="progress-body"><div class="skeleton" style="height:96px"></div></div>
+    </section>
+
+    <!-- Ôn tập hôm nay (chỉ hiện khi có dữ liệu) -->
+    <section class="section" id="review" aria-labelledby="h-review" hidden>
+      <div class="section-head"><h2 id="h-review"><span data-icon="calendar-days"></span>Ôn tập hôm nay</h2></div>
+      <div id="review-body"></div>
+    </section>
+
+    <!-- Chọn cấp độ -->
+    <section class="section" aria-labelledby="h-levels">
+      <div class="section-head"><h2 id="h-levels"><span data-icon="graduation-cap"></span>Chọn cấp độ HSK</h2><p>Chuẩn HSK 3.0</p></div>
+      <div id="levels" class="grid grid-3">
+        <div class="skeleton" style="height:158px"></div><div class="skeleton" style="height:158px"></div><div class="skeleton" style="height:158px"></div>
+      </div>
+    </section>
+
+    <!-- Khu vực học tập -->
+    <section class="section" id="learn" aria-labelledby="h-learn">
+      <div class="section-head"><h2 id="h-learn"><span data-icon="book-open"></span>Khu vực học tập · HSK 1</h2><p>Các phân hệ mở dần theo từng giai đoạn</p></div>
+      <div id="learn-grid" class="grid grid-4"></div>
+    </section>
+
+    <!-- Học gần đây -->
+    <section class="section" aria-labelledby="h-recent">
+      <div class="section-head"><h2 id="h-recent"><span data-icon="sparkles"></span>Học gần đây</h2></div>
+      <div id="recent"><div class="skeleton" style="height:70px"></div></div>
+    </section>
+
+    <!-- Dữ liệu -->
+    <section class="section" id="data" aria-labelledby="h-data">
+      <div class="section-head"><h2 id="h-data"><span data-icon="refresh-cw"></span>Dữ liệu học tập</h2></div>
+      <div class="card data-panel">
+        <dl id="data-info"><dt>Đang tải…</dt><dd></dd></dl>
+        <div>
+          <button class="btn btn-primary" id="btn-update" type="button"><span data-icon="refresh-cw"></span><span class="btn-update-label">Cập nhật dữ liệu</span></button>
+          <p class="muted" style="font-size:13.5px;margin:8px 0 0;max-width:32ch">Chỉ tải lại ngân hàng dữ liệu. Tiến độ học của bạn luôn được giữ nguyên.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer data-site-footer></footer>
+  <noscript><p class="container">HSK Buddy cần bật JavaScript.</p></noscript>
+  <script type="module" src="assets/js/pages/home.js"></script>
+</body>
+</html>

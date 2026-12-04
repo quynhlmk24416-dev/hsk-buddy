@@ -1,0 +1,118 @@
+{
+ "level": 1,
+ "standard": "HSK 3.0",
+ "source": {
+  "id": "xhsk1_2025",
+  "title": "新HSK教程 1 (New HSK Course 1, HSK 3.0)",
+  "publisher": "外语教学与研究出版社 (FLTRP)",
+  "year": 2025
+ },
+ "count": 15,
+ "items": [
+  {
+   "lesson": 1,
+   "title_zh": "AI小语，你好！",
+   "title_en": "Hello, AI Xiaoyu!",
+   "title_vi": "AI Tiểu Ngữ, xin chào!",
+   "book_page": 1
+  },
+  {
+   "lesson": 2,
+   "title_zh": "我叫李文",
+   "title_en": "My name is Li Wen",
+   "title_vi": "Tôi tên là Lý Văn",
+   "book_page": 5
+  },
+  {
+   "lesson": 3,
+   "title_zh": "我是中国人",
+   "title_en": "I'm Chinese",
+   "title_vi": "Tôi là người Trung Quốc",
+   "book_page": 10
+  },
+  {
+   "lesson": 4,
+   "title_zh": "我有两个孩子",
+   "title_en": "I have two children",
+   "title_vi": "Tôi có hai đứa con",
+   "book_page": 18
+  },
+  {
+   "lesson": 5,
+   "title_zh": "今天我休息",
+   "title_en": "I'm off today",
+   "title_vi": "Hôm nay tôi được nghỉ",
+   "book_page": 27
+  },
+  {
+   "lesson": 6,
+   "title_zh": "你的手机号是多少？",
+   "title_en": "What's your cell phone number?",
+   "title_vi": "Số điện thoại di động của bạn là bao nhiêu?",
+   "book_page": 35
+  },
+  {
+   "lesson": 7,
+   "title_zh": "我晚上六点半下班",
+   "title_en": "I'll finish work at 6:30 in the evening",
+   "title_vi": "Tôi tan làm lúc sáu rưỡi tối",
+   "book_page": 45
+  },
+  {
+   "lesson": 8,
+   "title_zh": "我爸爸也在医院工作",
+   "title_en": "My father also works at a hospital",
+   "title_vi": "Bố tôi cũng làm việc ở bệnh viện",
+   "book_page": 54
+  },
+  {
+   "lesson": 9,
+   "title_zh": "我明天上午在学校学习",
+   "title_en": "I'll be studying at school tomorrow morning",
+   "title_vi": "Sáng mai tôi học ở trường",
+   "book_page": 61
+  },
+  {
+   "lesson": 10,
+   "title_zh": "这儿的苹果真便宜！",
+   "title_en": "The apples here are really affordable!",
+   "title_vi": "Táo ở đây rẻ thật!",
+   "book_page": 70
+  },
+  {
+   "lesson": 11,
+   "title_zh": "我读大学呢",
+   "title_en": "I'm studying at university",
+   "title_vi": "Tôi đang học đại học",
+   "book_page": 78
+  },
+  {
+   "lesson": 12,
+   "title_zh": "昨天下雪了",
+   "title_en": "It snowed yesterday",
+   "title_vi": "Hôm qua tuyết rơi",
+   "book_page": 86
+  },
+  {
+   "lesson": 13,
+   "title_zh": "请给我一杯茶",
+   "title_en": "I'll have a cup of tea, please",
+   "title_vi": "Cho tôi một cốc trà",
+   "book_page": 95
+  },
+  {
+   "lesson": 14,
+   "title_zh": "我看了一个电影",
+   "title_en": "I watched a movie",
+   "title_vi": "Tôi đã xem một bộ phim",
+   "book_page": 103
+  },
+  {
+   "lesson": 15,
+   "title_zh": "大兴机场见！",
+   "title_en": "See you at Daxing Airport!",
+   "title_vi": "Hẹn gặp ở sân bay Đại Hưng!",
+   "book_page": 112
+  }
+ ]
+}

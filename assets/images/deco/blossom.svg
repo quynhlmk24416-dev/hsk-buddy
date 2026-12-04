@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 120">
+  <g fill="none" stroke="#8A5A44" stroke-width="4" stroke-linecap="round">
+    <path d="M158 4C120 18 92 40 62 70 46 86 30 98 10 108"/>
+    <path d="M104 34c4 14 2 26-6 36"/>
+    <path d="M70 62c-12-2-22 0-30 6"/>
+  </g>
+  <g id="f">
+    <g fill="#F9C9CC" stroke="#E97868" stroke-width="1.5">
+      <circle cx="0" cy="-8" r="7"/><circle cx="7.6" cy="-2.5" r="7"/><circle cx="4.7" cy="6.5" r="7"/><circle cx="-4.7" cy="6.5" r="7"/><circle cx="-7.6" cy="-2.5" r="7"/>
+    </g>
+    <circle r="3.5" fill="#E97868"/>
+  </g>
+  <use href="#f" transform="translate(120 20)"/>
+  <use href="#f" transform="translate(98 72) scale(.85)"/>
+  <use href="#f" transform="translate(40 70) scale(.9)"/>
+  <use href="#f" transform="translate(76 46) scale(.7)"/>
+  <use href="#f" transform="translate(146 40) scale(.6)"/>
+</svg>
