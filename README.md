@@ -55,7 +55,7 @@ hsk-learning/
 
 ## Nguồn và giấy phép
 - **Giáo trình:** 新HSK教程 1 (FLTRP 2025), dùng để xác định phạm vi kiến thức. Không đưa nghĩa tiếng Anh của sách lên repo.
-- **Âm thanh:** đóng gói sẵn trong `data/hsk1/audio-*.mp3` (khoảng 12 MB, gồm 15 file hội thoại theo bài). Âm tiết lẻ và từ một âm tiết: bản ghi giọng người của [audio-cmn](https://github.com/hugolpz/audio-cmn) (CC BY-SA). Từ nhiều âm tiết và câu: giọng Matcha TTS (icefall, Apache-2.0, chạy bằng [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)) đọc theo đúng pinyin giáo trình, mỗi đoạn đã được kiểm tra lại bằng nhận dạng giọng nói. Mỗi lần chỉ phát một âm. Giọng của trình duyệt chỉ là phương án cuối.
+- **Âm thanh:** đóng gói sẵn trong `data/hsk1/audio-*.mp3`. Từ vựng ưu tiên bản ghi giọng người bản ngữ của [audio-cmn](https://github.com/hugolpz/audio-cmn) (CC BY-SA): 282/319 mục từ. Các từ audio-cmn chưa có, câu và hội thoại dùng giọng Matcha TTS (Apache-2.0, qua [sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)) đọc chậm theo đúng pinyin giáo trình, có thanh nhẹ và biến điệu, đã kiểm tra bằng nhận dạng giọng nói. Mỗi lần chỉ phát một âm.
 - **Thứ tự nét:** [Hanzi Writer](https://hanziwriter.org) (MIT) với dữ liệu Make Me a Hanzi (Arphic Public License).
 - **Âm Hán Việt:** Thiều Chửu, *Hán Việt tự điển* (1942).
 - **Icon:** Lucide (ISC). **Font:** Nunito, Noto Sans SC (Google Fonts, có font dự phòng).

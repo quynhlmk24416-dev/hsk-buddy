@@ -11,7 +11,7 @@ import { $, segButtons, onSeg, shuffle, sample } from '../core/util.js';
 // d t n l / g k h + e (de, te... - nghe gần "tưa"), j q x + i, zh ch sh r / z c s + -i.
 const INI_EX = { b: 'bo', p: 'po', m: 'mo', f: 'fo', d: 'de', t: 'te', n: 'ne', l: 'le', g: 'ge', k: 'ke', h: 'he', j: 'ji', q: 'qi', x: 'xi', zh: 'zhi', ch: 'chi', sh: 'shi', r: 'ri', z: 'zi', c: 'ci', s: 'si' };
 const FIN_EX = { a: 'a', o: 'o', e: 'e', i: 'yi', u: 'wu', 'ü': 'yu', '-i[ɿ]': 'zi', '-i[ʅ]': 'zhi', er: 'er', ai: 'ai', ei: 'ei', ao: 'ao', ou: 'ou', ia: 'ya', ie: 'ye', iao: 'yao', 'iou(iu)': 'you', ua: 'wa', uo: 'wo', uai: 'wai', 'uei(ui)': 'wei', 'üe': 'yue',
-  an: 'an', en: 'en', ang: 'ang', eng: 'deng', ong: 'dong', ian: 'yan', in: 'yin', iang: 'yang', ing: 'ying', iong: 'yong', uan: 'wan', 'uen(un)': 'wen', uang: 'wang', ueng: 'weng', 'üan': 'yuan', 'ün': 'yun' };
+  an: 'an', en: 'en', ang: 'ang', eng: 'eng', ong: 'dong', ian: 'yan', in: 'yin', iang: 'yang', ing: 'ying', iong: 'yong', uan: 'wan', 'uen(un)': 'wen', uang: 'wang', ueng: 'weng', 'üan': 'yuan', 'ün': 'yun' };
 const MARK = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', v: 'ǖǘǚǜ' };
 const KINDS_OF_FINALS = { don: 'Vận mẫu đơn', kep: 'Vận mẫu kép', mui: 'Vận mẫu mũi' };
 
@@ -53,11 +53,11 @@ export async function render(root, ctx) {
       for (const i of pron.initials) (groups[i.group] ??= []).push(i.symbol);
       body.innerHTML = `<p class="muted" style="margin:0 0 14px">21 thanh mẫu (phụ âm đầu). Khi đọc riêng, mỗi thanh mẫu được ghép với một vận mẫu theo cách dạy chuẩn: b p m f đọc kèm <b>o</b> (bō pō mō fō, nghe gần như "bua"), d t n l và g k h đọc kèm <b>e</b> (dē tē…, nghe gần như "tưa"), j q x đọc kèm <b>i</b>, zh ch sh r và z c s đọc kèm <b>-i</b>. Bấm để nghe.</p>
         <div style="display:grid;gap:16px">${Object.entries(groups).map(([g, list]) => `<div class="card"><b>Âm ${esc(g)}</b>
-          <div class="py-table" style="margin-top:10px">${list.map(s => sylBtn(s, INI_EX[s], s === 'r' ? 4 : 1, mark(INI_EX[s], s === 'r' ? 4 : 1))).join('')}</div></div>`).join('')}</div>`;
+          <div class="py-table" style="margin-top:10px">${list.map(s => sylBtn(s, INI_EX[s], s === 'r' ? 4 : 1)).join('')}</div></div>`).join('')}</div>`;
     } else if (tab === 'finals') {
       body.innerHTML = `<p class="muted" style="margin:0 0 14px">38 vận mẫu. Khi đứng đầu âm tiết, i → y, u → w, ü → yu (ví dụ ia → ya, uo → wo, üe → yue).</p>
         <div style="display:grid;gap:16px">${Object.entries(KINDS_OF_FINALS).map(([k, name]) => `<div class="card"><b>${name}</b>
-          <div class="py-table" style="margin-top:10px">${pron.finals[k].map(f => FIN_EX[f] ? sylBtn(f, FIN_EX[f], 1, mark(FIN_EX[f], 1)) : `<span class="py-btn">${esc(f)}</span>`).join('')}</div></div>`).join('')}</div>`;
+          <div class="py-table" style="margin-top:10px">${pron.finals[k].map(f => FIN_EX[f] ? sylBtn(f, FIN_EX[f], f === 'er' ? 2 : 1) : `<span class="py-btn">${esc(f)}</span>`).join('')}</div></div>`).join('')}</div>`;
     } else if (tab === 'tones') {
       body.innerHTML = `
         <div class="tone-row">${pron.tones.filter(t => t.tone).map(t => `<div class="card" style="text-align:center"><div style="font-size:36px;font-weight:800">${mark('ma', t.tone)}</div>

@@ -3,7 +3,7 @@
 // - Dữ liệu (data/*.json): luôn hỏi mạng trước (để nút "Cập nhật dữ liệu" thấy bản mới), mất mạng thì dùng bản đã lưu.
 // - Gói âm thanh (data/hsk*/audio-*.mp3): lưu lại để nghe khi mất mạng; đổi bản mới khi data_version đổi.
 // Không lưu bất kỳ tiến độ cá nhân nào ở đây (tiến độ nằm trong IndexedDB).
-const CACHE = 'hsk-buddy-v7';
+const CACHE = 'hsk-buddy-v9';
 const AUDIO = 'hsk-buddy-audio-v2';
 const CORE = [
   './', 'index.html', 'pages/hsk1.html', 'pages/hsk2.html', 'pages/hsk3.html', 'pages/hsk4.html', 'pages/hsk5.html', 'pages/hsk6.html',

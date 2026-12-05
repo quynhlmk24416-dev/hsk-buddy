@@ -20,12 +20,16 @@ export async function render(root, ctx) {
   const allPos = [...new Set(items.flatMap(i => i.pos))].sort();
   root.innerHTML = `
     <div class="stat-row" id="v-stats"></div>
-    <div class="toolbar">
+    <div class="v-filters">
+      <div class="v-row v-row-1">
       <label class="field grow"><span>Tìm kiếm</span><input class="input" id="v-q" type="search" placeholder="Chữ Hán, pinyin (không dấu cũng được), nghĩa, Hán Việt…" autocomplete="off"></label>
-      <label class="field sm"><span>Bài học</span><select class="input" id="v-lesson">${lessonOptions(lessons, f.lesson)}</select></label>
       <label class="field sm"><span>Chủ đề</span><select class="input" id="v-topic"><option value="">Tất cả chủ đề</option>${vocab.topics.map(t => `<option>${esc(t)}</option>`).join('')}</select></label>
-      <label class="field sm"><span>Từ loại</span><select class="input" id="v-pos"><option value="">Tất cả từ loại</option>${allPos.map(p => `<option value="${esc(p)}">${esc(posVi(p))}</option>`).join('')}</select></label>
       <label class="field sm"><span>Trạng thái</span><select class="input" id="v-status"><option value="">Tất cả</option>${Object.entries(P.STATUS).map(([k, v]) => `<option value="${k}">${v.label}</option>`).join('')}</select></label>
+      </div>
+      <div class="v-row v-row-2">
+      <label class="field sm"><span>Bài học</span><select class="input" id="v-lesson">${lessonOptions(lessons, f.lesson)}</select></label>
+      <label class="field sm"><span>Từ loại</span><select class="input" id="v-pos"><option value="">Tất cả từ loại</option>${allPos.map(p => `<option value="${esc(p)}">${esc(posVi(p))}</option>`).join('')}</select></label>
+      </div>
     </div>
     <div class="toolbar" style="align-items:center">
       ${segButtons('sort', [['lesson', 'Theo bài'], ['random', 'Ngẫu nhiên']], 'lesson')}

@@ -59,8 +59,9 @@ async function playClips(level, clips, my) {
     const s = ac.createBufferSource();
     s.buffer = bufs[i];
     s.connect(ac.destination);
-    s.start(t, c[1], c[2]);
-    t += c[2] + 0.25;
+    // Lề nhỏ hai đầu (khoảng lặng giữa các đoạn là 0,4 giây) để không bao giờ mất phụ âm đầu hay đuôi âm.
+    s.start(t, Math.max(0, c[1] - 0.03), c[2] + 0.08);
+    t += c[2] + 0.33;
     (source ||= []).push(s);
     last = s;
   });

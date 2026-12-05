@@ -770,3 +770,15 @@ select.input { width: 100%; padding-right: 34px; text-overflow: clip; }
 
 .speak-btn.btn-icon { justify-content: center; }
 @media (max-width: 480px) { .rate-row .btn { font-size: 14px; padding: 8px 6px; min-height: 56px; } .rate-row .btn small { font-size: 11px; } }
+
+/* Từ vựng: hàng 1 Tìm kiếm - Chủ đề - Trạng thái; hàng 2 Bài học - Từ loại */
+.v-filters { display: grid; gap: 12px; margin-bottom: var(--space-4); }
+.v-row { display: grid; gap: 12px; align-items: end; }
+.v-row .field { min-width: 0; margin: 0; }
+.v-row-1 { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); }
+.v-row-2 { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); }
+@media (max-width: 760px) {
+  .v-row-1 { grid-template-columns: 1fr 1fr; }
+  .v-row-1 .field.grow { grid-column: 1 / -1; }
+  .v-row-2 { grid-template-columns: 1fr; }
+}
