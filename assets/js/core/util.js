@@ -2,6 +2,17 @@
 import { esc } from './ui.js';
 import { icon } from './icons.js';
 import { speak } from './audio.js';
+import { picUrl } from './pics.js';
+import { baozi } from './baozi.js';
+
+/** Hình minh hoạ của một mục từ (Fluent Emoji, hoặc mascot Baozi cho 包子). '' nếu từ không có hình. */
+export function picHtml(it, { cls = '' } = {}) {
+  if (!it?.pic) return '';
+  if (it.pic === 'baozi') return `<span class="pic ${cls}" aria-hidden="true">${baozi('happy', { size: 96 })}</span>`;
+  const u = picUrl(it.pic);
+  if (!u) return '';
+  return `<span class="pic ${cls}" aria-hidden="true"><img src="${u}" alt="" decoding="async"></span>`;
+}
 
 export const $ = (sel, root = document) => root.querySelector(sel);
 export const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];

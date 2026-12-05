@@ -6,7 +6,7 @@ import { getBank } from '../core/bank.js';
 import { runPractice } from '../core/practice.js';
 import { $, segButtons, onSeg, shuffle, sample } from '../core/util.js';
 
-// Âm tiết minh hoạ (dạng viết pinyin, khoá bản ghi audio-cmn)
+// Âm tiết minh hoạ (dạng viết pinyin, khoá trong audio-syllables của gói âm thanh)
 const INI_EX = { b: 'ba', p: 'pa', m: 'ma', f: 'fa', d: 'da', t: 'ta', n: 'na', l: 'la', g: 'ge', k: 'ke', h: 'he', j: 'ji', q: 'qi', x: 'xi', zh: 'zhi', ch: 'chi', sh: 'shi', r: 'ri', z: 'zi', c: 'ci', s: 'si' };
 const FIN_EX = { a: 'a', o: 'o', e: 'e', i: 'yi', u: 'wu', 'ü': 'yu', '-i[ɿ]': 'zi', '-i[ʅ]': 'zhi', er: 'er', ai: 'ai', ei: 'ei', ao: 'ao', ou: 'ou', ia: 'ya', ie: 'ye', iao: 'yao', 'iou(iu)': 'you', ua: 'wa', uo: 'wo', uai: 'wai', 'uei(ui)': 'wei', 'üe': 'yue',
   an: 'an', en: 'en', ang: 'ang', eng: 'deng', ong: 'dong', ian: 'yan', in: 'yin', iang: 'yang', ing: 'ying', iong: 'yong', uan: 'wan', 'uen(un)': 'wen', uang: 'wang', ueng: 'weng', 'üan': 'yuan', 'ün': 'yun' };
@@ -23,14 +23,13 @@ function mark(syl, t) {
 export async function render(root, ctx) {
   const pron = await ctx.load('pronunciation');
   const avail = new Set(pron.syllables_available || []);
-  const base = ctx.manifest.audio.base;
   let tab = ctx.params.get('tab') || 'initials';
 
   const keyOf = (syl, t) => `${syl.replace('ü', 'v')}${t}`;
   const playSyl = (syl, t = 1) => {
     const k = keyOf(syl, t);
     if (!avail.has(k)) return;
-    speak({ hanzi: '', audio: { source: 'audio-cmn', path: `syllabs/cmn-${k}.mp3` } });
+    speak({ syllable: k });
   };
   const sylBtn = (label, syl, t = 1, small = '') => avail.has(keyOf(syl, t))
     ? `<button type="button" class="py-btn" data-syl="${syl}" data-t="${t}">${esc(label)}${small ? `<small>${esc(small)}</small>` : ''}</button>`
@@ -62,7 +61,7 @@ export async function render(root, ctx) {
         <div class="tone-row">${pron.tones.filter(t => t.tone).map(t => `<div class="card" style="text-align:center"><div style="font-size:36px;font-weight:800">${mark('ma', t.tone)}</div>
           <div class="muted" style="font-size:14px">${esc(t.vi)}</div><div class="muted" style="font-size:13px">Độ cao ${t.contour}</div>
           <div class="btn-row" style="justify-content:center;margin-top:8px">${['ma', 'ba', 'yi'].map(s => sylBtn(mark(s, t.tone), s, t.tone)).join('')}</div></div>`).join('')}</div>
-        <div class="card" style="margin-top:16px"><b>Thanh nhẹ</b><p class="muted" style="margin:6px 0 0">${esc(pron.tones.find(t => t.tone === 0)?.vi || '')} — ví dụ: māma, bàba, xièxie, nǐmen. Thanh nhẹ không có bản ghi âm tiết lẻ; hãy nghe trong từ ở phân hệ Từ vựng.</p></div>
+        <div class="card" style="margin-top:16px"><b>Thanh nhẹ</b><p class="muted" style="margin:6px 0 0">${esc(pron.tones.find(t => t.tone === 0)?.vi || '')}. Ví dụ: māma, bàba, xièxie, nǐmen. Thanh nhẹ không có bản ghi âm tiết lẻ; hãy nghe trong từ ở phân hệ Từ vựng.</p></div>
         <div class="card" style="margin-top:16px"><b>Nghe so sánh 4 thanh</b><div class="py-table" style="margin-top:10px">${['ma', 'ba', 'da', 'shi', 'yi', 'wu'].map(s => [1, 2, 3, 4].map(t => sylBtn(mark(s, t), s, t)).join('')).join('<span style="width:100%"></span>')}</div></div>`;
     } else if (tab === 'rules') {
       body.innerHTML = `<div style="display:grid;gap:12px">${pron.rules.map(r => `<div class="card"><b>${esc(r.name)}</b><p style="margin:6px 0">${esc(r.rule)}</p>
@@ -71,7 +70,7 @@ export async function render(root, ctx) {
       body.innerHTML = `<p class="muted" style="margin:0 0 14px">Những cặp âm người Việt hay nhầm. Bấm lần lượt để nghe so sánh.</p>
         <div class="grid grid-3">${pron.confusable_pairs.map(([a, b]) => {
           const ex = (x) => INI_EX[x] || FIN_EX[x] || x;
-          return `<div class="card" style="text-align:center"><b style="font-size:20px">${esc(a)} — ${esc(b)}</b><div class="btn-row" style="justify-content:center;margin-top:10px">${sylBtn(mark(ex(a), 1), ex(a), 1)}${sylBtn(mark(ex(b), 1), ex(b), 1)}</div></div>`;
+          return `<div class="card" style="text-align:center"><b style="font-size:20px">${esc(a)} - ${esc(b)}</b><div class="btn-row" style="justify-content:center;margin-top:10px">${sylBtn(mark(ex(a), 1), ex(a), 1)}${sylBtn(mark(ex(b), 1), ex(b), 1)}</div></div>`;
         }).join('')}</div>`;
     } else if (tab === 'drill') {
       const bank = await getBank(ctx);
@@ -100,7 +99,7 @@ export async function render(root, ctx) {
         if (!avail.has(keyOf(sa, t)) || !avail.has(keyOf(sb, t))) continue;
         const target = Math.random() < 0.5 ? sa : sb;
         out.push({ id: `pair:${a}:${b}:${t}`, skill: 'pronunciation', kind: 'p_initial', lesson: null, difficulty: 3, origin: 'generated', review: 'source', make: () => ({
-          prompt: `Nghe và chọn âm đúng (${a} hay ${b}?)`, listen: { hanzi: '', audio: { source: 'audio-cmn', path: `syllabs/cmn-${keyOf(target, t)}.mp3` } },
+          prompt: `Nghe và chọn âm đúng (${a} hay ${b}?)`, listen: { syllable: keyOf(target, t) },
           options: shuffle([{ value: sa, label: mark(sa, t) }, { value: sb, label: mark(sb, t) }]), answer: target, twoCol: true,
           explanation: `Âm vừa nghe là ${mark(target, t)}.` }) });
       }

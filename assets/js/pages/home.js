@@ -6,6 +6,9 @@ import { checkForUpdate, localDataInfo } from '../core/update.js';
 import * as store from '../core/storage.js';
 import * as P from '../core/progress.js';
 import { loadData } from '../core/data.js';
+import { scene } from '../core/scene.js';
+import { loadPics } from '../core/pics.js';
+import { speakAll, stop } from '../core/audio.js';
 
 const $ = (s) => document.querySelector(s);
 const LEVEL_HAN = ['一级', '二级', '三级', '四级', '五级', '六级'];
@@ -26,12 +29,35 @@ async function init() {
   if (!manifest) return;
 
   renderLevels(manifest);
+  renderTalk();
   renderLearn(manifest);
   await Promise.all([renderProgress(manifest), renderRecent(), renderDataPanel(manifest)]);
 
   if (!(await localDataInfo())) {
     try { await checkForUpdate(); renderDataPanel(manifest); } catch { /* không chặn trang */ }
   }
+}
+
+async function renderTalk() {
+  const box = $('#talk-body');
+  try {
+    const [d] = await Promise.all([loadData(1, 'dialogues'), loadPics()]);
+    const it = d.items[Math.floor(Math.random() * d.items.length)];
+    const lines = it.lines.slice(0, 2);
+    box.innerHTML = `
+      <div class="card talk-card">
+        <div class="talk-art">${scene(it.setting, it.speakers, { active: lines[0].speaker })}</div>
+        <div class="talk-text">
+          <span class="badge is-learning">Bài ${it.lesson} · ${esc(it.title_vi)}</span>
+          ${lines.map(l => `<div class="talk-line"><span class="hanzi">${esc(l.zh)}</span><span class="pinyin">${esc(l.pinyin)}</span><span class="muted">${esc(l.vi)}</span></div>`).join('')}
+          <div class="btn-row">
+            <button class="btn btn-secondary btn-sm" id="talk-play" type="button">${icon('audio-lines', { size: 18 })}<span>Nghe thử</span></button>
+            <a class="btn btn-primary btn-sm" href="${href('pages/hsk1.html#dialogues?id=' + it.id)}">Học hội thoại này ${icon('arrow-right', { size: 18 })}</a>
+          </div>
+        </div>
+      </div>`;
+    $('#talk-play').onclick = () => { stop(); speakAll(lines.map(l => ({ dialogue: `${l.voice}:${l.say || l.zh}`, hanzi: l.say || l.zh }))); };
+  } catch { box.closest('section').hidden = true; }
 }
 
 async function renderProgress(m) {
@@ -47,7 +73,7 @@ async function renderProgress(m) {
   if (!sum.learned && !exercises && !exams && !days.length) {
     $('#progress-body').innerHTML = emptyState({
       face: 'excited',
-      title: 'Bạn chưa bắt đầu học — cùng Baozi học bài đầu tiên nhé!',
+      title: 'Bạn chưa bắt đầu học - cùng Baozi học bài đầu tiên nhé!',
       text: `HSK 1 có ${sum.total} mục từ trong 15 bài. Tiến độ sẽ hiện ở đây ngay khi bạn bắt đầu.`,
       action: `<a class="btn btn-primary btn-sm" href="${href('pages/hsk1.html#flashcard?lesson=1')}">Học flashcard bài 1 ${icon('arrow-right', { size: 18 })}</a>`,
     });
@@ -91,7 +117,7 @@ function renderLevels(m) {
     const meta = ready ? `${f.vocabulary?.count ?? 0} mục từ · ${f.grammar?.count ?? 0} ngữ pháp · ${f.radicals?.count ?? 0} bộ thủ` : 'Chưa có dữ liệu';
     const badge = ready ? '<span class="badge is-learning">Đang triển khai</span>' : '<span class="badge">Sắp mở</span>';
     return `
-      <a class="card level-card${ready ? ' is-active' : ' is-locked'}" href="${href(`pages/hsk${lv.level}.html`)}">
+      <a class="card level-card${ready ? ' is-active' : ' is-locked'}" data-han="${['一','二','三','四','五','六'][lv.level - 1]}" href="${href(`pages/hsk${lv.level}.html`)}">
         <div class="lv-top"><span class="level-num">HSK<strong>${lv.level}</strong></span><span class="lv-han">${LEVEL_HAN[lv.level - 1]}</span></div>
         ${badge}
         <div class="meta">${meta}</div>

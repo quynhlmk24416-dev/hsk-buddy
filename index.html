@@ -2,9 +2,10 @@
 <html lang="vi">
 <head>
   <meta charset="utf-8">
+  <script>/* Link gọn: mở đúng trang thật khi tải lại / quay lại */(function(){try{var r=history.state&&history.state.real;if(!r)return;var n=function(u){var x=new URL(u,location.href);return x.origin+x.pathname.replace(/index\.html$/,'')};if(n(r)!==n(location.href))location.replace(r)}catch(e){}})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <meta name="theme-color" content="#FFFCF8">
+  <meta name="theme-color" content="#FCFBFA">
   <title>HSK Buddy · Học tiếng Trung thật dễ dàng!</title>
   <link rel="icon" href="assets/images/favicon-32.png" type="image/png">
   <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
@@ -19,6 +20,7 @@
   <main class="container">
     <!-- Hero banner -->
     <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true"><img class="scene-blur" src="assets/images/deco/scene.svg" alt=""><img class="scene" src="assets/images/deco/scene.svg" alt=""></div>
       <div class="hero-text">
         <span class="hero-eyebrow" id="greeting">Chào bạn!</span>
         <h1 id="hero-title">Cùng <span class="accent">HSK Buddy</span><br>chinh phục tiếng Trung!</h1>
@@ -29,11 +31,31 @@
         </div>
       </div>
       <div class="hero-art" aria-hidden="true">
+        <img class="deco lantern-l" src="assets/images/deco/lantern.svg" alt="">
         <img class="deco blossom" src="assets/images/deco/blossom.svg" alt="">
         <img class="deco cloud-l" src="assets/images/deco/cloud.svg" alt="">
         <img class="deco cloud-r" src="assets/images/deco/cloud.svg" alt="">
         <img class="mascot" src="assets/images/mascot/baozi-reading.png" alt="" width="340" height="336">
       </div>
+    </section>
+
+    <!-- Cách học cùng Baozi -->
+    <section class="section steps" aria-labelledby="h-steps">
+      <div class="section-head"><h2 id="h-steps"><span data-icon="sparkles"></span>Học cùng Baozi mỗi ngày</h2><p>3 bước đơn giản, 15-20 phút mỗi ngày</p></div>
+      <div class="grid grid-3">
+        <a class="card step-card pink" href="pages/hsk1.html#vocabulary"><span class="step-art"><img src="assets/images/mascot/baozi-excited.png" alt="" width="260" height="246"></span>
+          <div><span class="step-no">1</span><h3>Làm quen từ mới</h3><p>Nghe phát âm chuẩn, xem nghĩa tiếng Việt và âm Hán Việt.</p></div></a>
+        <a class="card step-card mint" href="pages/hsk1.html#writing"><span class="step-art"><img src="assets/images/mascot/baozi-thinking.png" alt="" width="244" height="260"></span>
+          <div><span class="step-no">2</span><h3>Viết và nói</h3><p>Luyện thứ tự nét, nghe thanh điệu, ghép câu theo mẫu.</p></div></a>
+        <a class="card step-card butter" href="pages/hsk1.html#flashcard"><span class="step-art"><img src="assets/images/mascot/baozi-reading.png" alt="" width="560" height="553"></span>
+          <div><span class="step-no">3</span><h3>Ôn đúng lúc</h3><p>Flashcard nhắc ôn theo lịch, bài tập và đề luyện tập.</p></div></a>
+      </div>
+    </section>
+
+    <!-- Giao tiếp có tranh (nội dung lấy từ hội thoại giáo trình) -->
+    <section class="section" id="talk" aria-labelledby="h-talk">
+      <div class="section-head"><h2 id="h-talk"><span data-icon="messages-square"></span>Giao tiếp qua hội thoại có tranh</h2><p>45 đoạn hội thoại trong giáo trình</p></div>
+      <div id="talk-body"><div class="skeleton" style="height:220px"></div></div>
     </section>
 
     <!-- Tiến độ học tập -->

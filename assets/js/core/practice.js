@@ -1,4 +1,5 @@
 // Chạy một phiên luyện tập: hiện từng câu, chấm ngay, giải thích, tổng kết, lưu kết quả, làm lại câu sai.
+import { baozi } from './baozi.js';
 import { esc, mascot } from './ui.js';
 import { icon } from './icons.js';
 import { renderQuestion } from './quiz.js';
@@ -64,7 +65,7 @@ export function runPractice(root, templates, { level, title = 'Luyện tập', s
     const score = pct(right, doneIdx.length);
     root.innerHTML = `
       <div class="quiz"><div class="card" style="text-align:center">
-        <img src="${mascot(score >= 80 ? 'excited' : score >= 50 ? 'thinking' : 'confused')}" alt="" style="width:110px;margin:0 auto 8px">
+        <div class="result-mascot">${baozi(score >= 80 ? 'celebrate' : score >= 50 ? 'happy' : 'cheer', { size: 120, cls: 'bz-play result-bz' })}</div>
         <div class="score-big">${right}/${doneIdx.length}</div>
         <p class="muted">${score}% chính xác · ${fmtDuration(dur)}</p>
         ${Object.keys(byKind).length > 1 ? `<table class="table-plain" style="margin:12px 0"><tr><th>Dạng</th><th>Đúng</th><th>Tỉ lệ</th></tr>

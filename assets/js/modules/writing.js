@@ -111,7 +111,7 @@ export async function render(root, ctx) {
           showHintAfterMisses: 2,
           onComplete: async (s) => {
             const ok = s.totalMistakes <= 2;
-            $('#w-msg', st).innerHTML = ok ? `<b style="color:var(--on-mint)">Hoàn thành! ${s.totalMistakes} lỗi.</b>` : `<b style="color:var(--color-brand)">Hoàn thành với ${s.totalMistakes} lỗi — thử lại nhé.</b>`;
+            $('#w-msg', st).innerHTML = ok ? `<b style="color:var(--on-mint)">Hoàn thành! ${s.totalMistakes} lỗi.</b>` : `<b style="color:var(--color-brand)">Hoàn thành với ${s.totalMistakes} lỗi, thử lại nhé.</b>`;
             await P.recordWriting(ctx.level, state.char, ok, 'trace'); listChars();
           },
         });
@@ -135,7 +135,7 @@ export async function render(root, ctx) {
         <button class="btn btn-primary btn-sm" data-a="answer" type="button">Xem đáp án</button></div>
       <div id="w-self" hidden style="text-align:center"><p style="margin:0 0 8px;font-weight:700">Bạn tự đánh giá:</p>
         <div class="btn-row" style="justify-content:center"><button class="btn btn-good btn-sm" data-a="ok" type="button">Viết đúng</button><button class="btn btn-again btn-sm" data-a="bad" type="button">Chưa đúng</button></div></div>
-      <p class="muted" style="font-size:13px;margin:0">Viết bằng chuột hoặc ngón tay. Không có chấm điểm tự động — bạn so với đáp án và tự đánh giá.</p>`;
+      <p class="muted" style="font-size:13px;margin:0">Viết bằng chuột hoặc ngón tay. Không có chấm điểm tự động, bạn so với đáp án và tự đánh giá.</p>`;
     const target = $('.hw-target', st);
     writer = makeWriter(target, { showCharacter: true, showOutline: false, strokeColor: 'rgba(201,54,54,.55)' });
     canvasApi = drawPad($('canvas', st));
@@ -147,7 +147,7 @@ export async function render(root, ctx) {
       if (a === 'ok' || a === 'bad') {
         await P.recordWriting(ctx.level, state.char, a === 'ok', m); listChars();
         $('#w-self', st).innerHTML = `<p style="margin:0" class="${a === 'ok' ? '' : 'muted'}">${a === 'ok' ? 'Tuyệt! Đã lưu kết quả.' : 'Đã lưu. Hãy xem lại chế độ Quan sát rồi viết lại nhé.'}</p>
-          <button class="btn btn-secondary btn-sm" data-a="next" type="button" style="margin-top:8px">Chữ tiếp theo →</button>`;
+          <button class="btn btn-secondary btn-sm" data-a="next" type="button" style="margin-top:8px"><span>Chữ tiếp theo</span>${icon('arrow-right', { size: 18 })}</button>`;
       }
       if (a === 'next') nextChar();
     };

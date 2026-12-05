@@ -3,7 +3,7 @@ import { esc, href } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import * as P from '../core/progress.js';
 import { describeDue } from '../core/srs.js';
-import { $, fold, shuffle, speakBtn, bindSpeak, openModal, lessonOptions, segButtons, onSeg } from '../core/util.js';
+import { $, fold, shuffle, speakBtn, bindSpeak, openModal, lessonOptions, segButtons, onSeg, picHtml } from '../core/util.js';
 
 const POS_VI = { 'n.': 'Danh từ', 'v.': 'Động từ', 'adj.': 'Tính từ', 'adv.': 'Phó từ', 'pron.': 'Đại từ', 'num.': 'Số từ', 'm.': 'Lượng từ', 'num.-m.': 'Số lượng từ',
   'part.': 'Trợ từ', 'prep.': 'Giới từ', 'conj.': 'Liên từ', 'int.': 'Thán từ', 'mod.': 'Động từ năng nguyện', 'suf.': 'Hậu tố', 'pref.': 'Tiền tố', 'suf./n.': 'Hậu tố/Danh từ', 'proper': 'Tên riêng' };
@@ -66,12 +66,13 @@ export async function render(root, ctx) {
     const st = state[it.id] || {};
     const s = P.STATUS[st.status || 'new'];
     return `
-      <div class="card vcard" data-id="${it.id}" tabindex="0" role="button" aria-label="${esc(it.hanzi)} — xem chi tiết">
+      <div class="card vcard${it.pic ? ' has-pic' : ''}" data-id="${it.id}" tabindex="0" role="button" aria-label="${esc(it.hanzi)} - xem chi tiết">
         <button type="button" class="icon-toggle fav" data-fav="${it.id}" aria-pressed="${!!st.fav}" title="Yêu thích">${icon('heart', { size: 20 })}</button>
         <span class="hz">${esc(it.hanzi)}${it.beyond_syllabus ? ' <span title="Ngoài đề cương cấp 1" class="muted" style="font-size:14px">★</span>' : ''}</span>
         <span class="py">${esc(it.pinyin)}</span>
         <span class="hv">${esc(it.han_viet)}</span>
         <span class="vi">${esc(it.meaning_vi)}</span>
+        ${picHtml(it)}
         <div class="meta"><span class="badge ${s.cls}">${s.label}</span><span class="muted" style="font-size:12.5px">Bài ${it.lessons.join(', ')}</span>
           <span style="margin-left:auto">${speakBtn(it.id)}</span></div>
       </div>`;
@@ -118,6 +119,7 @@ export async function render(root, ctx) {
     const m = openModal(`
       <div class="detail-head">
         <div class="detail-hz">${esc(it.hanzi)}</div>
+        ${picHtml(it, { cls: 'detail-pic' })}
         <div>
           <div class="pinyin" style="font-size:22px">${esc(it.pinyin)}</div>
           <div class="muted" style="font-style:italic">Hán Việt: ${esc(it.han_viet)}</div>
@@ -127,9 +129,9 @@ export async function render(root, ctx) {
         </div>
       </div>
       <dl class="kv">
-        ${it.senses.map(s => `<dt>Bài ${s.lesson}</dt><dd><b>${esc(posVi(s.pos))}</b> — ${esc(s.meaning_vi)}</dd>`).join('')}
+        ${it.senses.map(s => `<dt>Bài ${s.lesson}</dt><dd><b>${esc(posVi(s.pos))}</b> - ${esc(s.meaning_vi)}</dd>`).join('')}
         <dt>Chủ đề</dt><dd>${esc(it.topic)}</dd>
-        <dt>Phát âm</dt><dd>${it.audio?.source === 'audio-cmn' ? 'Bản ghi giọng người (audio-cmn)' : 'Giọng máy của trình duyệt'}</dd>
+        <dt>Phát âm</dt><dd>${it.audio?.source === 'human' ? 'Bản ghi giọng người bản ngữ (audio-cmn)' : 'Giọng đọc chuẩn theo pinyin giáo trình (đã kiểm tra)'}</dd>
         ${it.srs || st.srs ? `<dt>Lịch ôn</dt><dd>${describeDue(st.srs)}</dd>` : ''}
         ${it.beyond_syllabus ? '<dt>Ghi chú</dt><dd>★ Từ ngoài đề cương HSK 1 (theo giáo trình)</dd>' : ''}
         ${it.notes ? `<dt>Nguồn</dt><dd>${esc(it.notes)}</dd>` : ''}

@@ -34,7 +34,7 @@ export async function render(root, ctx) {
     ctx.actions.innerHTML = `<button class="btn btn-secondary btn-sm" data-act="export" type="button">Xuất tiến độ (JSON)</button>
       <label class="btn btn-secondary btn-sm" style="cursor:pointer">Nhập tiến độ<input type="file" accept="application/json,.json" data-act="import" hidden></label>`;
     root.innerHTML = `
-      ${empty ? `<div class="empty" style="margin-bottom:16px"><img src="${mascot('excited')}" alt=""><div><b>Chưa có dữ liệu tiến độ</b><p>Hãy học vài thẻ flashcard hoặc làm một bài tập — số liệu sẽ xuất hiện ở đây. Không có số liệu giả.</p></div></div>` : ''}
+      ${empty ? `<div class="empty" style="margin-bottom:16px"><img src="${mascot('excited')}" alt=""><div><b>Chưa có dữ liệu tiến độ</b><p>Hãy học vài thẻ flashcard hoặc làm một bài tập - số liệu sẽ xuất hiện ở đây. Không có số liệu giả.</p></div></div>` : ''}
       <div class="progress-grid">
         <div class="card progress-card"><span class="p-ico">${icon('book-open')}</span><div><b>${sum.learned}<small class="muted" style="font-size:15px"> / ${sum.total}</small></b><span>Từ đã học</span></div></div>
         <div class="card progress-card butter"><span class="p-ico">${icon('calendar-days')}</span><div><b>${sum.review + sum.due}</b><span>Cần ôn (${sum.due} đến hạn)</span></div></div>

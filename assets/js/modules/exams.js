@@ -1,5 +1,6 @@
 // Phân hệ Luyện đề: đề cố định (chính thức / tự biên soạn đã duyệt) và đề luyện tập ngẫu nhiên từ ngân hàng câu hỏi.
 // Nguyên tắc: không lặp câu trong một đề; thiếu câu thì báo rõ; đề ngẫu nhiên luôn ghi "Đề luyện tập", không tự nhận là đề thi chính thức.
+import { baozi } from '../core/baozi.js';
 import { esc, mascot } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import { getBank } from '../core/bank.js';
@@ -26,7 +27,7 @@ export async function render(root, ctx) {
       <div class="grid grid-3" style="margin-bottom:16px">
         <div class="card ${official.length ? '' : 'is-locked'}"><span class="badge ${official.length ? 'is-done' : ''}">Đề chính thức</span><h3 style="margin:8px 0 4px">${official.length} đề</h3><p class="muted" style="margin:0;font-size:14px">${official.length ? 'Đề thi mẫu HSK 3.0 đã kiểm duyệt.' : 'Chưa có. Đề chính thức chỉ được thêm khi có nguồn đề HSK 3.0 đáng tin cậy và đã duyệt.'}</p></div>
         <div class="card ${curated.length ? '' : 'is-locked'}"><span class="badge ${curated.length ? 'is-done' : ''}">Đề tự biên soạn</span><h3 style="margin:8px 0 4px">${curated.length} đề</h3><p class="muted" style="margin:0;font-size:14px">${curated.length ? 'Bộ đề cố định đã duyệt.' : 'Chưa có đề cố định đã duyệt. Có thể tạo bằng Agent dữ liệu rồi duyệt.'}</p></div>
-        <div class="card"><span class="badge is-learning">Đề luyện tập ngẫu nhiên</span><h3 style="margin:8px 0 4px">${bank.length} câu trong ngân hàng</h3><p class="muted" style="margin:0;font-size:14px">Tạo đề theo lựa chọn của bạn. Chỉ để luyện tập — không phải đề thi chính thức.</p></div>
+        <div class="card"><span class="badge is-learning">Đề luyện tập ngẫu nhiên</span><h3 style="margin:8px 0 4px">${bank.length} câu trong ngân hàng</h3><p class="muted" style="margin:0;font-size:14px">Tạo đề theo lựa chọn của bạn. Chỉ để luyện tập - không phải đề thi chính thức.</p></div>
       </div>
       ${[...official, ...curated].length ? `<div class="card" style="margin-bottom:16px"><b>Bộ đề cố định</b><div class="btn-row" style="margin-top:10px">${[...official, ...curated].map(s => `<button class="btn btn-secondary btn-sm" data-set="${s.id}" type="button">${esc(s.title)}</button>`).join('')}</div></div>` : ''}
       <div class="card">
@@ -98,9 +99,9 @@ export async function render(root, ctx) {
         ${deadline ? '<span class="timer" id="x-timer" aria-live="off"></span>' : '<span class="muted">Không giới hạn thời gian</span>'}
         <button class="btn btn-primary btn-sm" id="x-submit" type="button">Nộp bài</button></div>
       <div class="quiz"><div id="x-q"></div>
-        <div class="q-actions"><button class="btn btn-ghost" id="x-prev" type="button">← Câu trước</button>
+        <div class="q-actions"><button class="btn btn-ghost" id="x-prev" type="button">${icon('arrow-left', { size: 18 })}<span>Câu trước</span></button>
           <button class="btn btn-secondary btn-sm" id="x-flag" type="button">Đánh dấu xem lại</button>
-          <button class="btn btn-primary" id="x-next" type="button">Câu tiếp →</button></div>
+          <button class="btn btn-primary" id="x-next" type="button"><span>Câu tiếp</span>${icon('arrow-right', { size: 18 })}</button></div>
         <div class="card" style="margin-top:16px"><b style="font-size:14px">Danh sách câu</b><div class="q-nav" id="x-nav" style="margin-top:10px"></div>
           <p class="muted" style="font-size:13px;margin:8px 0 0">Ô hồng: đã trả lời · chấm vàng: đánh dấu xem lại</p></div></div>`;
     const nav = () => {
@@ -110,7 +111,7 @@ export async function render(root, ctx) {
     const show = () => {
       renderQuestion($('#x-q', root), qs[i], { mode: 'exam', value: ans[i], onAnswer: (v) => { ans[i] = v; nav(); } });
       $('#x-prev', root).disabled = i === 0;
-      $('#x-next', root).textContent = i === qs.length - 1 ? 'Câu cuối' : 'Câu tiếp →';
+      $('#x-next', root).innerHTML = i === qs.length - 1 ? '<span>Câu cuối</span>' : `<span>Câu tiếp</span>${icon('arrow-right', { size: 18 })}`;
       $('#x-next', root).disabled = i === qs.length - 1;
       $('#x-flag', root).textContent = flag[i] ? 'Bỏ đánh dấu' : 'Đánh dấu xem lại';
       nav();
@@ -154,11 +155,11 @@ export async function render(root, ctx) {
       await P.log(`${meta.kind === 'random' ? 'Đề luyện tập' : meta.title}: ${score}/100 điểm`, ctx.level, 'exams');
       root.innerHTML = `
         <div class="quiz"><div class="card" style="text-align:center">
-          ${timeout ? '<p class="badge is-review">Hết giờ — bài đã được nộp tự động</p>' : ''}
-          <img src="${mascot(score >= 80 ? 'excited' : score >= 50 ? 'thinking' : 'confused')}" alt="" style="width:110px;margin:8px auto">
+          ${timeout ? '<p class="badge is-review">Hết giờ, bài đã được nộp tự động</p>' : ''}
+          <div class="result-mascot">${baozi(score >= 80 ? 'celebrate' : score >= 50 ? 'happy' : 'cheer', { size: 120, cls: 'bz-play result-bz' })}</div>
           <div class="score-big">${score}<span style="font-size:22px;color:var(--color-text-muted)">/100</span></div>
           <p class="muted">${right} đúng · ${qs.length - right - unanswered} sai · ${unanswered} chưa làm · ${fmtDuration(dur)}</p>
-          <p class="muted" style="font-size:13px">${meta.kind === 'random' ? 'Đề luyện tập ngẫu nhiên — kết quả chỉ mang tính tham khảo, không phải điểm thi HSK chính thức.' : ''}</p>
+          <p class="muted" style="font-size:13px">${meta.kind === 'random' ? 'Đề luyện tập ngẫu nhiên. Kết quả chỉ mang tính tham khảo, không phải điểm thi HSK chính thức.' : ''}</p>
           <table class="table-plain" style="margin:12px 0;text-align:left"><tr><th>Dạng câu hỏi</th><th>Đúng</th><th style="width:40%">Tỉ lệ</th></tr>
             ${Object.entries(by).map(([k, v]) => `<tr><td>${SKILLS[k] || k}</td><td>${v.right}/${v.total}</td><td><div class="bar ${pct(v.right, v.total) >= 70 ? 'mint' : ''}"><i style="width:${pct(v.right, v.total)}%"></i></div></td></tr>`).join('')}</table>
           <div class="btn-row" style="justify-content:center"><button class="btn btn-primary" data-new type="button">Làm đề mới</button><a class="btn btn-secondary" href="#progress">Xem tiến độ</a></div>
@@ -167,7 +168,7 @@ export async function render(root, ctx) {
         <div id="x-review" style="display:grid;gap:12px"></div></div>`;
       root.querySelector('[data-new]').onclick = setup;
       const rv = $('#x-review', root);
-      qs.forEach((q, k) => { const d = document.createElement('div'); d.innerHTML = `<p style="margin:0 0 4px;font-weight:800">Câu ${k + 1} ${ok[k] ? '✓' : ans[k] == null ? '— chưa làm' : '✗'}</p>`; const b = document.createElement('div'); d.append(b); rv.append(d); renderQuestion(b, q, { mode: 'practice', value: ans[k] ?? '__none__', reveal: true }); });
+      qs.forEach((q, k) => { const d = document.createElement('div'); d.innerHTML = `<p style="margin:0 0 4px;font-weight:800">Câu ${k + 1} ${ok[k] ? '✓' : ans[k] == null ? '- chưa làm' : '✗'}</p>`; const b = document.createElement('div'); d.append(b); rv.append(d); renderQuestion(b, q, { mode: 'practice', value: ans[k] ?? '__none__', reveal: true }); });
       window.scrollTo({ top: 0 });
     }
   }

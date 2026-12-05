@@ -49,7 +49,7 @@ export async function render(root, ctx) {
     const prev = grammar.items[idx - 1], next = grammar.items[idx + 1];
     ctx.actions.innerHTML = '';
     root.innerHTML = `
-      <a class="back-link" href="#grammar">← Danh sách ngữ pháp</a>
+      <a class="back-link" href="#grammar">${icon('arrow-left', { size: 18 })}<span>Danh sách ngữ pháp</span></a>
       <div class="card">
         <div class="q-meta"><span class="badge is-learning">Bài ${g.lesson}</span><span class="badge">${esc(g.type)}</span><span class="badge is-review">Bản nháp</span></div>
         <h2 style="margin:0">${esc(g.name_vi)}</h2>
@@ -68,8 +68,8 @@ export async function render(root, ctx) {
         <div id="g-ex"></div>
       </div>
       <div class="nav-row">
-        ${prev ? `<a class="btn btn-ghost" href="#grammar?id=${prev.id}">← ${esc(prev.name_vi)}</a>` : '<span></span>'}
-        ${next ? `<a class="btn btn-ghost" href="#grammar?id=${next.id}">${esc(next.name_vi)} →</a>` : '<span></span>'}
+        ${prev ? `<a class="btn btn-ghost" href="#grammar?id=${prev.id}">${icon('arrow-left', { size: 18 })}<span>${esc(prev.name_vi)}</span></a>` : '<span></span>'}
+        ${next ? `<a class="btn btn-ghost" href="#grammar?id=${next.id}"><span>${esc(next.name_vi)}</span>${icon('arrow-right', { size: 18 })}</a>` : '<span></span>'}
       </div>`;
     bindSpeak(root, (k) => g.examples[Number(k.slice(1))]?.zh);
     getBank(ctx).then(bank => {

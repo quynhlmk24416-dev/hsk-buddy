@@ -1,11 +1,11 @@
 // Ngân hàng câu hỏi.
-// 1) Câu hỏi TỰ SINH từ dữ liệu (từ vựng, bộ thủ, phát âm, câu ví dụ) — origin: 'generated'.
-// 2) Câu hỏi BIÊN SOẠN trong data/hskN/exercises.json (ngữ pháp, đọc hiểu) — origin: 'curated'.
+// 1) Câu hỏi TỰ SINH từ dữ liệu (từ vựng, bộ thủ, phát âm, câu ví dụ) - origin: 'generated'.
+// 2) Câu hỏi BIÊN SOẠN trong data/hskN/exercises.json (ngữ pháp, đọc hiểu) - origin: 'curated'.
 // Mỗi mẫu câu hỏi có id cố định → đề không lặp câu; khi không đủ câu sẽ báo rõ (xem exams.js).
 import { shuffle, sample, toneOf, uniq } from './util.js';
 
 export const SKILLS = {
-  vocabulary: 'Từ vựng', grammar: 'Ngữ pháp', radical: 'Bộ thủ', pronunciation: 'Phát âm', sentence: 'Luyện câu', reading: 'Đọc hiểu',
+  vocabulary: 'Từ vựng', grammar: 'Ngữ pháp', radical: 'Bộ thủ', pronunciation: 'Phát âm', sentence: 'Luyện câu', reading: 'Đọc hiểu', dialogue: 'Giao tiếp',
 };
 export const KINDS = {
   v_meaning: 'Chọn nghĩa của từ', v_hanzi: 'Chọn chữ Hán theo nghĩa', v_pinyin: 'Chọn pinyin đúng', v_listen: 'Nghe và chọn từ', v_hanviet: 'Chọn âm Hán Việt',
@@ -13,10 +13,11 @@ export const KINDS = {
   r_meaning: 'Nghĩa của bộ thủ', r_in_char: 'Bộ thủ trong chữ',
   s_reorder: 'Sắp xếp thành câu', s_zh_vi: 'Dịch Trung → Việt', s_vi_zh: 'Dịch Việt → Trung', s_fill: 'Điền từ còn thiếu',
   g_curated: 'Ngữ pháp', rd_curated: 'Đọc hiểu',
+  dl_reply: 'Chọn câu đáp phù hợp', dl_listen: 'Nghe và chọn câu đúng', dl_meaning: 'Hiểu câu giao tiếp',
 };
 
 const opt = (value, label = value, hanzi = false) => ({ value, label, hanzi });
-const PUNCT = /[。，？！、：；“”—\s]/g;
+const PUNCT = /[。，？！、：；“”\u2014\s]/g;
 const INITIALS = ['zh', 'ch', 'sh', 'b', 'p', 'm', 'f', 'd', 't', 'n', 'l', 'g', 'k', 'h', 'j', 'q', 'x', 'r', 'z', 'c', 's'];
 const CONFUSE = { b: ['p', 'm', 'f'], p: ['b', 'm', 'f'], d: ['t', 'n', 'l'], t: ['d', 'n', 'l'], n: ['l', 'd', 't'], l: ['n', 'd', 'r'], g: ['k', 'h', 'j'], k: ['g', 'h', 'q'], h: ['g', 'k', 'f'],
   j: ['q', 'x', 'zh'], q: ['j', 'x', 'ch'], x: ['j', 'q', 'sh'], zh: ['z', 'ch', 'j'], ch: ['c', 'zh', 'q'], sh: ['s', 'x', 'r'], r: ['l', 'sh', 'zh'], z: ['zh', 'c', 'j'], c: ['ch', 'z', 'q'], s: ['sh', 'x', 'z'], m: ['n', 'b', 'f'], f: ['h', 'p', 'b'] };
@@ -24,7 +25,7 @@ const stripTone = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').normalize('N
 const initialOf = (py) => { const s = stripTone(py.toLowerCase()); return INITIALS.find(i => s.startsWith(i)) || ''; };
 
 /** Dựng toàn bộ mẫu câu hỏi cho một cấp độ. Trả về [{ id, skill, kind, lesson, difficulty, origin, review, make() }] */
-export function buildBank({ vocab, radicals, exercises }) {
+export function buildBank({ vocab, radicals, exercises, dialogues }) {
   const V = vocab.items.filter(v => !v.proper_noun);
   const bank = [];
   const lessonOf = (it) => Math.min(...it.lessons);
@@ -32,11 +33,11 @@ export function buildBank({ vocab, radicals, exercises }) {
 
   for (const it of V) {
     const les = lessonOf(it);
-    const base = { lesson: les, lessons: it.lessons, origin: 'generated', review: 'source', refs: { vocab: it.id } };
+    const base = { lesson: les, lessons: it.lessons, origin: 'generated', review: 'source', refs: { vocab: it.id }, pic: it.pic };
     bank.push({ ...base, id: `v_meaning:${it.id}`, skill: 'vocabulary', kind: 'v_meaning', difficulty: 1, make: () => ({
       prompt: 'Từ này có nghĩa là gì?', big: it.hanzi, audio: it,
       options: shuffle([opt(it.meaning_vi), ...others(it, 3, 'meaning_vi').map(x => opt(x.meaning_vi))]), answer: it.meaning_vi,
-      explanation: `${it.hanzi} (${it.pinyin}) — ${it.meaning_vi}.` }) });
+      explanation: `${it.hanzi} (${it.pinyin}) - ${it.meaning_vi}.` }) });
     bank.push({ ...base, id: `v_hanzi:${it.id}`, skill: 'vocabulary', kind: 'v_hanzi', difficulty: 2, make: () => ({
       prompt: `Chữ Hán nào có nghĩa “${it.meaning_vi}”?`,
       options: shuffle([opt(it.hanzi, it.hanzi, true), ...others(it, 3, 'hanzi').map(x => opt(x.hanzi, x.hanzi, true))]), answer: it.hanzi,
@@ -50,20 +51,20 @@ export function buildBank({ vocab, radicals, exercises }) {
     bank.push({ ...base, id: `v_listen:${it.id}`, skill: 'vocabulary', kind: 'v_listen', difficulty: 2, make: () => ({
       prompt: 'Nghe và chọn từ đúng', listen: it, audio: it,
       options: shuffle([opt(it.hanzi, it.hanzi, true), ...others(it, 3, 'hanzi').map(x => opt(x.hanzi, x.hanzi, true))]), answer: it.hanzi,
-      explanation: `Bạn vừa nghe: ${it.hanzi} (${it.pinyin}) — ${it.meaning_vi}.` }) });
+      explanation: `Bạn vừa nghe: ${it.hanzi} (${it.pinyin}) - ${it.meaning_vi}.` }) });
     bank.push({ ...base, id: `v_hanviet:${it.id}`, skill: 'vocabulary', kind: 'v_hanviet', difficulty: 2, review: 'draft', make: () => ({
       prompt: 'Âm Hán Việt của từ này là gì?', big: it.hanzi,
       options: shuffle([opt(it.han_viet), ...others(it, 3, 'han_viet').map(x => opt(x.han_viet))]), answer: it.han_viet,
-      explanation: `${it.hanzi} — Hán Việt: ${it.han_viet} (${it.meaning_vi}).` }) });
+      explanation: `${it.hanzi} - Hán Việt: ${it.han_viet} (${it.meaning_vi}).` }) });
 
-    // Phát âm: chỉ dùng từ một âm tiết có thanh 1–4
+    // Phát âm: chỉ dùng từ một âm tiết có thanh 1-4
     const syl = it.pinyin.split('/').pop();
     if ([...it.hanzi].length === 1 && !/\s/.test(syl) && toneOf(syl)) {
       const t = toneOf(syl);
       bank.push({ ...base, id: `p_tone:${it.id}`, skill: 'pronunciation', kind: 'p_tone', difficulty: 2, make: () => ({
         prompt: 'Nghe và chọn thanh điệu đúng', listen: it, audio: it, sub: `Âm tiết: ${stripTone(syl)}`,
         options: [1, 2, 3, 4].map(n => opt(String(n), `Thanh ${n}`)), answer: String(t), twoCol: true,
-        explanation: `${it.hanzi} đọc là ${syl} — thanh ${t}.` }) });
+        explanation: `${it.hanzi} đọc là ${syl}, thanh ${t}.` }) });
       const ini = initialOf(syl);
       if (ini && CONFUSE[ini]) {
         bank.push({ ...base, id: `p_initial:${it.id}`, skill: 'pronunciation', kind: 'p_initial', difficulty: 3, make: () => {
@@ -83,7 +84,7 @@ export function buildBank({ vocab, radicals, exercises }) {
     bank.push({ ...base, id: `r_meaning:${r.id}`, skill: 'radical', kind: 'r_meaning', difficulty: 1, make: () => ({
       prompt: 'Bộ thủ này có nghĩa là gì?', big: r.display,
       options: shuffle([opt(r.meaning_vi), ...sample(R.filter(x => x.id !== r.id), 3).map(x => opt(x.meaning_vi))]), answer: r.meaning_vi,
-      explanation: `${r.display} — bộ ${r.han_viet} (${r.pinyin}): ${r.meaning_vi}.` }) });
+      explanation: `${r.display} - bộ ${r.han_viet} (${r.pinyin}): ${r.meaning_vi}.` }) });
     for (const ex of (r.hsk1_examples || []).filter(e => e.char !== r.radical && !r.variants.includes(e.char)).slice(0, 4)) {
       bank.push({ ...base, id: `r_in_char:${r.id}:${ex.char}`, skill: 'radical', kind: 'r_in_char', difficulty: 2, make: () => ({
         prompt: 'Chữ này có bộ thủ nào?', big: ex.char, sub: `Trong từ: ${ex.word}`,
@@ -92,7 +93,7 @@ export function buildBank({ vocab, radicals, exercises }) {
     }
   }
 
-  // Câu (từ câu ví dụ ngữ pháp — bản nháp)
+  // Câu (từ câu ví dụ ngữ pháp - bản nháp)
   const S = exercises.sentences || [];
   const vocabSet = new Map(V.map(v => [v.hanzi, v]));
   for (const s of S) {
@@ -100,7 +101,7 @@ export function buildBank({ vocab, radicals, exercises }) {
     if (s.tokens.length >= 3) {
       bank.push({ ...base, id: `s_reorder:${s.id}`, skill: 'sentence', kind: 's_reorder', difficulty: s.tokens.length > 5 ? 3 : 2, make: () => ({
         prompt: 'Sắp xếp các từ thành câu đúng', sub: `Nghĩa: ${s.vi}`, tokens: shuffleNotSame(s.tokens), answer: s.zh.replace(PUNCT, ''), full: s.zh,
-        explanation: `${s.zh} — ${s.pinyin}` }) });
+        explanation: `${s.zh} - ${s.pinyin}` }) });
     }
     const peers = S.filter(x => x.id !== s.id);
     bank.push({ ...base, id: `s_zh_vi:${s.id}`, skill: 'sentence', kind: 's_zh_vi', difficulty: 2, make: () => ({
@@ -132,6 +133,7 @@ export function buildBank({ vocab, radicals, exercises }) {
         bigText: q.type === 'fill' ? q.prompt : null, passage: p, sub: isR ? q.prompt_pinyin : null,
         options: shuffle(q.options.map(o => opt(o, o, /[一-鿿]/.test(o)))), answer: q.answer, explanation: q.explanation }) });
   }
+  bank.push(...dialogueTemplates(dialogues));
   return bank;
 }
 
@@ -154,6 +156,39 @@ export function filterBank(bank, f = {}) {
     (!f.lessons?.length || t.lesson == null || (t.lessons || [t.lesson]).some(l => f.lessons.includes(l))) &&
     (!f.difficulty || String(t.difficulty) === String(f.difficulty)) &&
     (f.includeDraft !== false || t.review !== 'draft'));
+}
+
+/** Câu hỏi từ hội thoại giáo trình (chỉ dùng câu có thật trong sách). */
+export function dialogueTemplates(dialogues) {
+  const out = [];
+  if (!dialogues) return out;
+  const all = dialogues.items.flatMap(d => d.lines.map((l, i) => ({ ...l, d, i })));
+  const audioOf = (l) => ({ dialogue: `${l.voice}:${l.say || l.zh}`, hanzi: l.say || l.zh });
+  const near = (l, n, pool = all) => sample(pool.filter(x => x.zh !== l.zh && Math.abs(x.zh.length - l.zh.length) <= 8), n);
+  for (const d of dialogues.items) {
+    const base = { lesson: d.lesson, lessons: [d.lesson], origin: 'generated', review: 'source', skill: 'dialogue', refs: { dialogue: d.id } };
+    d.lines.forEach((l, i) => {
+      const next = d.lines[i + 1];
+      const L = { ...l, d, i };
+      if (next && next.speaker !== l.speaker && /[？?]$/.test(l.zh)) {
+        out.push({ ...base, id: `dl_reply:${d.id}:${i}`, kind: 'dl_reply', difficulty: 2, make: () => ({
+          prompt: `Chọn câu đáp phù hợp (${d.title_vi})`, bigText: l.zh, sub: l.pinyin, audio: audioOf(l),
+          options: shuffle([opt(next.zh, next.zh, true), ...near(next, 3).map(x => opt(x.zh, x.zh, true))]), answer: next.zh,
+          explanation: `${l.zh} - ${l.vi} → ${next.zh} (${next.vi})` }) });
+      }
+      if (l.zh.length >= 4) {
+        out.push({ ...base, id: `dl_listen:${d.id}:${i}`, kind: 'dl_listen', difficulty: 2, make: () => ({
+          prompt: 'Nghe và chọn câu đúng', listen: audioOf(l), audio: audioOf(l),
+          options: shuffle([opt(l.zh, l.zh, true), ...near(L, 3, all.filter(x => x.d.lesson <= d.lesson + 1)).map(x => opt(x.zh, x.zh, true))]), answer: l.zh,
+          explanation: `${l.zh} - ${l.pinyin} - ${l.vi}` }) });
+        out.push({ ...base, id: `dl_meaning:${d.id}:${i}`, kind: 'dl_meaning', difficulty: 1, make: () => ({
+          prompt: 'Câu này có nghĩa là gì?', bigText: l.zh, sub: l.pinyin, audio: audioOf(l),
+          options: shuffle([opt(l.vi), ...sample(all.filter(x => x.vi !== l.vi), 3).map(x => opt(x.vi))]), answer: l.vi,
+          explanation: `${l.zh} - ${l.vi}` }) });
+      }
+    });
+  }
+  return out;
 }
 
 export function instantiate(t) { return { ...t, ...t.make() }; }

@@ -13,8 +13,52 @@ const LEVELS = [1, 2, 3, 4, 5, 6];
 
 /**
  * Header. active: 'home' | 'learn' | 'exams' | 'stats'; level: số cấp độ đang xem (nếu có).
- * Nút "Cập nhật dữ liệu" phát sự kiện 'hsk:update' — trang chủ xử lý, trang khác chuyển về trang chủ.
+ * Nút "Cập nhật dữ liệu" phát sự kiện 'hsk:update' - trang chủ xử lý, trang khác chuyển về trang chủ.
  */
+// ---------------- Link gọn ----------------
+// Thanh địa chỉ luôn chỉ hiện trang gốc (ví dụ …github.io/hsk-buddy/). Vị trí thật (trang + phân hệ)
+// được lưu trong history.state.real, nên Quay lại / Tiến tới / Tải lại trang vẫn về đúng chỗ.
+const DOC_URL = location.href; // địa chỉ thật của tài liệu đang mở
+const norm = (u) => { const x = new URL(u, DOC_URL); return x.origin + x.pathname.replace(/index\.html$/, ''); };
+export function realUrl() { return new URL(history.state?.real || DOC_URL); }
+
+let cleanOn = false;
+export function enableCleanUrl() {
+  if (cleanOn || location.protocol === 'file:') return;
+  cleanOn = true;
+  history.replaceState({ real: realUrl().href }, '', ROOT.href);
+  document.addEventListener('click', (e) => {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    const a = e.target.closest('a[href]');
+    if (!a || a.target === '_blank' || a.hasAttribute('download')) return;
+    const u = new URL(a.getAttribute('href'), realUrl().href);
+    if (u.origin !== location.origin || !u.pathname.startsWith(ROOT.pathname)) return;
+    e.preventDefault();
+    navigate(u.href);
+  });
+  window.addEventListener('popstate', (e) => {
+    const r = e.state?.real;
+    if (!r) return;
+    if (norm(r) !== norm(DOC_URL)) location.replace(r);
+    else afterRoute(new URL(r));
+  });
+}
+
+/** Đi tới một địa chỉ trong website mà không làm lộ đường dẫn trên thanh địa chỉ. */
+export function navigate(url) {
+  const u = new URL(url, realUrl().href);
+  if (!cleanOn) { location.href = u.href; return; }
+  if (norm(u.href) !== norm(DOC_URL)) { location.href = u.href; return; }
+  history.pushState({ real: u.href }, '', ROOT.href);
+  afterRoute(u);
+}
+function afterRoute(u) {
+  document.dispatchEvent(new CustomEvent('hsk:route'));
+  const id = decodeURIComponent(u.hash.slice(1)).split('?')[0];
+  const el = id && document.getElementById(id);
+  if (el && !el.closest('[hidden]')) el.scrollIntoView();
+}
+
 let swRegistered = false;
 function registerSW() {
   if (swRegistered || !('serviceWorker' in navigator) || location.protocol === 'file:') return;
@@ -24,13 +68,14 @@ function registerSW() {
 
 export function renderHeader(active, level = null, manifest = null) {
   registerSW();
+  enableCleanUrl();
   const header = document.querySelector('[data-site-header]');
   if (!header) return;
   header.className = 'site-header';
   const lvStatus = (n) => manifest?.levels?.find(l => l.level === n)?.status;
   header.innerHTML = `
     <div class="container bar">
-      <a class="brand" href="${href('index.html')}" aria-label="HSK Buddy — Trang chủ">
+      <a class="brand" href="${href('index.html')}" aria-label="HSK Buddy - Trang chủ">
         <img src="${mascot('badge-96')}" alt="" width="44" height="44">
         <span class="brand-name">HSK <b>Buddy</b></span>
       </a>
@@ -74,7 +119,7 @@ export function renderHeader(active, level = null, manifest = null) {
 
   header.querySelector('[data-update-btn]').addEventListener('click', (e) => {
     const handled = !document.dispatchEvent(new CustomEvent('hsk:update', { cancelable: true, detail: { button: e.currentTarget } }));
-    if (!handled) location.href = href('index.html#data');
+    if (!handled) navigate(href('index.html#data'));
   });
 }
 
@@ -120,12 +165,12 @@ export function emptyState({ title, text = '', face = 'thinking', action = '' })
 }
 
 export function formatDate(iso) {
-  if (!iso) return '—';
+  if (!iso) return '-';
   const d = new Date(iso);
   if (Number.isNaN(d.getTime())) return iso;
   return d.toLocaleString('vi-VN', { dateStyle: 'medium', timeStyle: 'short' });
 }
 
 export function showError(container, err) {
-  container.innerHTML = `<div class="notice"><img src="${mascot('confused')}" alt=""><div><b>Không tải được dữ liệu</b><p>${esc(err.message)}. Nếu đang mở file trực tiếp (file://), hãy chạy bằng start-local — xem README.</p></div></div>`;
+  container.innerHTML = `<div class="notice"><img src="${mascot('confused')}" alt=""><div><b>Không tải được dữ liệu</b><p>${esc(err.message)}. Nếu đang mở file trực tiếp (file://), hãy chạy bằng start-local - xem README.</p></div></div>`;
 }

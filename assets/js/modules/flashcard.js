@@ -1,10 +1,11 @@
 // Phân hệ Flashcard: 3 chiều học, nhiều phạm vi, lật thẻ, tự đánh giá, lặp lại ngắt quãng SM-2.
+import { baozi } from '../core/baozi.js';
 import { esc, mascot } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import * as P from '../core/progress.js';
 import { isDue } from '../core/srs.js';
 import { speak } from '../core/audio.js';
-import { $, shuffle, lessonOptions, segButtons, onSeg, fmtDuration } from '../core/util.js';
+import { $, shuffle, lessonOptions, segButtons, onSeg, fmtDuration, picHtml } from '../core/util.js';
 
 const MODES = [['hz', 'Hán tự → Nghĩa'], ['vi', 'Nghĩa → Hán tự'], ['py', 'Pinyin → Hán tự']];
 const SCOPES = [['all', 'Tất cả'], ['due', 'Đến hạn ôn'], ['weak', 'Chưa nhớ'], ['fav', 'Yêu thích']];
@@ -79,11 +80,11 @@ export async function render(root, ctx) {
 
     function front(it) {
       if (cfg.mode === 'hz') return `<div class="big">${esc(it.hanzi)}</div><div class="hint">Nhớ nghĩa và pinyin rồi bấm để lật</div>`;
-      if (cfg.mode === 'vi') return `<div class="mid">${esc(it.meaning_vi)}</div><div class="hint">${esc(it.han_viet ? 'Hán Việt: ' + it.han_viet : '')}</div><div class="hint">Nhớ chữ Hán rồi bấm để lật</div>`;
+      if (cfg.mode === 'vi') return `${picHtml(it)}<div class="mid">${esc(it.meaning_vi)}</div><div class="hint">${esc(it.han_viet ? 'Hán Việt: ' + it.han_viet : '')}</div><div class="hint">Nhớ chữ Hán rồi bấm để lật</div>`;
       return `<div class="mid pinyin">${esc(it.pinyin)}</div><div class="hint">Nhớ chữ Hán và nghĩa rồi bấm để lật</div>`;
     }
     function back(it) {
-      return `<div class="big" style="font-size:clamp(48px,12vw,72px)">${esc(it.hanzi)}</div>
+      return `${picHtml(it)}<div class="big" style="font-size:clamp(48px,12vw,72px)">${esc(it.hanzi)}</div>
         <div class="pinyin" style="font-size:20px">${esc(it.pinyin)}</div>
         <div style="font-weight:700">${esc(it.meaning_vi)}</div>
         <div class="hint">Hán Việt: ${esc(it.han_viet)} · Bài ${it.lessons.join(', ')}</div>
@@ -108,9 +109,9 @@ export async function render(root, ctx) {
             <button class="btn btn-good" data-r="good" type="button">Đã nhớ<small>phím 3</small></button>
           </div>
           <div class="nav-row">
-            <button class="btn btn-ghost" id="fc-prev" type="button"${historyStack.length ? '' : ' disabled'}>← Thẻ trước</button>
+            <button class="btn btn-ghost" id="fc-prev" type="button"${historyStack.length ? '' : ' disabled'}>${icon('arrow-left', { size: 18 })}<span>Thẻ trước</span></button>
             <button class="btn btn-secondary btn-sm" id="fc-speak" type="button">${icon('audio-lines', { size: 18 })} Nghe</button>
-            <button class="btn btn-ghost" id="fc-next" type="button">Bỏ qua →</button>
+            <button class="btn btn-ghost" id="fc-next" type="button"><span>Bỏ qua</span>${icon('arrow-right', { size: 18 })}</button>
           </div>
           <div class="nav-row"><span class="muted" style="font-size:13px">Phím tắt: Space lật thẻ · 1/2/3 chấm · ←/→ chuyển thẻ</span>
             <button class="btn btn-ghost btn-sm" id="fc-end" type="button">Kết thúc phiên</button></div>
@@ -156,7 +157,7 @@ export async function render(root, ctx) {
       }
       root.innerHTML = `
         <div class="fc-wrap"><div class="card" style="text-align:center">
-          <img src="${mascot(result.again > result.good ? 'thinking' : 'excited')}" alt="" style="width:110px;margin:0 auto 8px">
+          <div class="result-mascot">${baozi(result.again > result.good ? 'try' : 'celebrate', { size: 120, cls: 'bz-play' })}</div>
           <h2 style="margin:0 0 6px">Xong phiên học!</h2>
           <p class="muted">${total} thẻ trong ${fmtDuration(dur)}</p>
           <div class="stat-row" style="justify-content:center">

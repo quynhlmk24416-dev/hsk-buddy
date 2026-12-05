@@ -3,6 +3,12 @@ import { esc } from './ui.js';
 import { icon } from './icons.js';
 import { speak } from './audio.js';
 import { check, SKILLS, KINDS } from './questions.js';
+import { baozi } from './baozi.js';
+import { picHtml } from './util.js';
+
+const OK_FACES = ['celebrate', 'excited', 'happy', 'love'];
+const NO_FACES = ['confused', 'try', 'cheer'];
+const pickFace = (arr) => arr[Math.floor(Math.random() * arr.length)];
 
 const KEYS = 'ABCD';
 
@@ -19,11 +25,12 @@ export function renderQuestion(el, q, { mode = 'practice', value = null, onAnswe
       ${showMeta ? `<div class="q-meta"><span class="badge is-learning">${SKILLS[q.skill] || q.skill}</span><span class="badge">${KINDS[q.kind] || ''}</span>
         ${q.lesson ? `<span class="badge">Bài ${q.lesson}</span>` : ''}<span class="badge">Độ khó ${q.difficulty}</span>
         ${draft ? '<span class="badge is-review" title="Nội dung biên soạn đang chờ duyệt">Bản nháp</span>' : ''}</div>` : ''}
-      ${q.passage ? `<div class="example" style="margin-bottom:12px"><div class="zh">${esc(q.passage.text)}</div>
+      ${q.passage ? `<div class="example passage" style="margin-bottom:12px"><div class="zh">${esc(q.passage.text)}</div>
         <details style="margin-top:6px"><summary class="muted" style="cursor:pointer;font-size:14px">Xem pinyin / nghĩa</summary><div class="py">${esc(q.passage.pinyin)}</div><div class="vi">${esc(q.passage.vi)}</div></details></div>` : ''}
+      ${q.kind === 'v_hanzi' && q.pic ? `<div class="q-pic">${picHtml({ pic: q.pic })}</div>` : ''}
       <p class="q-prompt">${esc(q.prompt)}</p>
       ${q.big ? `<div class="q-big">${esc(q.big)}</div>` : ''}
-      ${q.bigText ? `<div class="q-big" style="font-size:clamp(24px,5vw,32px)">${esc(q.bigText)}</div>` : ''}
+      ${q.bigText ? `<div class="q-big q-sent">${esc(q.bigText)}</div>` : ''}
       ${q.sub ? `<p class="q-sub" style="text-align:${q.big || q.bigText ? 'center' : 'left'}">${esc(q.sub)}</p>` : ''}
       ${q.listen || q.audio && (q.bigText || q.big) ? `<div style="text-align:center;margin-bottom:8px"><button type="button" class="btn ${q.listen ? 'btn-primary' : 'btn-secondary btn-sm'}" data-play>${icon('audio-lines', { size: 20 })} ${q.listen ? 'Nghe' : 'Nghe đọc'}</button></div>` : ''}
       <div data-body></div>
@@ -38,7 +45,8 @@ export function renderQuestion(el, q, { mode = 'practice', value = null, onAnswe
   const finish = (v) => {
     const ok = check(q, v);
     if (mode === 'practice' || reveal) {
-      fb.innerHTML = `<div class="feedback ${ok ? 'ok' : 'no'}"><b>${ok ? 'Chính xác!' : 'Chưa đúng.'}</b>${!ok ? ` Đáp án: <span class="hanzi">${esc(q.full || label(q, q.answer))}</span>` : ''}<p>${esc(q.explanation || '')}</p></div>`;
+      const face = baozi(pickFace(ok ? OK_FACES : NO_FACES), { size: 64, cls: 'bz-play', title: ok ? 'Baozi khen bạn' : 'Baozi động viên bạn' });
+      fb.innerHTML = `<div class="feedback ${ok ? 'ok' : 'no'}">${face}<div><b>${ok ? 'Chính xác!' : 'Chưa đúng, cố lên nhé!'}</b>${!ok ? ` Đáp án: <span class="hanzi">${esc(q.full || label(q, q.answer))}</span>` : ''}<p>${esc(q.explanation || '')}</p></div>${q.pic ? picHtml({ pic: q.pic }, { cls: 'fb-pic' }) : ''}</div>`;
     }
     return ok;
   };

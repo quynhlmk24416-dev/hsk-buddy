@@ -1,4 +1,5 @@
 // Phân hệ Bộ thủ: tra cứu, tìm kiếm/lọc, chi tiết (nội dung giữ nguyên theo PowerPoint), flashcard, bài tập nhận diện và ghép bộ thủ với chữ.
+import { baozi } from '../core/baozi.js';
 import { esc, href, mascot } from '../core/ui.js';
 import { icon } from '../core/icons.js';
 import * as P from '../core/progress.js';
@@ -54,13 +55,13 @@ export async function render(root, ctx) {
         <div id="r-anim" style="width:120px;height:120px;margin-left:auto"></div></div>
       <dl class="kv">
         <dt>Dạng</dt><dd><span class="hanzi">${esc([r.radical, ...r.variants].join('  '))}</span></dd>
-        <dt>Số nét</dt><dd>${r.stroke_count ?? '—'}${Object.entries(r.variant_strokes || {}).map(([v, n]) => n ? ` · ${v}: ${n} nét` : '').join('')}</dd>
-        <dt>Vị trí</dt><dd>${esc(r.common_position || '—')}</dd>
+        <dt>Số nét</dt><dd>${r.stroke_count ?? '-'}${Object.entries(r.variant_strokes || {}).map(([v, n]) => n ? ` · ${v}: ${n} nét` : '').join('')}</dd>
+        <dt>Vị trí</dt><dd>${esc(r.common_position || '-')}</dd>
         ${r.mnemonic ? `<dt>Mẹo nhớ</dt><dd>${esc(r.mnemonic)}</dd>` : ''}
-        <dt>Nguồn</dt><dd class="muted" style="font-size:13.5px">PowerPoint slide ${r.source.slide}; số nét/vị trí/ví dụ: Make Me a Hanzi (chờ duyệt)</dd>
       </dl>
-      ${r.hsk1_examples?.length ? `<p style="font-weight:800;margin:0 0 8px">Chữ HSK 1 chứa bộ này</p><div class="btn-row">${r.hsk1_examples.map(e => `<a class="btn btn-secondary btn-sm" href="#writing?c=${encodeURIComponent(e.char)}" title="${esc(e.position || '')}"><span class="hanzi" style="font-size:20px">${esc(e.char)}</span> <span class="muted">${esc(e.word)}</span></a>`).join('')}</div>` : ''}
-      ${r.description_raw ? `<details style="margin-top:14px" open><summary style="cursor:pointer;font-weight:800">Giải thích (theo PowerPoint)</summary><p style="white-space:pre-line;font-size:14.5px">${esc(r.description_raw)}</p></details>` : ''}`, { label: 'Bộ ' + r.han_viet });
+      ${r.description_blocks?.length ? `<section class="rad-desc"><h3 class="rad-desc-title">Giải thích</h3>${renderBlocks(r.description_blocks)}</section>` : ''}
+      ${r.hsk1_examples?.length ? `<h3 class="rad-desc-title">Chữ HSK 1 chứa bộ này</h3><div class="btn-row">${r.hsk1_examples.map(e => `<a class="btn btn-secondary btn-sm" href="#writing?c=${encodeURIComponent(e.char)}" title="${esc(e.position || '')}"><span class="hanzi" style="font-size:20px">${esc(e.char)}</span> <span class="muted">${esc(e.word)}</span></a>`).join('')}</div>` : ''}
+`, { label: 'Bộ ' + r.han_viet });
     m.el.querySelectorAll('a[href^="#writing"]').forEach(a => a.addEventListener('click', () => m.close()));
     if (strokes.chars[r.radical]) {
       await loadScript(href('assets/vendor/hanzi-writer.min.js'));
@@ -70,7 +71,7 @@ export async function render(root, ctx) {
   }
 
   function flashcards() {
-    ctx.actions.innerHTML = `<button class="btn btn-ghost btn-sm" type="button">← Danh sách bộ thủ</button>`;
+    ctx.actions.innerHTML = `<button class="btn btn-ghost btn-sm" type="button">${icon('arrow-left', { size: 18 })}<span>Danh sách bộ thủ</span></button>`;
     ctx.actions.onclick = list;
     const deck = shuffle(items);
     let i = 0, flipped = false, result = { again: 0, hard: 0, good: 0 };
@@ -84,7 +85,7 @@ export async function render(root, ctx) {
           <div class="fc-face fc-back"><div class="big" style="font-size:56px">${esc(r.display)}</div><div class="pinyin" style="font-size:20px">${esc(r.pinyin)} · Bộ ${esc(r.han_viet)}</div><div style="font-weight:700">${esc(r.meaning_vi)}</div>${r.mnemonic ? `<div class="hint">${esc(r.mnemonic)}</div>` : ''}</div>
         </div></div>
         <div class="rate-row" id="rr" hidden><button class="btn btn-again" data-r="again" type="button">Chưa nhớ</button><button class="btn btn-hard" data-r="hard" type="button">Còn phân vân</button><button class="btn btn-good" data-r="good" type="button">Đã nhớ</button></div>
-        <div class="nav-row"><button class="btn btn-ghost" id="rp" type="button"${i ? '' : ' disabled'}>← Trước</button><button class="btn btn-ghost" id="rn" type="button">Bỏ qua →</button></div></div>`;
+        <div class="nav-row"><button class="btn btn-ghost" id="rp" type="button"${i ? '' : ' disabled'}>${icon('arrow-left', { size: 18 })}<span>Trước</span></button><button class="btn btn-ghost" id="rn" type="button"><span>Bỏ qua</span>${icon('arrow-right', { size: 18 })}</button></div></div>`;
       const flip = () => { flipped = !flipped; $('#rf', root).classList.toggle('flipped', flipped); $('#rr', root).hidden = !flipped; };
       $('#rf', root).onclick = flip;
       $('#rp', root).onclick = () => { i--; flipped = false; show(); };
@@ -99,7 +100,7 @@ export async function render(root, ctx) {
       if (i < deck.length) return show();
       await P.addHistory('flashcard', { level: ctx.level, mode: 'radical', total: deck.length, ...result });
       await P.log(`Flashcard bộ thủ: ${result.good}/${deck.length} đã nhớ`, ctx.level, 'radicals');
-      root.innerHTML = `<div class="fc-wrap"><div class="card" style="text-align:center"><img src="${mascot('excited')}" alt="" style="width:100px;margin:0 auto"><h2>Xong ${deck.length} thẻ bộ thủ!</h2><p class="muted">${result.good} đã nhớ · ${result.hard} phân vân · ${result.again} chưa nhớ</p><button class="btn btn-primary" type="button">Về danh sách</button></div></div>`;
+      root.innerHTML = `<div class="fc-wrap"><div class="card" style="text-align:center"><div class="result-mascot">${baozi('celebrate', { size: 110, cls: 'bz-play' })}</div><h2>Xong ${deck.length} thẻ bộ thủ!</h2><p class="muted">${result.good} đã nhớ · ${result.hard} phân vân · ${result.again} chưa nhớ</p><button class="btn btn-primary" type="button">Về danh sách</button></div></div>`;
       root.querySelector('button').onclick = list;
     };
     show();
@@ -110,7 +111,7 @@ export async function render(root, ctx) {
     const bank = await getBank(ctx);
     root.innerHTML = `<div class="card" style="max-width:620px">
       <p style="margin:0 0 8px;font-weight:800">Dạng bài</p>${segButtons('rk', [['mix', 'Trộn'], ['r_meaning', 'Nhận diện bộ thủ'], ['r_in_char', 'Ghép bộ thủ với chữ']], 'mix')}
-      <div class="btn-row" style="margin-top:16px"><button class="btn btn-primary" id="rq" type="button">Bắt đầu 15 câu</button><button class="btn btn-ghost" id="rb" type="button">← Danh sách</button></div></div>`;
+      <div class="btn-row" style="margin-top:16px"><button class="btn btn-primary" id="rq" type="button">Bắt đầu 15 câu</button><button class="btn btn-ghost" id="rb" type="button">${icon('arrow-left', { size: 18 })}<span>Danh sách</span></button></div></div>`;
     let kind = 'mix';
     onSeg(root, 'rk', v => { kind = v; });
     $('#rb', root).onclick = list;
@@ -122,4 +123,22 @@ export async function render(root, ctx) {
 
   list();
   return () => { if (keyHandler) document.removeEventListener('keydown', keyHandler); };
+}
+
+/** Trình bày phần giải thích bộ thủ (đã tách thành khối khi build dữ liệu). */
+function renderBlocks(blocks) {
+  const hz = (t) => esc(t).replace(/([\u2e80-\u2fdf\u3400-\u9fff]+)/g, '<span class="hanzi">$1</span>');
+  return blocks.map(b => {
+    switch (b.t) {
+      case 'h': return `<h4>${hz(b.text)}</h4>`;
+      case 'p': return `<p>${hz(b.text)}</p>`;
+      case 'ul': return `<ul>${b.items.map(i => `<li>${hz(i)}</li>`).join('')}</ul>`;
+      case 'kv': return `<p class="rad-kv"><b>${hz(b.k)}:</b> ${hz(b.v)}</p>`;
+      case 'note': return `<p class="rad-note">${icon('arrow-right', { size: 16 })}<span>${hz(b.text)}</span></p>`;
+      case 'tip': return `<p class="rad-tip">${icon('sparkles', { size: 18 })}<span><b>Mẹo nhớ:</b> ${hz(b.text)}</span></p>`;
+      case 'ex': return `<div class="rad-ex">${b.items.map(e => `<div class="rad-ex-item"><span class="hanzi zh">${esc(e.zh)}</span>${e.py ? `<span class="pinyin">${esc(e.py)}</span>` : ''}<span class="vi">${hz(e.vi)}</span></div>`).join('')}</div>`;
+      case 'char': return `<div class="rad-char"><span class="hanzi zh">${esc(b.zh)}</span><div><div class="pinyin">${esc(b.py)}</div>${b.parts ? `<div class="hanzi parts">${esc(b.parts)}</div>` : ''}<div>${hz(b.vi)}</div>${b.ex ? `<div class="muted"><span class="hanzi">${esc(b.ex.zh)}</span> ${esc(b.ex.py)} - ${esc(b.ex.vi)}</div>` : ''}</div></div>`;
+      default: return '';
+    }
+  }).join('');
 }
