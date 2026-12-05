@@ -10,17 +10,17 @@ Thư mục hsk-learning ──(kéo thả trên github.com)──► GitHub repo
 - **Repo public:** ai cũng xem được mã nguồn, dữ liệu JSON và website, không cần đăng nhập.
 - **Tiến độ học không công khai:** tiến độ lưu trong trình duyệt của từng người, không nằm trên GitHub.
 - **Website không xuất hiện trên Google:** các trang có thẻ `noindex`, nên chỉ người có link mới vào được.
-- **Không có file âm thanh trong repo:** phát âm dùng bản ghi của audio-cmn qua CDN, thiếu bản ghi thì dùng giọng máy của trình duyệt (xem mục cuối).
+- **Âm thanh nằm sẵn trong repo** (các file `data/hsk1/audio-*.mp3`, khoảng 12 MB), nên nghe được cả khi mất mạng (xem mục Âm thanh phát âm).
 
 | Giới hạn GitHub Pages (miễn phí) | Dự án dùng |
 |---|---|
-| Website tối đa 1 GB | khoảng 3 MB |
-| Băng thông khoảng 100 GB/tháng (giới hạn mềm) | Rất ít, chỉ có file chữ và ảnh nhỏ |
+| Website tối đa 1 GB | khoảng 16 MB |
+| Băng thông khoảng 100 GB/tháng (giới hạn mềm) | Rất ít: mỗi thiết bị tải gói âm thanh một lần rồi lưu lại |
 | Khoảng 10 lần build/giờ (giới hạn mềm) | Mỗi lần bạn lưu thay đổi là 1 lần build |
 
 ---
 
-## Bước 1 — Tạo repository public
+## Bước 1 - Tạo repository public
 1. Đăng nhập [github.com](https://github.com). Nếu chưa có tài khoản thì tạo mới, miễn phí.
 2. Bấm **+** (góc trên bên phải) → **New repository**.
    - Repository name: `hsk-buddy`
@@ -28,23 +28,28 @@ Thư mục hsk-learning ──(kéo thả trên github.com)──► GitHub repo
    - Không tick thêm README, .gitignore hay license.
 3. Bấm **Create repository**.
 
-## Bước 2 — Tải code lên (kéo thả)
+## Bước 2 — Tải code lên (kéo thả, chia 2 lần)
+GitHub chỉ nhận **tối đa 100 file mỗi lần tải lên**. Dự án có khoảng 100 file nên hãy chia làm 2 lần:
+
 1. Giải nén file zip, rồi mở thư mục `hsk-learning`. Bạn phải thấy `index.html`, `assets`, `data`, `pages`, `docs`…
-2. Trên trang repo vừa tạo, bấm link **uploading an existing file**.
-3. Bấm **Ctrl+A** để chọn **toàn bộ nội dung bên trong** thư mục `hsk-learning`, rồi kéo thả vào trang GitHub. Không kéo chính thư mục `hsk-learning`. Nên dùng Chrome hoặc Edge.
-4. Chờ tải xong. Ô *Commit changes* gõ `Khởi tạo HSK Buddy`, rồi bấm **Commit changes**.
-5. Kiểm tra: `index.html` phải nằm ngay ở trang đầu của repo.
+2. **Lần 1:** trên trang repo, bấm **Add file → Upload files** (repo mới thì bấm link **uploading an existing file**). Kéo **chỉ thư mục `assets`** vào trang. Gõ `Tải assets` ở ô *Commit changes*, rồi bấm **Commit changes**.
+3. **Lần 2:** lại bấm **Add file → Upload files**. Chọn **tất cả các mục còn lại** trong `hsk-learning` (mọi thứ trừ `assets`: thư mục `data`, `pages`, `docs`, `agent` và các file `index.html`, `sw.js`, `README.md`…), kéo thả vào trang, rồi bấm **Commit changes**.
+4. Kiểm tra: `index.html` phải nằm ngay ở trang đầu của repo, cạnh các thư mục `assets`, `data`, `pages`.
 
-Các file ẩn `.gitignore` và `.nojekyll` có thể không được tải lên khi kéo thả. Thiếu chúng website vẫn chạy bình thường.
+Mẹo:
+- Kéo cả **thư mục** vào trang thì GitHub giữ nguyên cấu trúc thư mục con. Nên dùng Chrome hoặc Edge.
+- Nếu GitHub báo quá 100 file, hãy chia nhỏ thêm, ví dụ tải `data` riêng một lần.
+- File trùng tên sẽ bị ghi đè, nên tải lại nhiều lần cũng không sao.
+- Các file ẩn `.gitignore` và `.nojekyll` có thể không được tải lên khi kéo thả. Thiếu chúng website vẫn chạy bình thường.
 
-## Bước 3 — Bật GitHub Pages
+## Bước 3 - Bật GitHub Pages
 1. Trong repo, bấm tab **Settings**.
 2. Ở menu trái (mục *Code and automation*), bấm **Pages**.
 3. Ở phần **Build and deployment**:
    - **Source:** `Deploy from a branch`
    - **Branch:** `main`, thư mục `/ (root)`
    - Bấm **Save**.
-4. Chờ 1–2 phút rồi tải lại trang Settings → Pages. Khi xuất hiện dòng **"Your site is live at https://<tên-github>.github.io/hsk-buddy/"**, bấm **Visit site**.
+4. Chờ 1-2 phút rồi tải lại trang Settings → Pages. Khi xuất hiện dòng **"Your site is live at https://<tên-github>.github.io/hsk-buddy/"**, bấm **Visit site**.
 
 Mở địa chỉ này trên điện thoại rồi chọn "Thêm vào màn hình chính" để mở nhanh như một app.
 
@@ -53,7 +58,7 @@ Mở địa chỉ này trên điện thoại rồi chọn "Thêm vào màn hình
 ## Cập nhật về sau (cũng làm trên trình duyệt)
 **Sửa một file:** mở file trên github.com → bấm biểu tượng ✏️ → sửa → **Commit changes**.
 
-**Thay hoặc thêm file:** vào thư mục cần thay → **Add file → Upload files** → kéo file mới vào (trùng tên thì file cũ bị ghi đè) → **Commit changes**.
+**Thay hoặc thêm file:** vào thư mục cần thay → **Add file → Upload files** → kéo file mới vào (trùng tên thì file cũ bị ghi đè) → **Commit changes**. Mỗi lần tối đa 100 file; nhiều hơn thì chia theo thư mục như Bước 2.
 
 **Khi đổi dữ liệu học** (`data/...`), có thể dùng Agent để kiểm tra trước: `python agent/hsk_agent.py validate` (xem `agent/README.md`).
 1. Mở `data/manifest.json` và tăng `data_version` (ví dụ `0.1.1-draft` → `0.1.2`), sửa luôn `updated_at`.
@@ -69,22 +74,23 @@ Theo dõi việc triển khai ở tab **Actions** của repo: dấu ✅ xanh là
 - Không mở `index.html` bằng cách nháy đúp, vì trình duyệt sẽ chặn việc đọc file JSON.
 
 ## Âm thanh phát âm
-- Phát âm dùng bản ghi giọng người bản ngữ của [audio-cmn](https://github.com/hugolpz/audio-cmn) (giấy phép CC BY-SA), tải qua CDN miễn phí jsDelivr. Phiên bản được cố định trong `data/manifest.json` → `audio.base`.
-- Các mục dùng giọng máy của trình duyệt:
-  - Từ chưa có bản ghi (37/319 ở HSK 1, gồm các trợ từ thanh nhẹ 了, 的, 吗…).
-  - Mọi từ, khi bạn đang mất mạng.
-- Chất lượng giọng máy tùy thiết bị. Edge trên Windows và Chrome trên Android thường có giọng tiếng Trung tốt.
+- Toàn bộ âm thanh HSK 1 nằm trong `data/hsk1/`: `audio-words.mp3` (319 mục từ), `audio-sentences.mp3` (câu ví dụ, câu bài tập), `audio-syllables.mp3` (bảng phát âm), cùng file vị trí `audio-index.json`.
+- Từ một âm tiết và bảng phát âm dùng bản ghi giọng người bản ngữ của [audio-cmn](https://github.com/hugolpz/audio-cmn) (CC BY-SA).
+- Từ nhiều âm tiết và câu dùng giọng Matcha TTS (giọng nữ chuẩn, Apache-2.0), đọc theo đúng pinyin trong giáo trình. Mỗi đoạn đã được máy nhận dạng giọng nói nghe lại để đối chiếu; đoạn nào lệch được đọc lại hoặc thay bằng bản ghi người.
+- Hội thoại ở phân hệ Giao tiếp tách thành từng file theo bài (`audio-dlg-01.mp3` … `audio-dlg-15.mp3`), mở bài nào chỉ tải bài đó.
+- Mỗi lần chỉ phát một âm: bấm nghe từ mới thì âm cũ dừng ngay, không bị chồng tiếng.
+- Lần đầu bấm nghe, trình duyệt tải gói âm thanh (vài MB) rồi lưu lại; lần sau nghe ngay, kể cả khi mất mạng.
 - Audio/video trong file PowerPoint chỉ để dùng riêng trên máy, không đưa lên repo.
 
 ## Đổi địa chỉ website cho gọn
 Địa chỉ có dạng `https://<tên-tài-khoản>.github.io/<tên-repo>/`. Có 2 cách miễn phí để rút gọn:
 
-**Cách 1 — Đặt tên repo ngắn hơn** (ví dụ `hsk`) → `https://<tên-tài-khoản>.github.io/hsk/`
+**Cách 1 - Đặt tên repo ngắn hơn** (ví dụ `hsk`) → `https://<tên-tài-khoản>.github.io/hsk/`
 - Vào repo → **Settings → General** → ô **Repository name** → sửa → **Rename**.
-- Đợi 1–2 phút để GitHub Pages triển khai lại.
+- Đợi 1-2 phút để GitHub Pages triển khai lại.
 - Link cũ sẽ **không tự chuyển hướng**: GitHub chuyển hướng repo khi đổi tên, nhưng địa chỉ website của repo thì không.
 
-**Cách 2 — Bỏ hẳn phần đuôi:** đặt tên repo đúng bằng `<tên-tài-khoản>.github.io` → `https://<tên-tài-khoản>.github.io/`
+**Cách 2 - Bỏ hẳn phần đuôi:** đặt tên repo đúng bằng `<tên-tài-khoản>.github.io` → `https://<tên-tài-khoản>.github.io/`
 - Mỗi tài khoản chỉ có **một** website kiểu này.
 - Đổi tên theo các bước như Cách 1, rồi kiểm tra lại **Settings → Pages** (Branch `main`, `/ (root)`).
 
@@ -94,8 +100,14 @@ Tiến độ học lưu theo địa chỉ website. Đổi từ `…/hsk-buddy/` 
 
 ## Học khi mất mạng
 - Lần đầu mở website (khi có mạng), trình duyệt sẽ lưu sẵn mã nguồn và dữ liệu. Lần sau mất mạng vẫn học được flashcard, luyện viết, bài tập và làm đề.
-- Bản ghi giọng người được lưu lại sau lần nghe đầu tiên. Từ chưa nghe lần nào sẽ được đọc bằng giọng máy.
+- Gói âm thanh được lưu lại sau lần nghe đầu tiên, sau đó nghe được cả khi mất mạng.
 - Sau khi bạn đẩy code mới lên, trình duyệt có thể cần **tải lại trang 2 lần** mới hiện giao diện mới, vì lần đầu vẫn dùng bản đã lưu.
 
 ## Sao lưu tiến độ
 Vào **Thống kê** (hoặc HSK 1 → Tiến độ) → **Xuất tiến độ** để tải file JSON về. Muốn chuyển sang thiết bị khác thì vào cùng chỗ đó trên thiết bị mới, chọn **Nhập tiến độ** → **Gộp**.
+
+## Link gọn (thanh địa chỉ luôn hiện trang gốc)
+- Khi bạn chuyển trang hay mở phân hệ, thanh địa chỉ vẫn chỉ hiện địa chỉ gốc, ví dụ `https://<tên-tài-khoản>.github.io/hsk-buddy/`.
+- Website tự nhớ vị trí thật đang mở, nên nút **Quay lại/Tiến tới** và **tải lại trang** vẫn về đúng chỗ.
+- Hạn chế: không lưu bookmark hay gửi link thẳng tới một phân hệ cụ thể được, vì link nào cũng mở vào trang chủ. Link sâu kiểu cũ (`…/pages/hsk1.html#flashcard`) vẫn mở đúng phân hệ, rồi tự rút gọn trên thanh địa chỉ.
+- Code xử lý nằm trong `assets/js/core/ui.js` (hàm `enableCleanUrl`, `navigate`) và đoạn script nhỏ trong thẻ `<head>` của mỗi trang HTML.

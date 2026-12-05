@@ -1,88 +1,96 @@
 {
- "schema_version": 1,
- "audio": {
-  "base": "https://cdn.jsdelivr.net/gh/hugolpz/audio-cmn@f759a0f18f27690742957619e1248ed91e9b3f2c/64k/",
-  "credit": "Âm thanh: dự án audio-cmn (Hugo Lopez) — âm tiết: Chen Wang; từ HSK: Yue Tan (shtooka.net). Giấy phép CC BY-SA.",
-  "license_url": "https://github.com/hugolpz/audio-cmn",
-  "fallback": "tts"
- },
- "data_version": "1.0.0-draft",
- "updated_at": "2026-12-05T08:00:00+07:00",
- "note": "Tăng data_version mỗi khi cập nhật file JSON để website nhận ra có dữ liệu mới.",
- "levels": [
-  {
-   "level": 1,
-   "standard": "HSK 3.0",
-   "status": "draft",
-   "path": "data/hsk1/",
-   "files": {
-    "lessons": {
-     "file": "lessons.json",
-     "count": 15
+  "schema_version": 1,
+  "audio": {
+    "mode": "bundled",
+    "credit": "Giọng đọc từ và câu: Matcha TTS (icefall, giọng nữ Baker, Apache-2.0), đọc theo pinyin giáo trình và đã kiểm tra lại bằng nhận dạng giọng nói. Âm tiết đơn và một số từ: bản ghi giọng người của dự án audio-cmn (Chen Wang, Yue Tan; CC BY-SA).",
+    "license_url": "https://github.com/hugolpz/audio-cmn",
+    "tts_url": "https://github.com/k2-fsa/sherpa-onnx",
+    "fallback": "browser-tts"
+  },
+  "data_version": "1.2.0-draft",
+  "updated_at": "2026-12-05T13:00:00+07:00",
+  "note": "Tăng data_version mỗi khi cập nhật file JSON để website nhận ra có dữ liệu mới.",
+  "levels": [
+    {
+      "level": 1,
+      "standard": "HSK 3.0",
+      "status": "draft",
+      "path": "data/hsk1/",
+      "files": {
+        "lessons": {
+          "file": "lessons.json",
+          "count": 15
+        },
+        "vocabulary": {
+          "file": "vocabulary.json",
+          "count": 319
+        },
+        "grammar": {
+          "file": "grammar.json",
+          "count": 40
+        },
+        "radicals": {
+          "file": "radicals.json",
+          "count": 69
+        },
+        "pronunciation": {
+          "file": "pronunciation.json"
+        },
+        "exercises": {
+          "file": "exercises.json",
+          "count": 173
+        },
+        "exams": {
+          "file": "exams.json",
+          "count": 0
+        },
+        "strokes": {
+          "file": "strokes.json",
+          "count": 335
+        },
+        "audio-index": {
+          "file": "audio-index.json"
+        },
+        "dialogues": {
+          "file": "dialogues.json",
+          "count": 45
+        }
+      }
     },
-    "vocabulary": {
-     "file": "vocabulary.json",
-     "count": 319
+    {
+      "level": 2,
+      "standard": "HSK 3.0",
+      "status": "not_available",
+      "path": "data/hsk2/",
+      "files": {}
     },
-    "grammar": {
-     "file": "grammar.json",
-     "count": 40
+    {
+      "level": 3,
+      "standard": "HSK 3.0",
+      "status": "not_available",
+      "path": "data/hsk3/",
+      "files": {}
     },
-    "radicals": {
-     "file": "radicals.json",
-     "count": 69
+    {
+      "level": 4,
+      "standard": "HSK 3.0",
+      "status": "not_available",
+      "path": "data/hsk4/",
+      "files": {}
     },
-    "pronunciation": {
-     "file": "pronunciation.json"
+    {
+      "level": 5,
+      "standard": "HSK 3.0",
+      "status": "not_available",
+      "path": "data/hsk5/",
+      "files": {}
     },
-    "exercises": {
-     "file": "exercises.json",
-     "count": 173
-    },
-    "exams": {
-     "file": "exams.json",
-     "count": 0
-    },
-    "strokes": {
-     "file": "strokes.json",
-     "count": 335
+    {
+      "level": 6,
+      "standard": "HSK 3.0",
+      "status": "not_available",
+      "path": "data/hsk6/",
+      "files": {}
     }
-   }
-  },
-  {
-   "level": 2,
-   "standard": "HSK 3.0",
-   "status": "not_available",
-   "path": "data/hsk2/",
-   "files": {}
-  },
-  {
-   "level": 3,
-   "standard": "HSK 3.0",
-   "status": "not_available",
-   "path": "data/hsk3/",
-   "files": {}
-  },
-  {
-   "level": 4,
-   "standard": "HSK 3.0",
-   "status": "not_available",
-   "path": "data/hsk4/",
-   "files": {}
-  },
-  {
-   "level": 5,
-   "standard": "HSK 3.0",
-   "status": "not_available",
-   "path": "data/hsk5/",
-   "files": {}
-  },
-  {
-   "level": 6,
-   "standard": "HSK 3.0",
-   "status": "not_available",
-   "path": "data/hsk6/",
-   "files": {}
-  }
- ]
+  ]
 }

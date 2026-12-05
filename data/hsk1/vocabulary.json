@@ -9,7 +9,7 @@
    "year": 2025
   }
  ],
- "notes": "Hanzi/Pinyin/bài học: 词语表 tr.122–128. Từ loại: khung 生词 từng bài (đối chiếu thủ công). meaning_vi: biên soạn theo nghĩa trong giáo trình — cần người dùng duyệt. han_viet: tra Thiều Chửu theo pinyin, có chuẩn hoá âm hiện đại (xem han_viet_normalized) — cần người dùng duyệt.",
+ "notes": "Hanzi/Pinyin/bài học: 词语表 tr.122-128. Từ loại: khung 生词 từng bài (đối chiếu thủ công). meaning_vi: biên soạn theo nghĩa trong giáo trình - cần người dùng duyệt. han_viet: tra Thiều Chửu theo pinyin, có chuẩn hoá âm hiện đại (xem han_viet_normalized) - cần người dùng duyệt.",
  "lessons": [
   {
    "lesson": 1,
@@ -117,12 +117,12 @@
    "pos": [
     "v."
    ],
-   "meaning_vi": "thích, yêu thích",
+   "meaning_vi": "yêu, thích",
    "senses": [
     {
      "lesson": 15,
      "pos": "v.",
-     "meaning_vi": "thích, yêu thích",
+     "meaning_vi": "yêu, thích",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -135,9 +135,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ai4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -148,7 +146,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2764.svg"
   },
   {
    "id": "hsk1-v002",
@@ -186,9 +185,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ba1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -199,7 +196,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "38-20e3.svg"
   },
   {
    "id": "hsk1-v003",
@@ -237,9 +235,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-爸爸.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -250,7 +246,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f468.svg"
   },
   {
    "id": "hsk1-v004",
@@ -265,12 +262,12 @@
    "pos": [
     "part."
    ],
-   "meaning_vi": "nhé, đi (trợ từ: đề nghị, khuyên, yêu cầu)",
+   "meaning_vi": "nhé, đi (trợ từ cuối câu: đề nghị, rủ rê)",
    "senses": [
     {
      "lesson": 7,
      "pos": "part.",
-     "meaning_vi": "nhé, đi (trợ từ: đề nghị, khuyên, yêu cầu)",
+     "meaning_vi": "nhé, đi (trợ từ cuối câu: đề nghị, rủ rê)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -288,8 +285,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts",
-    "reason": "thanh nhẹ — bản ghi riêng lẻ dễ sai âm đọc"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -333,9 +329,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-白天.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -346,7 +340,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f31e.svg"
   },
   {
    "id": "hsk1-v006",
@@ -379,9 +374,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-bai3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -392,7 +385,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4af.svg"
   },
   {
    "id": "hsk1-v007",
@@ -430,9 +424,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ban4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -443,7 +435,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f313.svg"
   },
   {
    "id": "hsk1-v008",
@@ -476,9 +469,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-包子.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -489,7 +480,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "baozi"
   },
   {
    "id": "hsk1-v009",
@@ -527,9 +519,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-bei1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -540,7 +530,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f964.svg"
   },
   {
    "id": "hsk1-v010",
@@ -573,9 +564,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-杯子.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -586,7 +575,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f964.svg"
   },
   {
    "id": "hsk1-v011",
@@ -626,9 +616,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ben3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -639,7 +627,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4d8.svg"
   },
   {
    "id": "hsk1-v012",
@@ -672,9 +661,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-bian1.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -718,9 +705,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-bing4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -731,7 +716,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f912.svg"
   },
   {
    "id": "hsk1-v014",
@@ -764,9 +750,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-病人.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -777,7 +761,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f912.svg"
   },
   {
    "id": "hsk1-v015",
@@ -808,7 +793,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -819,7 +804,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f60a.svg"
   },
   {
    "id": "hsk1-v016",
@@ -854,9 +840,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-不要.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -867,7 +851,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6ab.svg"
   },
   {
    "id": "hsk1-v017",
@@ -905,9 +890,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-bu4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -962,9 +945,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-cai4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -975,7 +956,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f96c.svg"
   },
   {
    "id": "hsk1-v019",
@@ -1013,9 +995,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-cha2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -1026,7 +1006,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f375.svg"
   },
   {
    "id": "hsk1-v020",
@@ -1059,9 +1040,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-chang4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -1072,7 +1051,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3a4.svg"
   },
   {
    "id": "hsk1-v021",
@@ -1110,7 +1090,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1121,7 +1101,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6d2.svg"
   },
   {
    "id": "hsk1-v022",
@@ -1154,9 +1135,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-che1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -1167,7 +1146,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f697.svg"
   },
   {
    "id": "hsk1-v023",
@@ -1205,9 +1185,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-chi1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -1218,7 +1196,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f37d.svg"
   },
   {
    "id": "hsk1-v024",
@@ -1256,7 +1235,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1267,7 +1246,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f695.svg"
   },
   {
    "id": "hsk1-v025",
@@ -1282,12 +1262,12 @@
    "pos": [
     "v."
    ],
-   "meaning_vi": "mặc, đi (quần áo, giày)",
+   "meaning_vi": "mặc (quần áo), đi (giày, tất)",
    "senses": [
     {
      "lesson": 10,
      "pos": "v.",
-     "meaning_vi": "mặc, đi (quần áo, giày)",
+     "meaning_vi": "mặc (quần áo), đi (giày, tất)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -1300,9 +1280,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-chuan1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -1313,7 +1291,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f455.svg"
   },
   {
    "id": "hsk1-v026",
@@ -1344,7 +1323,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1355,7 +1334,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4de.svg"
   },
   {
    "id": "hsk1-v027",
@@ -1371,12 +1351,12 @@
    "pos": [
     "adj."
    ],
-   "meaning_vi": "lớn (tuổi); to, lớn",
+   "meaning_vi": "lớn (về tuổi); to, lớn",
    "senses": [
     {
      "lesson": 4,
      "pos": "adj.",
-     "meaning_vi": "lớn (tuổi)",
+     "meaning_vi": "lớn (về tuổi)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -1400,13 +1380,11 @@
    "example": {
     "zh": "北京很大，也很好玩儿。",
     "pinyin": "Běijīng hěn dà, yě hěn hǎowánr.",
-    "vi": "Bắc Kinh rất lớn, cũng rất vui.",
+    "vi": "Bắc Kinh rất rộng, cũng rất thú vị.",
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-da4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -1417,7 +1395,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f418.svg"
   },
   {
    "id": "hsk1-v028",
@@ -1450,9 +1429,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-大家.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1463,7 +1440,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f465.svg"
   },
   {
    "id": "hsk1-v029",
@@ -1501,9 +1479,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-大学.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1514,7 +1490,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3db.svg"
   },
   {
    "id": "hsk1-v030",
@@ -1554,7 +1531,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1565,7 +1542,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9d1-200d-1f393.svg"
   },
   {
    "id": "hsk1-v031",
@@ -1598,9 +1576,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-dao4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -1611,7 +1587,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4cd.svg"
   },
   {
    "id": "hsk1-v032",
@@ -1626,12 +1603,12 @@
    "pos": [
     "part."
    ],
-   "meaning_vi": "(trợ từ kết cấu, đứng sau định ngữ) của",
+   "meaning_vi": "của (trợ từ kết cấu, đứng sau định ngữ)",
    "senses": [
     {
      "lesson": 3,
      "pos": "part.",
-     "meaning_vi": "(trợ từ kết cấu, đứng sau định ngữ) của",
+     "meaning_vi": "của (trợ từ kết cấu, đứng sau định ngữ)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -1649,8 +1626,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts",
-    "reason": "thanh nhẹ — bản ghi riêng lẻ dễ sai âm đọc"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1694,9 +1670,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-弟弟.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1707,7 +1681,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f466.svg"
   },
   {
    "id": "hsk1-v034",
@@ -1745,9 +1720,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-di4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -1758,7 +1731,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f947.svg"
   },
   {
    "id": "hsk1-v035",
@@ -1796,9 +1770,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-dian3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -1809,7 +1781,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f558.svg"
   },
   {
    "id": "hsk1-v036",
@@ -1842,9 +1815,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-电话.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1855,7 +1826,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "260e.svg"
   },
   {
    "id": "hsk1-v037",
@@ -1893,9 +1865,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-电脑.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1906,7 +1876,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4bb.svg"
   },
   {
    "id": "hsk1-v038",
@@ -1944,9 +1915,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-电视.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -1957,7 +1926,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4fa.svg"
   },
   {
    "id": "hsk1-v039",
@@ -1995,9 +1965,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-电影.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2008,7 +1976,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3ac.svg"
   },
   {
    "id": "hsk1-v040",
@@ -2041,9 +2010,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-电影院.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2054,7 +2021,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3a6.svg"
   },
   {
    "id": "hsk1-v041",
@@ -2087,9 +2055,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-dian4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -2100,7 +2066,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3ea.svg"
   },
   {
    "id": "hsk1-v042",
@@ -2138,9 +2105,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-东西.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2151,7 +2116,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6cd.svg"
   },
   {
    "id": "hsk1-v043",
@@ -2189,9 +2155,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-dou1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -2242,9 +2206,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-du2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -2255,7 +2217,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4d6.svg"
   },
   {
    "id": "hsk1-v045",
@@ -2290,9 +2253,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-读书.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2303,7 +2264,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4d6.svg"
   },
   {
    "id": "hsk1-v046",
@@ -2348,9 +2310,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-dui4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -2361,7 +2321,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2705.svg"
   },
   {
    "id": "hsk1-v047",
@@ -2394,9 +2355,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-对不起.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2407,7 +2366,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f647.svg"
   },
   {
    "id": "hsk1-v048",
@@ -2424,12 +2384,12 @@
     "pron.",
     "adj."
    ],
-   "meaning_vi": "bao (nhiêu) (hỏi mức độ, tuổi tác); nhiều",
+   "meaning_vi": "bao (dùng để hỏi mức độ, tuổi tác: 多大 - bao nhiêu tuổi); nhiều",
    "senses": [
     {
      "lesson": 4,
      "pos": "pron.",
-     "meaning_vi": "bao (nhiêu) (hỏi mức độ, tuổi tác)",
+     "meaning_vi": "bao (dùng để hỏi mức độ, tuổi tác: 多大 - bao nhiêu tuổi)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -2452,9 +2412,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-duo1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -2465,7 +2423,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2795.svg"
   },
   {
    "id": "hsk1-v049",
@@ -2503,9 +2462,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-多少.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2516,7 +2473,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f522.svg"
   },
   {
    "id": "hsk1-v050",
@@ -2551,9 +2509,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-儿子.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2564,7 +2520,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f466.svg"
   },
   {
    "id": "hsk1-v051",
@@ -2602,9 +2559,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-er4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -2615,7 +2570,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "32-20e3.svg"
   },
   {
    "id": "hsk1-v052",
@@ -2653,9 +2609,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-fan4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -2666,7 +2620,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f35a.svg"
   },
   {
    "id": "hsk1-v053",
@@ -2704,9 +2659,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-饭店.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2717,7 +2670,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f37d.svg"
   },
   {
    "id": "hsk1-v054",
@@ -2755,9 +2709,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-房间.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2768,7 +2720,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6cf.svg"
   },
   {
    "id": "hsk1-v055",
@@ -2808,9 +2761,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-飞机.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2821,7 +2772,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2708.svg"
   },
   {
    "id": "hsk1-v056",
@@ -2859,9 +2811,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-非常.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2905,9 +2855,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-fen1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -2918,7 +2866,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "23f1.svg"
   },
   {
    "id": "hsk1-v058",
@@ -2951,9 +2900,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-分钟.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -2964,7 +2911,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "23f1.svg"
   },
   {
    "id": "hsk1-v059",
@@ -2997,9 +2945,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-服务员.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -3010,7 +2956,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6ce.svg"
   },
   {
    "id": "hsk1-v060",
@@ -3043,9 +2990,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-高兴.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -3056,7 +3001,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f604.svg"
   },
   {
    "id": "hsk1-v061",
@@ -3094,9 +3040,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-哥哥.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -3107,7 +3051,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9d1.svg"
   },
   {
    "id": "hsk1-v062",
@@ -3140,9 +3085,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ge1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -3153,7 +3096,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3b5.svg"
   },
   {
    "id": "hsk1-v063",
@@ -3191,9 +3135,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ge4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -3219,12 +3161,12 @@
    "pos": [
     "v."
    ],
-   "meaning_vi": "cho, đưa; cho (ai)",
+   "meaning_vi": "cho, đưa",
    "senses": [
     {
      "lesson": 13,
      "pos": "v.",
-     "meaning_vi": "cho, đưa; cho (ai)",
+     "meaning_vi": "cho, đưa",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -3242,9 +3184,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-gei3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -3255,7 +3195,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f381.svg"
   },
   {
    "id": "hsk1-v065",
@@ -3305,9 +3246,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-工作.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -3318,7 +3257,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4bc.svg"
   },
   {
    "id": "hsk1-v066",
@@ -3353,9 +3293,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-公司.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -3366,7 +3304,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3e2.svg"
   },
   {
    "id": "hsk1-v067",
@@ -3399,9 +3338,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-gou3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -3412,7 +3349,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f436.svg"
   },
   {
    "id": "hsk1-v068",
@@ -3450,9 +3388,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-gui4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -3463,7 +3399,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f48e.svg"
   },
   {
    "id": "hsk1-v069",
@@ -3496,9 +3433,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-guo2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -3509,7 +3444,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f30f.svg"
   },
   {
    "id": "hsk1-v070",
@@ -3547,9 +3483,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-hai2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -3598,9 +3532,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-孩子.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -3611,7 +3543,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9d2.svg"
   },
   {
    "id": "hsk1-v072",
@@ -3649,9 +3582,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-hao3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -3662,7 +3593,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f44d.svg"
   },
   {
    "id": "hsk1-v073",
@@ -3700,9 +3632,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-好吃.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -3713,7 +3643,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f60b.svg"
   },
   {
    "id": "hsk1-v074",
@@ -3728,12 +3659,12 @@
    "pos": [
     "adj."
    ],
-   "meaning_vi": "đẹp, hay (xem)",
+   "meaning_vi": "đẹp; (phim, sách) hay",
    "senses": [
     {
      "lesson": 5,
      "pos": "adj.",
-     "meaning_vi": "đẹp, hay (xem)",
+     "meaning_vi": "đẹp; (phim, sách) hay",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -3746,9 +3677,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-好看.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -3759,7 +3688,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f60d.svg"
   },
   {
    "id": "hsk1-v075",
@@ -3774,12 +3704,12 @@
    "pos": [
     "adj."
    ],
-   "meaning_vi": "hay (nghe), êm tai",
+   "meaning_vi": "(bài hát, âm thanh) hay, êm tai",
    "senses": [
     {
      "lesson": 9,
      "pos": "adj.",
-     "meaning_vi": "hay (nghe), êm tai",
+     "meaning_vi": "(bài hát, âm thanh) hay, êm tai",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -3792,9 +3722,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-好听.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -3805,7 +3733,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3b6.svg"
   },
   {
    "id": "hsk1-v076",
@@ -3841,13 +3770,11 @@
    "example": {
     "zh": "北京很大，也很好玩儿。",
     "pinyin": "Běijīng hěn dà, yě hěn hǎowánr.",
-    "vi": "Bắc Kinh rất lớn, cũng rất vui.",
+    "vi": "Bắc Kinh rất rộng, cũng rất thú vị.",
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-好玩儿.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -3858,7 +3785,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3a0.svg"
   },
   {
    "id": "hsk1-v077",
@@ -3908,9 +3836,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-hao4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -3921,7 +3847,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4c5.svg"
   },
   {
    "id": "hsk1-v078",
@@ -3959,9 +3886,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-he1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -3972,7 +3897,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f964.svg"
   },
   {
    "id": "hsk1-v079",
@@ -4022,9 +3948,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-he2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4073,9 +3997,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-hen3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4119,9 +4041,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-hou4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4165,9 +4085,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-hui2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4178,7 +4096,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f519.svg"
   },
   {
    "id": "hsk1-v083",
@@ -4193,12 +4112,12 @@
    "pos": [
     "mod."
    ],
-   "meaning_vi": "biết, có thể",
+   "meaning_vi": "biết (làm gì), có thể",
    "senses": [
     {
      "lesson": 5,
      "pos": "mod.",
-     "meaning_vi": "biết, có thể",
+     "meaning_vi": "biết (làm gì), có thể",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -4216,9 +4135,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-hui4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4262,9 +4179,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-火车.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -4275,7 +4190,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f686.svg"
   },
   {
    "id": "hsk1-v085",
@@ -4310,9 +4226,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-机场.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -4323,7 +4237,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6eb.svg"
   },
   {
    "id": "hsk1-v086",
@@ -4356,9 +4271,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-鸡蛋.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -4369,7 +4282,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f95a.svg"
   },
   {
    "id": "hsk1-v087",
@@ -4416,9 +4330,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ji3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4490,9 +4402,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-jia1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4503,7 +4413,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3e0.svg"
   },
   {
    "id": "hsk1-v089",
@@ -4536,7 +4447,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -4547,7 +4458,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1fac2.svg"
   },
   {
    "id": "hsk1-v090",
@@ -4585,9 +4497,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-jian4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4598,7 +4508,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f44b.svg"
   },
   {
    "id": "hsk1-v091",
@@ -4636,9 +4547,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-jian4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4649,7 +4558,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f455.svg"
   },
   {
    "id": "hsk1-v092",
@@ -4687,9 +4597,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-饺子.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -4700,7 +4608,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f95f.svg"
   },
   {
    "id": "hsk1-v093",
@@ -4738,9 +4647,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-jiao4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4751,7 +4658,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f5e3.svg"
   },
   {
    "id": "hsk1-v094",
@@ -4784,9 +4692,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-jie1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4833,9 +4739,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-姐姐.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -4846,7 +4750,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f469.svg"
   },
   {
    "id": "hsk1-v096",
@@ -4861,12 +4766,12 @@
    "pos": [
     "m."
    ],
-   "meaning_vi": "cân (= 500 g)",
+   "meaning_vi": "cân Trung Quốc (bằng 500 g)",
    "senses": [
     {
      "lesson": 10,
      "pos": "m.",
-     "meaning_vi": "cân (= 500 g)",
+     "meaning_vi": "cân Trung Quốc (bằng 500 g)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -4884,9 +4789,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-jin1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -4897,7 +4800,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2696.svg"
   },
   {
    "id": "hsk1-v097",
@@ -4935,9 +4839,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-今年.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -4948,7 +4850,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4c6.svg"
   },
   {
    "id": "hsk1-v098",
@@ -4986,9 +4889,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-今天.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -4999,7 +4900,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4c5.svg"
   },
   {
    "id": "hsk1-v099",
@@ -5037,9 +4939,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-jiu3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5050,7 +4950,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "39-20e3.svg"
   },
   {
    "id": "hsk1-v100",
@@ -5085,9 +4986,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-觉得.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -5098,7 +4997,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4ad.svg"
   },
   {
    "id": "hsk1-v101",
@@ -5131,9 +5031,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-kai1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5144,7 +5042,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f68c.svg"
   },
   {
    "id": "hsk1-v102",
@@ -5182,7 +5081,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -5193,7 +5092,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f697.svg"
   },
   {
    "id": "hsk1-v103",
@@ -5231,9 +5131,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-kan4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5244,7 +5142,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f440.svg"
   },
   {
    "id": "hsk1-v104",
@@ -5277,9 +5176,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-看病.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -5290,7 +5187,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1fa7a.svg"
   },
   {
    "id": "hsk1-v105",
@@ -5323,9 +5221,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-看见.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -5336,7 +5232,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f441.svg"
   },
   {
    "id": "hsk1-v106",
@@ -5374,9 +5271,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-可以.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -5387,7 +5282,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f44c.svg"
   },
   {
    "id": "hsk1-v107",
@@ -5420,9 +5316,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ke4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5433,7 +5327,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4dd.svg"
   },
   {
    "id": "hsk1-v108",
@@ -5448,12 +5343,12 @@
    "pos": [
     "m."
    ],
-   "meaning_vi": "(lượng từ cho người trong gia đình, dao…)",
+   "meaning_vi": "(lượng từ đếm số người trong gia đình)",
    "senses": [
     {
      "lesson": 4,
      "pos": "m.",
-     "meaning_vi": "(lượng từ cho người trong gia đình, dao…)",
+     "meaning_vi": "(lượng từ đếm số người trong gia đình)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -5471,9 +5366,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-kou3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5499,12 +5392,12 @@
    "pos": [
     "m."
    ],
-   "meaning_vi": "đồng (đơn vị tiền khẩu ngữ)",
+   "meaning_vi": "đồng (đơn vị tiền, cách nói khẩu ngữ của 元)",
    "senses": [
     {
      "lesson": 10,
      "pos": "m.",
-     "meaning_vi": "đồng (đơn vị tiền khẩu ngữ)",
+     "meaning_vi": "đồng (đơn vị tiền, cách nói khẩu ngữ của 元)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -5522,9 +5415,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-kuai4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5535,7 +5426,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4b4.svg"
   },
   {
    "id": "hsk1-v110",
@@ -5573,9 +5465,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-lai2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5624,9 +5514,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-老师.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -5637,7 +5525,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9d1-200d-1f3eb.svg"
   },
   {
    "id": "hsk1-v112",
@@ -5653,12 +5542,12 @@
    "pos": [
     "part."
    ],
-   "meaning_vi": "(trợ từ cuối câu, biểu thị thay đổi tình huống/trạng thái) rồi; (trợ từ sau động từ, biểu thị hành động đã hoàn thành)",
+   "meaning_vi": "rồi (trợ từ cuối câu, báo hiệu tình huống đã thay đổi); (trợ từ sau động từ, báo hiệu hành động đã hoàn thành)",
    "senses": [
     {
      "lesson": 12,
      "pos": "part.",
-     "meaning_vi": "(trợ từ cuối câu, biểu thị thay đổi tình huống/trạng thái) rồi",
+     "meaning_vi": "rồi (trợ từ cuối câu, báo hiệu tình huống đã thay đổi)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -5668,7 +5557,7 @@
     {
      "lesson": 14,
      "pos": "part.",
-     "meaning_vi": "(trợ từ sau động từ, biểu thị hành động đã hoàn thành)",
+     "meaning_vi": "(trợ từ sau động từ, báo hiệu hành động đã hoàn thành)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -5686,8 +5575,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts",
-    "reason": "thanh nhẹ — bản ghi riêng lẻ dễ sai âm đọc"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -5736,9 +5624,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-leng3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5749,7 +5635,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f976.svg"
   },
   {
    "id": "hsk1-v114",
@@ -5787,9 +5674,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-li3.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -5840,9 +5725,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-liang3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5853,7 +5736,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "32-20e3.svg"
   },
   {
    "id": "hsk1-v116",
@@ -5886,9 +5770,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ling2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5899,7 +5781,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "30-20e3.svg"
   },
   {
    "id": "hsk1-v117",
@@ -5937,9 +5820,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-liu4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -5950,7 +5831,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "36-20e3.svg"
   },
   {
    "id": "hsk1-v118",
@@ -5991,9 +5873,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-妈妈.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6004,7 +5884,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f469.svg"
   },
   {
    "id": "hsk1-v119",
@@ -6021,12 +5902,12 @@
    "pos": [
     "part."
    ],
-   "meaning_vi": "không? (trợ từ nghi vấn cuối câu)",
+   "meaning_vi": "… không? (trợ từ nghi vấn cuối câu)",
    "senses": [
     {
      "lesson": 3,
      "pos": "part.",
-     "meaning_vi": "không? (trợ từ nghi vấn cuối câu)",
+     "meaning_vi": "… không? (trợ từ nghi vấn cuối câu)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -6044,8 +5925,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts",
-    "reason": "thanh nhẹ — bản ghi riêng lẻ dễ sai âm đọc"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6056,7 +5936,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2753.svg"
   },
   {
    "id": "hsk1-v120",
@@ -6094,9 +5975,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-mai3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -6107,7 +5986,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6d2.svg"
   },
   {
    "id": "hsk1-v121",
@@ -6140,9 +6020,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-mai4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -6153,7 +6031,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3f7.svg"
   },
   {
    "id": "hsk1-v122",
@@ -6191,9 +6070,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-mang2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -6204,7 +6081,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3c3.svg"
   },
   {
    "id": "hsk1-v123",
@@ -6242,9 +6120,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-mao1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -6255,7 +6131,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f431.svg"
   },
   {
    "id": "hsk1-v124",
@@ -6289,13 +6166,11 @@
    "example": {
     "zh": "我没看电影。",
     "pinyin": "Wǒ méi kàn diànyǐng.",
-    "vi": "Tôi chưa/không xem phim.",
+    "vi": "Tôi (đã) không xem phim.",
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-mei2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -6337,9 +6212,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-没关系.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6350,7 +6223,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f642.svg"
   },
   {
    "id": "hsk1-v126",
@@ -6383,7 +6257,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6394,7 +6268,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f44c.svg"
   },
   {
    "id": "hsk1-v127",
@@ -6432,9 +6307,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-没有.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6478,9 +6351,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-妹妹.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6491,7 +6362,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f467.svg"
   },
   {
    "id": "hsk1-v129",
@@ -6524,8 +6396,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts",
-    "reason": "thanh nhẹ — bản ghi riêng lẻ dễ sai âm đọc"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6551,12 +6422,12 @@
    "pos": [
     "n."
    ],
-   "meaning_vi": "cơm (gạo)",
+   "meaning_vi": "cơm trắng",
    "senses": [
     {
      "lesson": 6,
      "pos": "n.",
-     "meaning_vi": "cơm (gạo)",
+     "meaning_vi": "cơm trắng",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -6569,9 +6440,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-米饭.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6582,7 +6451,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f35a.svg"
   },
   {
    "id": "hsk1-v131",
@@ -6615,9 +6485,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-面包.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6628,7 +6496,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f35e.svg"
   },
   {
    "id": "hsk1-v132",
@@ -6664,9 +6533,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-面条儿.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6677,7 +6544,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f35c.svg"
   },
   {
    "id": "hsk1-v133",
@@ -6710,9 +6578,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-名字.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6723,7 +6589,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4db.svg"
   },
   {
    "id": "hsk1-v134",
@@ -6738,12 +6605,12 @@
    "pos": [
     "n."
    ],
-   "meaning_vi": "năm sau",
+   "meaning_vi": "sang năm, năm sau",
    "senses": [
     {
      "lesson": 14,
      "pos": "n.",
-     "meaning_vi": "năm sau",
+     "meaning_vi": "sang năm, năm sau",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -6761,9 +6628,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-明年.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6774,7 +6639,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4c6.svg"
   },
   {
    "id": "hsk1-v135",
@@ -6812,9 +6678,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-明天.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6825,7 +6689,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f305.svg"
   },
   {
    "id": "hsk1-v136",
@@ -6858,9 +6723,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-na3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -6904,9 +6767,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-哪个.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6950,9 +6811,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-哪里.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -6998,7 +6857,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7042,9 +6901,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-哪些.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7100,9 +6957,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-na4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -7113,7 +6968,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f449.svg"
   },
   {
    "id": "hsk1-v142",
@@ -7146,9 +7002,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-那边.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7192,9 +7046,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-那个.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7220,12 +7072,12 @@
    "pos": [
     "pron."
    ],
-   "meaning_vi": "ở đó, chỗ kia",
+   "meaning_vi": "chỗ đó, ở đó",
    "senses": [
     {
      "lesson": 11,
      "pos": "pron.",
-     "meaning_vi": "ở đó, chỗ kia",
+     "meaning_vi": "chỗ đó, ở đó",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -7238,9 +7090,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-那里.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7268,12 +7118,12 @@
    "pos": [
     "pron."
    ],
-   "meaning_vi": "ở đó, chỗ kia",
+   "meaning_vi": "chỗ đó, ở đó",
    "senses": [
     {
      "lesson": 10,
      "pos": "pron.",
-     "meaning_vi": "ở đó, chỗ kia",
+     "meaning_vi": "chỗ đó, ở đó",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -7291,7 +7141,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7335,9 +7185,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-那些.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7363,12 +7211,12 @@
    "pos": [
     "adj."
    ],
-   "meaning_vi": "nam",
+   "meaning_vi": "nam (giới)",
    "senses": [
     {
      "lesson": 10,
      "pos": "adj.",
-     "meaning_vi": "nam",
+     "meaning_vi": "nam (giới)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -7381,9 +7229,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-nan2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -7394,7 +7240,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f468.svg"
   },
   {
    "id": "hsk1-v148",
@@ -7427,7 +7274,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7438,7 +7285,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f466.svg"
   },
   {
    "id": "hsk1-v149",
@@ -7454,12 +7302,12 @@
    "pos": [
     "part."
    ],
-   "meaning_vi": "(trợ từ cuối câu hỏi) …thì sao, còn…; (trợ từ cuối câu trần thuật, biểu thị đang tiếp diễn)",
+   "meaning_vi": "còn … thì sao? (trợ từ cuối câu hỏi); đang … (trợ từ cuối câu, báo hiệu hành động đang diễn ra)",
    "senses": [
     {
      "lesson": 4,
      "pos": "part.",
-     "meaning_vi": "(trợ từ cuối câu hỏi) …thì sao, còn…",
+     "meaning_vi": "còn … thì sao? (trợ từ cuối câu hỏi)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -7469,7 +7317,7 @@
     {
      "lesson": 7,
      "pos": "part.",
-     "meaning_vi": "(trợ từ cuối câu trần thuật, biểu thị đang tiếp diễn)",
+     "meaning_vi": "đang … (trợ từ cuối câu, báo hiệu hành động đang diễn ra)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -7487,8 +7335,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts",
-    "reason": "thanh nhẹ — bản ghi riêng lẻ dễ sai âm đọc"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7537,9 +7384,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-neng2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -7550,7 +7395,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4aa.svg"
   },
   {
    "id": "hsk1-v151",
@@ -7588,9 +7434,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ni3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -7601,7 +7445,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f449.svg"
   },
   {
    "id": "hsk1-v152",
@@ -7632,7 +7477,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7643,7 +7488,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f44b.svg"
   },
   {
    "id": "hsk1-v153",
@@ -7676,9 +7522,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-你们.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7722,9 +7566,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-nian2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -7735,7 +7577,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4c6.svg"
   },
   {
    "id": "hsk1-v155",
@@ -7768,9 +7611,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-nin2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -7819,9 +7660,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-牛奶.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7832,7 +7671,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f95b.svg"
   },
   {
    "id": "hsk1-v157",
@@ -7847,12 +7687,12 @@
    "pos": [
     "adj."
    ],
-   "meaning_vi": "nữ",
+   "meaning_vi": "nữ (giới)",
    "senses": [
     {
      "lesson": 10,
      "pos": "adj.",
-     "meaning_vi": "nữ",
+     "meaning_vi": "nữ (giới)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -7865,9 +7705,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-nv3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -7878,7 +7716,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f469.svg"
   },
   {
    "id": "hsk1-v158",
@@ -7918,9 +7757,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-女儿.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7931,7 +7768,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f467.svg"
   },
   {
    "id": "hsk1-v159",
@@ -7964,7 +7802,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -7975,7 +7813,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f469.svg"
   },
   {
    "id": "hsk1-v160",
@@ -7990,12 +7829,12 @@
    "pos": [
     "n."
    ],
-   "meaning_vi": "quý bà, bà, cô (kính ngữ)",
+   "meaning_vi": "bà, quý bà (cách gọi lịch sự với phụ nữ)",
    "senses": [
     {
      "lesson": 13,
      "pos": "n.",
-     "meaning_vi": "quý bà, bà, cô (kính ngữ)",
+     "meaning_vi": "bà, quý bà (cách gọi lịch sự với phụ nữ)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -8008,9 +7847,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-女士.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -8021,7 +7858,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f469.svg"
   },
   {
    "id": "hsk1-v161",
@@ -8059,9 +7897,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-朋友.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -8072,7 +7908,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f91d.svg"
   },
   {
    "id": "hsk1-v162",
@@ -8110,9 +7947,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-便宜.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8123,7 +7958,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1fa99.svg"
   },
   {
    "id": "hsk1-v163",
@@ -8156,9 +7992,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-漂亮.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -8169,7 +8003,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f338.svg"
   },
   {
    "id": "hsk1-v164",
@@ -8207,9 +8042,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-苹果.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -8220,7 +8053,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f34e.svg"
   },
   {
    "id": "hsk1-v165",
@@ -8258,9 +8092,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-qi1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8271,7 +8103,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "37-20e3.svg"
   },
   {
    "id": "hsk1-v166",
@@ -8304,9 +8137,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-起床.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -8317,7 +8148,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "23f0.svg"
   },
   {
    "id": "hsk1-v167",
@@ -8355,9 +8187,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-qian1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8383,12 +8213,12 @@
    "pos": [
     "n."
    ],
-   "meaning_vi": "phía trước",
+   "meaning_vi": "trước, phía trước",
    "senses": [
     {
      "lesson": 8,
      "pos": "n.",
-     "meaning_vi": "phía trước",
+     "meaning_vi": "trước, phía trước",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -8401,9 +8231,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-qian2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8452,9 +8280,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-前边.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -8505,9 +8331,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-qian2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8518,7 +8342,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4b0.svg"
   },
   {
    "id": "hsk1-v171",
@@ -8556,9 +8381,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-qing3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8602,9 +8425,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-请问.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -8615,7 +8436,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f64b.svg"
   },
   {
    "id": "hsk1-v173",
@@ -8653,9 +8475,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-qu4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8666,7 +8486,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6b6.svg"
   },
   {
    "id": "hsk1-v174",
@@ -8699,9 +8520,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-去年.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -8712,7 +8531,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4c6.svg"
   },
   {
    "id": "hsk1-v175",
@@ -8745,9 +8565,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-re4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8758,7 +8576,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f975.svg"
   },
   {
    "id": "hsk1-v176",
@@ -8796,9 +8615,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ren2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8809,7 +8626,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9cd.svg"
   },
   {
    "id": "hsk1-v177",
@@ -8824,12 +8642,12 @@
    "pos": [
     "v."
    ],
-   "meaning_vi": "quen biết",
+   "meaning_vi": "quen, biết (ai)",
    "senses": [
     {
      "lesson": 2,
      "pos": "v.",
-     "meaning_vi": "quen biết",
+     "meaning_vi": "quen, biết (ai)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -8847,9 +8665,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-认识.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -8860,7 +8676,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f44b.svg"
   },
   {
    "id": "hsk1-v178",
@@ -8893,9 +8710,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ri4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8906,7 +8721,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4c5.svg"
   },
   {
    "id": "hsk1-v179",
@@ -8944,9 +8760,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-san1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -8957,7 +8771,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "33-20e3.svg"
   },
   {
    "id": "hsk1-v180",
@@ -8990,9 +8805,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-商店.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9003,7 +8816,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3ec.svg"
   },
   {
    "id": "hsk1-v181",
@@ -9022,7 +8836,7 @@
     "n.",
     "v."
    ],
-   "meaning_vi": "trên; lên (xe, tàu); lên; bắt đầu (đi học, đi làm) vào giờ cố định",
+   "meaning_vi": "trên; lên (xe, tàu, lầu); đi (học, làm) theo giờ quy định",
    "senses": [
     {
      "lesson": 9,
@@ -9037,7 +8851,7 @@
     {
      "lesson": 14,
      "pos": "v.",
-     "meaning_vi": "lên (xe, tàu); lên",
+     "meaning_vi": "lên (xe, tàu, lầu)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -9047,7 +8861,7 @@
     {
      "lesson": 14,
      "pos": "v.",
-     "meaning_vi": "bắt đầu (đi học, đi làm) vào giờ cố định",
+     "meaning_vi": "đi (học, làm) theo giờ quy định",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -9065,9 +8879,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-shang4.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9078,7 +8890,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2b06.svg"
   },
   {
    "id": "hsk1-v182",
@@ -9113,9 +8926,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-上班.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9126,7 +8937,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4bc.svg"
   },
   {
    "id": "hsk1-v183",
@@ -9162,13 +8974,11 @@
    "example": {
     "zh": "我上课呢。",
     "pinyin": "Wǒ shàngkè ne.",
-    "vi": "Tôi đang học trên lớp.",
+    "vi": "Tôi đang trong giờ học.",
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-上课.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9179,7 +8989,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3eb.svg"
   },
   {
    "id": "hsk1-v184",
@@ -9219,9 +9030,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-上午.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9232,7 +9041,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f324.svg"
   },
   {
    "id": "hsk1-v185",
@@ -9267,9 +9077,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-上学.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9280,7 +9088,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f392.svg"
   },
   {
    "id": "hsk1-v186",
@@ -9313,9 +9122,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-shao3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -9326,7 +9133,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f90f.svg"
   },
   {
    "id": "hsk1-v187",
@@ -9359,9 +9167,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-shei2.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9407,9 +9213,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-什么.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9420,7 +9224,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2753.svg"
   },
   {
    "id": "hsk1-v189",
@@ -9460,9 +9265,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-生病.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9473,7 +9276,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f912.svg"
   },
   {
    "id": "hsk1-v190",
@@ -9511,9 +9315,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-shi2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -9524,7 +9326,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f51f.svg"
   },
   {
    "id": "hsk1-v191",
@@ -9559,9 +9362,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-时候.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9572,7 +9373,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f570.svg"
   },
   {
    "id": "hsk1-v192",
@@ -9607,9 +9409,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-时间.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9620,7 +9420,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "23f0.svg"
   },
   {
    "id": "hsk1-v193",
@@ -9653,9 +9454,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-shi4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -9666,7 +9465,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4cb.svg"
   },
   {
    "id": "hsk1-v194",
@@ -9700,13 +9500,11 @@
    "example": {
     "zh": "你是学生吗？",
     "pinyin": "Nǐ shì xuéshēng ma?",
-    "vi": "Bạn là học sinh phải không?",
+    "vi": "Bạn là học sinh à?",
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-shi4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -9757,7 +9555,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9768,7 +9566,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4f1.svg"
   },
   {
    "id": "hsk1-v196",
@@ -9801,7 +9600,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9812,7 +9611,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6cd.svg"
   },
   {
    "id": "hsk1-v197",
@@ -9850,9 +9650,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-shu1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -9863,7 +9661,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4da.svg"
   },
   {
    "id": "hsk1-v198",
@@ -9901,9 +9700,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-书店.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -9914,7 +9711,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4da.svg"
   },
   {
    "id": "hsk1-v199",
@@ -9947,9 +9745,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-shui3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -9960,7 +9756,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4a7.svg"
   },
   {
    "id": "hsk1-v200",
@@ -9998,9 +9795,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-水果.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -10011,7 +9806,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f347.svg"
   },
   {
    "id": "hsk1-v201",
@@ -10044,9 +9840,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-shui4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10057,7 +9851,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f634.svg"
   },
   {
    "id": "hsk1-v202",
@@ -10090,9 +9885,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-睡觉.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -10103,7 +9896,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6cc.svg"
   },
   {
    "id": "hsk1-v203",
@@ -10143,9 +9937,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-shuo1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10156,7 +9948,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4ac.svg"
   },
   {
    "id": "hsk1-v204",
@@ -10196,7 +9989,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -10207,7 +10000,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f5e3.svg"
   },
   {
    "id": "hsk1-v205",
@@ -10245,9 +10039,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-si4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10258,7 +10050,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "34-20e3.svg"
   },
   {
    "id": "hsk1-v206",
@@ -10296,9 +10089,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-sui4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10309,7 +10100,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f382.svg"
   },
   {
    "id": "hsk1-v207",
@@ -10347,9 +10139,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ta1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10360,7 +10150,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f468.svg"
   },
   {
    "id": "hsk1-v208",
@@ -10398,9 +10189,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-他们.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -10444,9 +10233,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ta1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10457,7 +10244,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f43e.svg"
   },
   {
    "id": "hsk1-v210",
@@ -10472,12 +10260,12 @@
    "pos": [
     "pron."
    ],
-   "meaning_vi": "chúng nó (vật, con vật)",
+   "meaning_vi": "chúng nó (chỉ vật, con vật)",
    "senses": [
     {
      "lesson": 14,
      "pos": "pron.",
-     "meaning_vi": "chúng nó (vật, con vật)",
+     "meaning_vi": "chúng nó (chỉ vật, con vật)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -10490,9 +10278,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-它们.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -10541,9 +10327,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ta1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10554,7 +10338,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f469.svg"
   },
   {
    "id": "hsk1-v212",
@@ -10587,9 +10372,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-她们.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -10638,9 +10421,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-tai4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10700,9 +10481,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-tian1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10713,7 +10492,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f324.svg"
   },
   {
    "id": "hsk1-v215",
@@ -10751,9 +10531,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-天气.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -10764,7 +10542,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f326.svg"
   },
   {
    "id": "hsk1-v216",
@@ -10797,9 +10576,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ting1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10810,7 +10587,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f442.svg"
   },
   {
    "id": "hsk1-v217",
@@ -10843,9 +10621,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-听见.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -10856,7 +10632,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f442.svg"
   },
   {
    "id": "hsk1-v218",
@@ -10894,9 +10671,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-同学.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -10907,7 +10682,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9d1-200d-1f393.svg"
   },
   {
    "id": "hsk1-v219",
@@ -10940,9 +10716,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-wai4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -10986,9 +10760,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-外边.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -10999,7 +10771,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f333.svg"
   },
   {
    "id": "hsk1-v221",
@@ -11032,9 +10805,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-wan2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -11045,7 +10816,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9f8.svg"
   },
   {
    "id": "hsk1-v222",
@@ -11078,9 +10850,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-wan3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -11091,7 +10861,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f319.svg"
   },
   {
    "id": "hsk1-v223",
@@ -11124,9 +10895,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-晚饭.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11137,7 +10906,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f372.svg"
   },
   {
    "id": "hsk1-v224",
@@ -11177,9 +10947,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-晚上.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11190,7 +10958,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f319.svg"
   },
   {
    "id": "hsk1-v225",
@@ -11223,9 +10992,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-wei4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -11236,7 +11003,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4de.svg"
   },
   {
    "id": "hsk1-v226",
@@ -11274,9 +11042,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-wen4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -11287,7 +11053,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f64b.svg"
   },
   {
    "id": "hsk1-v227",
@@ -11325,9 +11092,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-问题.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11338,7 +11103,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2753.svg"
   },
   {
    "id": "hsk1-v228",
@@ -11376,9 +11142,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-wo3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -11389,7 +11153,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f64b.svg"
   },
   {
    "id": "hsk1-v229",
@@ -11427,9 +11192,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-我们.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11440,7 +11203,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f465.svg"
   },
   {
    "id": "hsk1-v230",
@@ -11478,9 +11242,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-wu3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -11491,7 +11253,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "35-20e3.svg"
   },
   {
    "id": "hsk1-v231",
@@ -11524,9 +11287,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-午饭.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11537,7 +11298,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f371.svg"
   },
   {
    "id": "hsk1-v232",
@@ -11570,9 +11332,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-喜欢.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11583,7 +11343,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f496.svg"
   },
   {
    "id": "hsk1-v233",
@@ -11633,9 +11394,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-xia4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -11646,7 +11405,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2b07.svg"
   },
   {
    "id": "hsk1-v234",
@@ -11684,9 +11444,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-下班.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11697,7 +11455,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3e0.svg"
   },
   {
    "id": "hsk1-v235",
@@ -11730,9 +11489,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-下课.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11743,7 +11500,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f514.svg"
   },
   {
    "id": "hsk1-v236",
@@ -11781,9 +11539,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-下午.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11794,7 +11550,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f307.svg"
   },
   {
    "id": "hsk1-v237",
@@ -11807,12 +11564,12 @@
     12
    ],
    "pos": [],
-   "meaning_vi": "mưa",
+   "meaning_vi": "trời mưa",
    "senses": [
     {
      "lesson": 12,
      "pos": null,
-     "meaning_vi": "mưa",
+     "meaning_vi": "trời mưa",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -11830,7 +11587,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11841,7 +11598,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f327.svg"
   },
   {
    "id": "hsk1-v238",
@@ -11876,9 +11634,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-先生.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11889,7 +11645,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f935.svg"
   },
   {
    "id": "hsk1-v239",
@@ -11927,9 +11684,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-现在.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -11940,7 +11695,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f550.svg"
   },
   {
    "id": "hsk1-v240",
@@ -11990,9 +11746,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-xiang3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -12003,7 +11757,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4ad.svg"
   },
   {
    "id": "hsk1-v241",
@@ -12041,9 +11796,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-xiao3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -12054,7 +11807,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f41c.svg"
   },
   {
    "id": "hsk1-v242",
@@ -12087,9 +11841,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-小朋友.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12100,7 +11852,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": "Giáo trình in \"xiǎopéngyǒu\" ở cả bảng từ và khung 生词 bài 11 — giữ nguyên theo sách."
+   "notes": "Giáo trình in \"xiǎopéngyǒu\" ở cả bảng từ và khung 生词 bài 11 - giữ nguyên theo sách.",
+   "pic": "1f9d2.svg"
   },
   {
    "id": "hsk1-v243",
@@ -12140,9 +11893,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-小时.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12153,7 +11904,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "23f3.svg"
   },
   {
    "id": "hsk1-v244",
@@ -12186,9 +11938,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-小学.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12199,7 +11949,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3eb.svg"
   },
   {
    "id": "hsk1-v245",
@@ -12234,9 +11985,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-小学生.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12247,7 +11996,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f392.svg"
   },
   {
    "id": "hsk1-v246",
@@ -12280,9 +12030,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-xie1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -12331,9 +12079,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-xie3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -12344,7 +12090,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "270d.svg"
   },
   {
    "id": "hsk1-v248",
@@ -12377,9 +12124,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-谢谢.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12390,7 +12135,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f64f.svg"
   },
   {
    "id": "hsk1-v249",
@@ -12423,9 +12169,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-xin1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -12436,7 +12180,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2728.svg"
   },
   {
    "id": "hsk1-v250",
@@ -12471,9 +12216,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-星期.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12484,7 +12227,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f5d3.svg"
   },
   {
    "id": "hsk1-v251",
@@ -12519,9 +12263,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-星期日.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12532,7 +12274,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f5d3.svg"
   },
   {
    "id": "hsk1-v252",
@@ -12572,7 +12315,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12583,7 +12326,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f5d3.svg"
   },
   {
    "id": "hsk1-v253",
@@ -12621,9 +12365,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-休息.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12634,7 +12376,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f60c.svg"
   },
   {
    "id": "hsk1-v254",
@@ -12672,9 +12415,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-xue2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -12685,7 +12426,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4d6.svg"
   },
   {
    "id": "hsk1-v255",
@@ -12721,13 +12463,11 @@
    "example": {
     "zh": "你是学生吗？",
     "pinyin": "Nǐ shì xuéshēng ma?",
-    "vi": "Bạn là học sinh phải không?",
+    "vi": "Bạn là học sinh à?",
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-学生.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12738,7 +12478,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9d1-200d-1f393.svg"
   },
   {
    "id": "hsk1-v256",
@@ -12776,9 +12517,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-学习.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12789,7 +12528,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4dd.svg"
   },
   {
    "id": "hsk1-v257",
@@ -12829,9 +12569,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-学校.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -12842,7 +12580,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3eb.svg"
   },
   {
    "id": "hsk1-v258",
@@ -12880,9 +12619,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-xue3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -12893,7 +12630,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2744.svg"
   },
   {
    "id": "hsk1-v259",
@@ -12926,9 +12664,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-yao4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -12939,7 +12675,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f48a.svg"
   },
   {
    "id": "hsk1-v260",
@@ -13002,9 +12739,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-yao4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -13053,9 +12788,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-ye3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -13104,9 +12837,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-yi1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -13117,7 +12848,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "31-20e3.svg"
   },
   {
    "id": "hsk1-v263",
@@ -13150,9 +12882,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-一半.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13163,7 +12893,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f313.svg"
   },
   {
    "id": "hsk1-v264",
@@ -13178,12 +12909,12 @@
    "pos": [
     "num.-m."
    ],
-   "meaning_vi": "một chút, một lát (sau động từ)",
+   "meaning_vi": "một chút, một lát (đứng sau động từ)",
    "senses": [
     {
      "lesson": 13,
      "pos": "num.-m.",
-     "meaning_vi": "một chút, một lát (sau động từ)",
+     "meaning_vi": "một chút, một lát (đứng sau động từ)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -13201,9 +12932,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-一下.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13249,9 +12978,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-一点儿.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13262,7 +12989,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f90f.svg"
   },
   {
    "id": "hsk1-v266",
@@ -13300,9 +13028,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-一些.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13351,9 +13077,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-衣服.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13364,7 +13088,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f455.svg"
   },
   {
    "id": "hsk1-v268",
@@ -13397,9 +13122,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-yi1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -13410,7 +13133,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2695.svg"
   },
   {
    "id": "hsk1-v269",
@@ -13450,9 +13174,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-医生.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13463,7 +13185,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9d1-200d-2695.svg"
   },
   {
    "id": "hsk1-v270",
@@ -13501,9 +13224,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-医院.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13514,7 +13235,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3e5.svg"
   },
   {
    "id": "hsk1-v271",
@@ -13552,9 +13274,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-椅子.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13565,7 +13285,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1fa91.svg"
   },
   {
    "id": "hsk1-v272",
@@ -13603,9 +13324,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-you3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -13649,9 +13368,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-有的.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13702,9 +13419,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-有点儿.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13730,12 +13445,12 @@
    "pos": [
     "pron."
    ],
-   "meaning_vi": "một số, có cái",
+   "meaning_vi": "một số, có (cái, người)",
    "senses": [
     {
      "lesson": 14,
      "pos": "pron.",
-     "meaning_vi": "một số, có cái",
+     "meaning_vi": "một số, có (cái, người)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -13748,9 +13463,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-有些.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -13794,9 +13507,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-yu3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -13807,7 +13518,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "2614.svg"
   },
   {
    "id": "hsk1-v277",
@@ -13822,12 +13534,12 @@
    "pos": [
     "m."
    ],
-   "meaning_vi": "tệ, đồng (nhân dân tệ)",
+   "meaning_vi": "đồng (đơn vị tiền Trung Quốc, nhân dân tệ)",
    "senses": [
     {
      "lesson": 10,
      "pos": "m.",
-     "meaning_vi": "tệ, đồng (nhân dân tệ)",
+     "meaning_vi": "đồng (đơn vị tiền Trung Quốc, nhân dân tệ)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -13840,9 +13552,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-yuan2.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -13853,7 +13563,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4b4.svg"
   },
   {
    "id": "hsk1-v278",
@@ -13891,9 +13602,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-yue4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -13904,7 +13613,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f5d3.svg"
   },
   {
    "id": "hsk1-v279",
@@ -13920,12 +13630,12 @@
    "pos": [
     "adv."
    ],
-   "meaning_vi": "rồi mới; lại, nữa",
+   "meaning_vi": "rồi mới, sau đó mới; lại, nữa",
    "senses": [
     {
      "lesson": 12,
      "pos": "adv.",
-     "meaning_vi": "rồi mới",
+     "meaning_vi": "rồi mới, sau đó mới",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -13948,9 +13658,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zai4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -13994,9 +13702,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-再见.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14007,7 +13713,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f44b.svg"
   },
   {
    "id": "hsk1-v281",
@@ -14069,9 +13776,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zai4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -14082,7 +13787,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4cd.svg"
   },
   {
    "id": "hsk1-v282",
@@ -14115,9 +13821,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zao3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -14128,7 +13832,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f305.svg"
   },
   {
    "id": "hsk1-v283",
@@ -14161,9 +13866,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-早饭.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14174,7 +13877,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f373.svg"
   },
   {
    "id": "hsk1-v284",
@@ -14191,12 +13895,12 @@
    "pos": [
     "n."
    ],
-   "meaning_vi": "buổi sáng sớm",
+   "meaning_vi": "buổi sáng, sáng sớm",
    "senses": [
     {
      "lesson": 7,
      "pos": "n.",
-     "meaning_vi": "buổi sáng sớm",
+     "meaning_vi": "buổi sáng, sáng sớm",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -14209,7 +13913,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14220,7 +13924,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f305.svg"
   },
   {
    "id": "hsk1-v285",
@@ -14260,9 +13965,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-怎么.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14313,9 +14016,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-怎么样.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14361,9 +14062,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zhao3.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -14374,7 +14073,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f50d.svg"
   },
   {
    "id": "hsk1-v288",
@@ -14412,9 +14112,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zhe4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -14425,7 +14123,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f447.svg"
   },
   {
    "id": "hsk1-v289",
@@ -14458,9 +14157,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-这边.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14509,9 +14206,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-这个.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14537,12 +14232,12 @@
    "pos": [
     "pron."
    ],
-   "meaning_vi": "ở đây",
+   "meaning_vi": "chỗ này, ở đây",
    "senses": [
     {
      "lesson": 12,
      "pos": "pron.",
-     "meaning_vi": "ở đây",
+     "meaning_vi": "chỗ này, ở đây",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -14555,9 +14250,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-这里.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14585,12 +14278,12 @@
    "pos": [
     "pron."
    ],
-   "meaning_vi": "ở đây",
+   "meaning_vi": "chỗ này, ở đây",
    "senses": [
     {
      "lesson": 10,
      "pos": "pron.",
-     "meaning_vi": "ở đây",
+     "meaning_vi": "chỗ này, ở đây",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -14608,7 +14301,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14652,9 +14345,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-这些.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14698,9 +14389,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zhen1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -14749,9 +14438,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-正在.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14797,9 +14484,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zhi1.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -14810,7 +14495,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f425.svg"
   },
   {
    "id": "hsk1-v297",
@@ -14843,9 +14529,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-知道.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14856,7 +14540,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4a1.svg"
   },
   {
    "id": "hsk1-v298",
@@ -14894,9 +14579,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-中午.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14907,7 +14590,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f55b.svg"
   },
   {
    "id": "hsk1-v299",
@@ -14940,9 +14624,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-中学.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -14953,7 +14635,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3eb.svg"
   },
   {
    "id": "hsk1-v300",
@@ -14988,7 +14671,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15032,9 +14715,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zhu4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -15045,7 +14726,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3e0.svg"
   },
   {
    "id": "hsk1-v302",
@@ -15083,9 +14765,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-桌子.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15134,9 +14814,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zi4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -15180,9 +14858,7 @@
    "proper_noun": false,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-昨天.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15193,7 +14869,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f4c5.svg"
   },
   {
    "id": "hsk1-v305",
@@ -15242,9 +14919,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zuo4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -15255,7 +14930,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1fa91.svg"
   },
   {
    "id": "hsk1-v306",
@@ -15271,12 +14947,12 @@
    "pos": [
     "v."
    ],
-   "meaning_vi": "làm (ra), chế biến; làm (việc gì)",
+   "meaning_vi": "làm, nấu (món ăn); làm (việc gì)",
    "senses": [
     {
      "lesson": 5,
      "pos": "v.",
-     "meaning_vi": "làm (ra), chế biến",
+     "meaning_vi": "làm, nấu (món ăn)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -15304,9 +14980,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "syllable",
-    "path": "syllabs/cmn-zuo4.mp3"
+    "source": "human"
    },
    "verified": {
     "hanzi": true,
@@ -15317,7 +14991,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6e0.svg"
   },
   {
    "id": "hsk1-v307",
@@ -15330,12 +15005,12 @@
     5
    ],
    "pos": [],
-   "meaning_vi": "nấu cơm",
+   "meaning_vi": "nấu cơm, nấu ăn",
    "senses": [
     {
      "lesson": 5,
      "pos": null,
-     "meaning_vi": "nấu cơm",
+     "meaning_vi": "nấu cơm, nấu ăn",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -15353,7 +15028,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15364,7 +15039,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f373.svg"
   },
   {
    "id": "hsk1-p001",
@@ -15402,7 +15078,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15413,7 +15089,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3ef.svg"
   },
   {
    "id": "hsk1-p002",
@@ -15448,7 +15125,7 @@
    "proper_noun": true,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15459,7 +15136,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f6eb.svg"
   },
   {
    "id": "hsk1-p003",
@@ -15492,7 +15170,7 @@
    "proper_noun": true,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15503,7 +15181,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f5fc.svg"
   },
   {
    "id": "hsk1-p004",
@@ -15518,12 +15197,12 @@
    "pos": [
     "proper"
    ],
-   "meaning_vi": "tiếng Hán",
+   "meaning_vi": "tiếng Hán (tiếng Trung Quốc)",
    "senses": [
     {
      "lesson": 14,
      "pos": "proper",
-     "meaning_vi": "tiếng Hán",
+     "meaning_vi": "tiếng Hán (tiếng Trung Quốc)",
      "source": {
       "book": "xhsk1_2025",
       "section": "生词",
@@ -15541,9 +15220,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-汉语.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15554,7 +15231,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f5e3.svg"
   },
   {
    "id": "hsk1-p005",
@@ -15587,9 +15265,7 @@
    "proper_noun": true,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-汉字.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15600,7 +15276,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f004.svg"
   },
   {
    "id": "hsk1-p006",
@@ -15635,7 +15312,7 @@
    "proper_noun": true,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15646,7 +15323,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9d1-200d-2695.svg"
   },
   {
    "id": "hsk1-p007",
@@ -15679,7 +15357,7 @@
    "proper_noun": true,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15728,7 +15406,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15739,7 +15417,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f9d1-200d-1f3eb.svg"
   },
   {
    "id": "hsk1-p009",
@@ -15777,7 +15456,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15788,7 +15467,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3ef.svg"
   },
   {
    "id": "hsk1-p010",
@@ -15821,7 +15501,7 @@
    "proper_noun": true,
    "example": null,
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15832,7 +15512,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f37d.svg"
   },
   {
    "id": "hsk1-p011",
@@ -15870,7 +15551,7 @@
     "review": "draft"
    },
    "audio": {
-    "source": "tts"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15881,7 +15562,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f3ee.svg"
   },
   {
    "id": "hsk1-p012",
@@ -15914,9 +15596,7 @@
    "proper_noun": true,
    "example": null,
    "audio": {
-    "source": "audio-cmn",
-    "type": "word",
-    "path": "hsk/cmn-中文.mp3"
+    "source": "tts-verified"
    },
    "verified": {
     "hanzi": true,
@@ -15927,7 +15607,8 @@
     "han_viet": false
    },
    "review_status": "source_verified",
-   "notes": null
+   "notes": null,
+   "pic": "1f004.svg"
   }
  ],
  "topics": [

@@ -102,7 +102,13 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Bộ Nhân (亻) là một trong những bộ rất quan trọng trong tiếng Trung, thường liên quan đến con người, hành động, quan hệ xã hội."
+    }
+   ]
   },
   {
    "id": "rad-02",
@@ -116,7 +122,7 @@
    "stroke_count": 3,
    "common_position": "phía dưới",
    "example_chars": [],
-   "description_raw": "Bộ 子 nghĩa gốc là con, trẻ em; mở rộng thành người, vật nhỏ, hậu tố danh từ.\n\n好\nhǎo \n女 + 子 \nnghĩa: tốt, đẹp\u000b好人 (hǎo rén) – người tốt\n\n字\nzì \n宀 + 子 \nnghĩa: chữ viết\u000b 汉字 (Hànzì) – chữ Hán",
+   "description_raw": "Bộ 子 nghĩa gốc là con, trẻ em; mở rộng thành người, vật nhỏ, hậu tố danh từ.\n\n好\nhǎo \n女 + 子 \nnghĩa: tốt, đẹp 好人 (hǎo rén) - người tốt\n\n字\nzì \n宀 + 子 \nnghĩa: chữ viết 汉字 (Hànzì) - chữ Hán",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 5
@@ -153,7 +159,37 @@
      "position": "phía dưới"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Bộ 子 nghĩa gốc là con, trẻ em; mở rộng thành người, vật nhỏ, hậu tố danh từ."
+    },
+    {
+     "t": "char",
+     "zh": "好",
+     "py": "hǎo",
+     "parts": "女 + 子",
+     "vi": "tốt, đẹp",
+     "ex": {
+      "zh": "好人",
+      "py": "hǎo rén",
+      "vi": "người tốt"
+     }
+    },
+    {
+     "t": "char",
+     "zh": "字",
+     "py": "zì",
+     "parts": "宀 + 子",
+     "vi": "chữ viết",
+     "ex": {
+      "zh": "汉字",
+      "py": "Hànzì",
+      "vi": "chữ Hán"
+     }
+    }
+   ]
   },
   {
    "id": "rad-03",
@@ -167,7 +203,7 @@
    "stroke_count": 4,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Trong chữ cổ, 日 mô phỏng hình ảnh mặt trời.\nHình dạng:\n Hình tròn có chấm ở giữa → tượng trưng mặt trời \n Sau này được giản lược thành hình vuông (日) \n\nVai trò bộ thủ:\n 日 (rì – bộ Nhật) thường liên quan đến: thời gian (ngày, tháng), ánh sáng, mặt trời\n\n明 → mặt trời + mặt trăng → sáng 时 / 時 → thời gian 早 → sớm 晚 → muộn",
+   "description_raw": "Trong chữ cổ, 日 mô phỏng hình ảnh mặt trời.\nHình dạng:\n Hình tròn có chấm ở giữa → tượng trưng mặt trời \n Sau này được giản lược thành hình vuông (日) \n\nVai trò bộ thủ:\n 日 (rì - bộ Nhật) thường liên quan đến: thời gian (ngày, tháng), ánh sáng, mặt trời\n\n明 → mặt trời + mặt trăng → sáng 时 / 時 → thời gian 早 → sớm 晚 → muộn",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 6
@@ -224,7 +260,59 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, 日 mô phỏng hình ảnh mặt trời."
+    },
+    {
+     "t": "h",
+     "text": "Hình dạng"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Hình tròn có chấm ở giữa → tượng trưng mặt trời",
+      "Sau này được giản lược thành hình vuông (日)"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "日 (rì - bộ Nhật) thường liên quan đến: thời gian (ngày, tháng), ánh sáng, mặt trời"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "明",
+       "py": "",
+       "vi": "mặt trời + mặt trăng → sáng"
+      },
+      {
+       "zh": "时/時",
+       "py": "",
+       "vi": "thời gian"
+      },
+      {
+       "zh": "早",
+       "py": "",
+       "vi": "sớm"
+      },
+      {
+       "zh": "晚",
+       "py": "",
+       "vi": "muộn"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-04",
@@ -238,7 +326,7 @@
    "stroke_count": 4,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "月 (Nguyệt): Bản thân chữ này vừa có nghĩa là mặt trăng, vừa có nghĩa là tháng. Thường xuất hiện trong các từ vựng chỉ thời gian.\n\nChữ 明 được ghép từ hai bộ thủ quan trọng nhất trên bầu trời:\nBên trái: Bộ Nhật (日) – Tượng trưng cho mặt trời, ban ngày, dương tính.\nBên phải: Bộ Nguyệt (月) – Tượng trưng cho mặt trăng, ban đêm, âm tính.\n\nNgười xưa quan niệm rằng mặt trời là nguồn sáng mạnh nhất ban ngày, mặt trăng là nguồn sáng mạnh nhất ban đêm. Khi hai nguồn sáng này đứng cạnh nhau, không còn chỗ nào cho bóng tối che khuất.",
+   "description_raw": "月 (Nguyệt): Bản thân chữ này vừa có nghĩa là mặt trăng, vừa có nghĩa là tháng. Thường xuất hiện trong các từ vựng chỉ thời gian.\n\nChữ 明 được ghép từ hai bộ thủ quan trọng nhất trên bầu trời:\nBên trái: Bộ Nhật (日) - Tượng trưng cho mặt trời, ban ngày, dương tính.\nBên phải: Bộ Nguyệt (月) - Tượng trưng cho mặt trăng, ban đêm, âm tính.\n\nNgười xưa quan niệm rằng mặt trời là nguồn sáng mạnh nhất ban ngày, mặt trăng là nguồn sáng mạnh nhất ban đêm. Khi hai nguồn sáng này đứng cạnh nhau, không còn chỗ nào cho bóng tối che khuất.",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 7
@@ -280,7 +368,31 @@
      "position": "đứng độc lập"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "月 (Nguyệt): Bản thân chữ này vừa có nghĩa là mặt trăng, vừa có nghĩa là tháng. Thường xuất hiện trong các từ vựng chỉ thời gian."
+    },
+    {
+     "t": "h",
+     "text": "Chữ 明 được ghép từ hai bộ thủ quan trọng nhất trên bầu trời"
+    },
+    {
+     "t": "kv",
+     "k": "Bên trái",
+     "v": "Bộ Nhật (日) - Tượng trưng cho mặt trời, ban ngày, dương tính."
+    },
+    {
+     "t": "kv",
+     "k": "Bên phải",
+     "v": "Bộ Nguyệt (月) - Tượng trưng cho mặt trăng, ban đêm, âm tính."
+    },
+    {
+     "t": "p",
+     "text": "Người xưa quan niệm rằng mặt trời là nguồn sáng mạnh nhất ban ngày, mặt trăng là nguồn sáng mạnh nhất ban đêm. Khi hai nguồn sáng này đứng cạnh nhau, không còn chỗ nào cho bóng tối che khuất."
+    }
+   ]
   },
   {
    "id": "rad-05",
@@ -316,7 +428,13 @@
      "position": "đứng độc lập"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 气 (qì) là chữ tượng hình. Hình dạng ban đầu của chữ mô phỏng hơi khí bốc lên trong không trung, những nét uốn cong biểu thị luồng hơi đang chuyển động. Nghĩa gốc của 气 là \"hơi, khí\", sau mở rộng thành các nghĩa như không khí, khí chất, tức giận, tinh thần."
+    }
+   ]
   },
   {
    "id": "rad-06",
@@ -366,7 +484,33 @@
      "position": null
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 刀 ban đầu vẽ giống hình một con dao thật, sau này viết đơn giản lại thành nét cong như hiện nay. Vì nghĩa là \"dao\", nên nó thường xuất hiện trong các từ liên quan đến: công cụ cắt, vũ khí, hành động \"cắt/chém\"."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "刀子",
+       "py": "dāozi",
+       "vi": "con dao"
+      },
+      {
+       "zh": "水果刀",
+       "py": "shuǐguǒ dāo",
+       "vi": "dao gọt trái cây"
+      },
+      {
+       "zh": "老师",
+       "py": "lǎoshī",
+       "vi": "giáo viên"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-07",
@@ -432,7 +576,32 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, 女 mô phỏng hình ảnh một người phụ nữ quỳ ngồi, hai tay đặt trước người một cách đoan trang (theo tư thế ngồi thời xưa). Xuất hiện trong các từ vựng liên quan đến phụ nữ, giới tính nữ."
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "女朋友",
+       "py": "nǚ péngyou",
+       "vi": "bạn gái"
+      },
+      {
+       "zh": "女生",
+       "py": "nǚshēng",
+       "vi": "học sinh nữ, con gái"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-08",
@@ -446,7 +615,7 @@
    "stroke_count": 3,
    "common_position": "phía dưới",
    "example_chars": [],
-   "description_raw": "Chữ 大 (dà) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\nTrong chữ cổ, 大 mô phỏng hình ảnh một người dang rộng hai tay và hai chân.\n\n大 (dà – bộ Đại) thường liên quan đến: \nkích thước lớn \ncon người \nVí dụ:\n大人 (Dàrén.) - Người lớn",
+   "description_raw": "Chữ 大 (dà) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\nTrong chữ cổ, 大 mô phỏng hình ảnh một người dang rộng hai tay và hai chân.\n\n大 (dà - bộ Đại) thường liên quan đến: \nkích thước lớn \ncon người \nVí dụ:\n大人 (Dàrén.) - Người lớn",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 11
@@ -483,7 +652,42 @@
      "position": "bao phía trên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 大 (dà) là một chữ TƯỢNG HÌNH, kết cấu độc thể."
+    },
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, 大 mô phỏng hình ảnh một người dang rộng hai tay và hai chân."
+    },
+    {
+     "t": "h",
+     "text": "大 (dà - bộ Đại) thường liên quan đến"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "kích thước lớn",
+      "con người"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "大人",
+       "py": "dàrén",
+       "vi": "người lớn"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-09",
@@ -519,7 +723,28 @@
      "position": "đứng độc lập"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 天 (tiān) là một chữ TƯỢNG HÌNH, kết cấu độc thể."
+    },
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, 天 mô phỏng hình ảnh một người (大) với phần đầu được nhấn mạnh / mở rộng."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "大 (dà) → hình người",
+      "Phần trên (一) → đỉnh đầu"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "biểu thị phần cao nhất của con người"
+    }
+   ]
   },
   {
    "id": "rad-10",
@@ -560,7 +785,13 @@
      "position": "đứng độc lập"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Dùng hình ảnh những hạt gạo nhỏ để biểu thị ý nghĩa nhỏ."
+    }
+   ]
   },
   {
    "id": "rad-11",
@@ -574,7 +805,7 @@
    "stroke_count": 4,
    "common_position": "đứng độc lập",
    "example_chars": [],
-   "description_raw": "Chữ 文 (wén) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\nTrong chữ cổ, chữ này mô phỏng những hoa văn hoặc hình xăm trên cơ thể người. Hình dạng ban đầu biểu thị các đường nét trang trí đan xen, sau đó phát triển nghĩa thành văn tự, chữ viết, văn hóa.\n💡 Mẹo nhớ:\u000bHãy tưởng tượng những đường nét đan xen tạo thành hoa văn → giống các nét chữ viết → gợi nhớ đến văn tự / chữ viết → 文.",
+   "description_raw": "Chữ 文 (wén) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\nTrong chữ cổ, chữ này mô phỏng những hoa văn hoặc hình xăm trên cơ thể người. Hình dạng ban đầu biểu thị các đường nét trang trí đan xen, sau đó phát triển nghĩa thành văn tự, chữ viết, văn hóa.\n💡 Mẹo nhớ: Hãy tưởng tượng những đường nét đan xen tạo thành hoa văn → giống các nét chữ viết → gợi nhớ đến văn tự / chữ viết → 文.",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 14
@@ -596,7 +827,21 @@
      "position": "đứng độc lập"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 文 (wén) là một chữ TƯỢNG HÌNH, kết cấu độc thể."
+    },
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, chữ này mô phỏng những hoa văn hoặc hình xăm trên cơ thể người. Hình dạng ban đầu biểu thị các đường nét trang trí đan xen, sau đó phát triển nghĩa thành văn tự, chữ viết, văn hóa."
+    },
+    {
+     "t": "tip",
+     "text": "Hãy tưởng tượng những đường nét đan xen tạo thành hoa văn → giống các nét chữ viết → gợi nhớ đến văn tự / chữ viết → 文."
+    }
+   ]
   },
   {
    "id": "rad-12",
@@ -610,7 +855,7 @@
    "stroke_count": 3,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Chữ 口 ban đầu vẽ giống cái miệng của con người  → sau này viết thành hình vuông đơn giản. Thường xuất hiện trong các từ vựng liên quan đến hoạt động của miệng, ăn uống, lời nói…\n\n吃 (chī) = ăn\n喝 (hē) = uống \n叫 (jiào) = gọi",
+   "description_raw": "Chữ 口 ban đầu vẽ giống cái miệng của con người → sau này viết thành hình vuông đơn giản. Thường xuất hiện trong các từ vựng liên quan đến hoạt động của miệng, ăn uống, lời nói…\n\n吃 (chī) = ăn\n喝 (hē) = uống \n叫 (jiào) = gọi",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 15
@@ -687,7 +932,33 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 口 ban đầu vẽ giống cái miệng của con người → sau này viết thành hình vuông đơn giản. Thường xuất hiện trong các từ vựng liên quan đến hoạt động của miệng, ăn uống, lời nói…"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "吃",
+       "py": "chī",
+       "vi": "ăn"
+      },
+      {
+       "zh": "喝",
+       "py": "hē",
+       "vi": "uống"
+      },
+      {
+       "zh": "叫",
+       "py": "jiào",
+       "vi": "gọi"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-13",
@@ -701,7 +972,7 @@
    "stroke_count": 3,
    "common_position": "bao quanh",
    "example_chars": [],
-   "description_raw": "Chữ tượng hình, mô phỏng hình cái khung / tường bao / hàng rào\nĐặc điểm:\n Bao toàn bộ phần bên trong \n Không đứng riêng lẻ như trái–phải hay trên–dưới\nKhác với 口 (miệng) ở chỗ:\u000bBộ vi 囗 luôn bao ngoài chữ khác \n\nVí dụ:\n国 / 國 → lãnh thổ được bao lại → quốc gia\n园 / 園 → khu vườn có rào bao quanh",
+   "description_raw": "Chữ tượng hình, mô phỏng hình cái khung / tường bao / hàng rào\nĐặc điểm:\n Bao toàn bộ phần bên trong \n Không đứng riêng lẻ như trái-phải hay trên-dưới\nKhác với 口 (miệng) ở chỗ: Bộ vi 囗 luôn bao ngoài chữ khác \n\nVí dụ:\n国 / 國 → lãnh thổ được bao lại → quốc gia\n园 / 園 → khu vườn có rào bao quanh",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 16
@@ -733,7 +1004,44 @@
      "position": "bao quanh"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ tượng hình, mô phỏng hình cái khung / tường bao / hàng rào"
+    },
+    {
+     "t": "h",
+     "text": "Đặc điểm"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Bao toàn bộ phần bên trong",
+      "Không đứng riêng lẻ như trái-phải hay trên-dưới",
+      "Khác với 口 (miệng) ở chỗ: Bộ vi 囗 luôn bao ngoài chữ khác"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "国/國",
+       "py": "",
+       "vi": "lãnh thổ được bao lại → quốc gia"
+      },
+      {
+       "zh": "园/園",
+       "py": "",
+       "vi": "khu vườn có rào bao quanh"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-14",
@@ -749,7 +1057,7 @@
    "stroke_count": 2,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Chữ 言 (yán) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\n\nTrong chữ cổ, 言 mô phỏng hình ảnh miệng đang nói ra lời.\nHình dạng:\nPhần trên: nét ngang → biểu thị lời nói phát ra \nPhần dưới: giống cái miệng (口) \nCác nét bên trong → tượng trưng cho âm thanh, lời nói  → tạo thành hình miệng phát ra tiếng nói\nVai trò bộ thủ:\n言 (yán – bộ Ngôn) thường liên quan đến: lời nói，giao tiếp ，ngôn ngữ \nDạng biến thể: 讠 (khi đứng bên trái)\nVí dụ:\n语言 (Yǔyán.) - Ngôn ngữ\n说话 (Shuōhuà.) - Nói chuyện",
+   "description_raw": "Chữ 言 (yán) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\n\nTrong chữ cổ, 言 mô phỏng hình ảnh miệng đang nói ra lời.\nHình dạng:\nPhần trên: nét ngang → biểu thị lời nói phát ra \nPhần dưới: giống cái miệng (口) \nCác nét bên trong → tượng trưng cho âm thanh, lời nói → tạo thành hình miệng phát ra tiếng nói\nVai trò bộ thủ:\n言 (yán - bộ Ngôn) thường liên quan đến: lời nói，giao tiếp ，ngôn ngữ \nDạng biến thể: 讠 (khi đứng bên trái)\nVí dụ:\n语言 (Yǔyán.) - Ngôn ngữ\n说话 (Shuōhuà.) - Nói chuyện",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 17
@@ -818,7 +1126,69 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 言 (yán) là một chữ TƯỢNG HÌNH, kết cấu độc thể."
+    },
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, 言 mô phỏng hình ảnh miệng đang nói ra lời."
+    },
+    {
+     "t": "h",
+     "text": "Hình dạng"
+    },
+    {
+     "t": "kv",
+     "k": "Phần trên",
+     "v": "nét ngang → biểu thị lời nói phát ra"
+    },
+    {
+     "t": "kv",
+     "k": "Phần dưới",
+     "v": "giống cái miệng (口)"
+    },
+    {
+     "t": "p",
+     "text": "Các nét bên trong → tượng trưng cho âm thanh, lời nói → tạo thành hình miệng phát ra tiếng nói"
+    },
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "言 (yán - bộ Ngôn) thường liên quan đến: lời nói, giao tiếp, ngôn ngữ"
+     ]
+    },
+    {
+     "t": "kv",
+     "k": "Dạng biến thể",
+     "v": "讠 (khi đứng bên trái)"
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "语言",
+       "py": "yǔyán",
+       "vi": "ngôn ngữ"
+      },
+      {
+       "zh": "说话",
+       "py": "shuōhuà",
+       "vi": "nói chuyện"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-15",
@@ -834,7 +1204,7 @@
    "stroke_count": 4,
    "common_position": "phía dưới",
    "example_chars": [],
-   "description_raw": "Chữ 心 (xīn) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\nCấu tạo:\nTrong chữ cổ, 心 mô phỏng hình ảnh trái tim (tim người).\nHình dạng:\n Ban đầu giống hình trái tim thật (có mạch, hình cong) \n Sau này giản lược dần thành dạng 心\n\nVai trò bộ thủ:\n心 (xīn – bộ Tâm) thường liên quan đến: \ncảm xúc (怕, 想…) \nsuy nghĩ",
+   "description_raw": "Chữ 心 (xīn) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\nCấu tạo:\nTrong chữ cổ, 心 mô phỏng hình ảnh trái tim (tim người).\nHình dạng:\n Ban đầu giống hình trái tim thật (có mạch, hình cong) \n Sau này giản lược dần thành dạng 心\n\nVai trò bộ thủ:\n心 (xīn - bộ Tâm) thường liên quan đến: \ncảm xúc (怕, 想…) \nsuy nghĩ",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 18
@@ -878,7 +1248,49 @@
      "position": "phía dưới"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 心 (xīn) là một chữ TƯỢNG HÌNH, kết cấu độc thể."
+    },
+    {
+     "t": "h",
+     "text": "Cấu tạo"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Trong chữ cổ, 心 mô phỏng hình ảnh trái tim (tim người)."
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Hình dạng"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Ban đầu giống hình trái tim thật (có mạch, hình cong)",
+      "Sau này giản lược dần thành dạng 心"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "h",
+     "text": "心 (xīn - bộ Tâm) thường liên quan đến"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "cảm xúc (怕, 想…)",
+      "suy nghĩ"
+     ]
+    }
+   ]
   },
   {
    "id": "rad-16",
@@ -894,7 +1306,7 @@
    "stroke_count": 4,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Chữ 水 (shuǐ) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\nTrong chữ cổ, 水 mô phỏng hình ảnh dòng nước chảy.\nHình dạng:\n Nét cong ở giữa → dòng nước uốn lượn \n Các chấm / nét hai bên → giọt nước, sóng nước \n水 (shuǐ – bộ Thủy) thường liên quan đến: nước, chất lỏng, sông, biển, mưa…\nVí dụ \n 河 → sông \n 海 → biển \n 洗 → rửa \n 酒 → rượu\n\nDạng biến thể:\n 氵 (khi đứng bên trái) → rất hay gặp \n 氺 (dạng dưới – ít gặp)",
+   "description_raw": "Chữ 水 (shuǐ) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\nTrong chữ cổ, 水 mô phỏng hình ảnh dòng nước chảy.\nHình dạng:\n Nét cong ở giữa → dòng nước uốn lượn \n Các chấm / nét hai bên → giọt nước, sóng nước \n水 (shuǐ - bộ Thủy) thường liên quan đến: nước, chất lỏng, sông, biển, mưa…\nVí dụ \n 河 → sông \n 海 → biển \n 洗 → rửa \n 酒 → rượu\n\nDạng biến thể:\n 氵 (khi đứng bên trái) → rất hay gặp \n 氺 (dạng dưới - ít gặp)",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 19
@@ -938,7 +1350,69 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 水 (shuǐ) là một chữ TƯỢNG HÌNH, kết cấu độc thể."
+    },
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, 水 mô phỏng hình ảnh dòng nước chảy."
+    },
+    {
+     "t": "h",
+     "text": "Hình dạng"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Nét cong ở giữa → dòng nước uốn lượn",
+      "Các chấm / nét hai bên → giọt nước, sóng nước",
+      "水 (shuǐ - bộ Thủy) thường liên quan đến: nước, chất lỏng, sông, biển, mưa…"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "河",
+       "py": "",
+       "vi": "sông"
+      },
+      {
+       "zh": "海",
+       "py": "",
+       "vi": "biển"
+      },
+      {
+       "zh": "洗",
+       "py": "",
+       "vi": "rửa"
+      },
+      {
+       "zh": "酒",
+       "py": "",
+       "vi": "rượu"
+      }
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Dạng biến thể"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "氵 (khi đứng bên trái) → rất hay gặp",
+      "氺 (dạng dưới - ít gặp)"
+     ]
+    }
+   ]
   },
   {
    "id": "rad-17",
@@ -954,7 +1428,7 @@
    "stroke_count": 4,
    "common_position": "phía dưới",
    "example_chars": [],
-   "description_raw": "Chữ 火 (huǒ) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\n\nTrong chữ cổ, 火 mô phỏng hình ảnh ngọn lửa đang cháy.\n Hình dạng:\n Các nét vươn lên → ngọn lửa bốc lên \n Hai nét hai bên → tia lửa / lửa tỏa ra\n\nVai trò bộ thủ:\n 火 (huǒ – bộ Hỏa) thường liên quan đến: lửa, nhiệt độ , nấu ăn \nDạng biến thể: 灬 (khi nằm dưới – rất hay gặp)\nVí dụ \n\n 烧 / 燒 → đốt, cháy \n 热 / 熱 → nóng",
+   "description_raw": "Chữ 火 (huǒ) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\n\nTrong chữ cổ, 火 mô phỏng hình ảnh ngọn lửa đang cháy.\n Hình dạng:\n Các nét vươn lên → ngọn lửa bốc lên \n Hai nét hai bên → tia lửa / lửa tỏa ra\n\nVai trò bộ thủ:\n 火 (huǒ - bộ Hỏa) thường liên quan đến: lửa, nhiệt độ , nấu ăn \nDạng biến thể: 灬 (khi nằm dưới - rất hay gặp)\nVí dụ \n\n 烧 / 燒 → đốt, cháy \n 热 / 熱 → nóng",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 20
@@ -988,7 +1462,62 @@
      "position": "phía dưới"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 火 (huǒ) là một chữ TƯỢNG HÌNH, kết cấu độc thể."
+    },
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, 火 mô phỏng hình ảnh ngọn lửa đang cháy."
+    },
+    {
+     "t": "h",
+     "text": "Hình dạng"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Các nét vươn lên → ngọn lửa bốc lên",
+      "Hai nét hai bên → tia lửa / lửa tỏa ra"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "火 (huǒ - bộ Hỏa) thường liên quan đến: lửa, nhiệt độ, nấu ăn"
+     ]
+    },
+    {
+     "t": "kv",
+     "k": "Dạng biến thể",
+     "v": "灬 (khi nằm dưới - rất hay gặp)"
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "烧/燒",
+       "py": "",
+       "vi": "đốt, cháy"
+      },
+      {
+       "zh": "热/熱",
+       "py": "",
+       "vi": "nóng"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-18",
@@ -1002,7 +1531,7 @@
    "stroke_count": 3,
    "common_position": "phía trên",
    "example_chars": [],
-   "description_raw": "Trong chữ cổ, 山 mô phỏng hình ảnh ba đỉnh núi đứng cạnh nhau.\nHình dạng:\n Ba nét nhô lên → tượng trưng cho ba ngọn núi \n Đỉnh giữa thường cao hơn → núi chính\nVí dụ:\n\n岛 (dǎo) / 島 (đảo – phồn thể)\nột phần đất nhô lên như núi (山) giữa nước\u000b→ nơi chim (鸟) đậu\u000b→ đảo → 岛",
+   "description_raw": "Trong chữ cổ, 山 mô phỏng hình ảnh ba đỉnh núi đứng cạnh nhau.\nHình dạng:\n Ba nét nhô lên → tượng trưng cho ba ngọn núi \n Đỉnh giữa thường cao hơn → núi chính\nVí dụ:\n\n岛 (dǎo) / 島 (đảo - phồn thể)\nột phần đất nhô lên như núi (山) giữa nước → nơi chim (鸟) đậu → đảo → 岛",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 21
@@ -1024,7 +1553,42 @@
      "position": "phía trên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, 山 mô phỏng hình ảnh ba đỉnh núi đứng cạnh nhau."
+    },
+    {
+     "t": "h",
+     "text": "Hình dạng"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Ba nét nhô lên → tượng trưng cho ba ngọn núi",
+      "Đỉnh giữa thường cao hơn → núi chính"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "岛/島",
+       "py": "dǎo",
+       "vi": "đảo (島 là chữ phồn thể)"
+      }
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Một phần đất nhô lên như núi (山) giữa nước, nơi chim (鸟) đậu → đảo → 岛"
+    }
+   ]
   },
   {
    "id": "rad-19",
@@ -1038,7 +1602,7 @@
    "stroke_count": 3,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Chữ 土 (tǔ) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\nHình đất nhô lên khỏi mặt đất → đất → 土\n土 (tǔ – bộ Thổ) thường liên quan đến: đất đai, xây dựng, địa hình\n\nVí dụ \n地 → đất, mặt đất \n在 → ở (liên quan vị trí trên đất) \n城 → thành phố",
+   "description_raw": "Chữ 土 (tǔ) là một chữ TƯỢNG HÌNH, kết cấu độc thể.\nHình đất nhô lên khỏi mặt đất → đất → 土\n土 (tǔ - bộ Thổ) thường liên quan đến: đất đai, xây dựng, địa hình\n\nVí dụ \n地 → đất, mặt đất \n在 → ở (liên quan vị trí trên đất) \n城 → thành phố",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 22
@@ -1075,7 +1639,45 @@
      "position": "chồng lên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 土 (tǔ) là một chữ TƯỢNG HÌNH, kết cấu độc thể."
+    },
+    {
+     "t": "p",
+     "text": "Hình đất nhô lên khỏi mặt đất → đất → 土"
+    },
+    {
+     "t": "p",
+     "text": "土 (tǔ - bộ Thổ) thường liên quan đến: đất đai, xây dựng, địa hình"
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "地",
+       "py": "",
+       "vi": "đất, mặt đất"
+      },
+      {
+       "zh": "在",
+       "py": "",
+       "vi": "ở (liên quan vị trí trên đất)"
+      },
+      {
+       "zh": "城",
+       "py": "",
+       "vi": "thành phố"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-20",
@@ -1089,7 +1691,7 @@
    "stroke_count": 4,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Trong chữ cổ, 木 mô phỏng hình ảnh một cái cây.\n\nVai trò bộ thủ:\n 木 (mù – bộ Mộc) thường liên quan đến: cây cối, gỗ, thực vật\n\nVí dụ \n 林 → rừng nhỏ (2 cây) \n 森 → rừng lớn (3 cây) \n 本 → gốc \n 校 → trường học",
+   "description_raw": "Trong chữ cổ, 木 mô phỏng hình ảnh một cái cây.\n\nVai trò bộ thủ:\n 木 (mù - bộ Mộc) thường liên quan đến: cây cối, gỗ, thực vật\n\nVí dụ \n 林 → rừng nhỏ (2 cây) \n 森 → rừng lớn (3 cây) \n 本 → gốc \n 校 → trường học",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 23
@@ -1156,7 +1758,52 @@
      "position": "phía dưới"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, 木 mô phỏng hình ảnh một cái cây."
+    },
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "木 (mù - bộ Mộc) thường liên quan đến: cây cối, gỗ, thực vật"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "林",
+       "py": "",
+       "vi": "rừng nhỏ (2 cây)"
+      },
+      {
+       "zh": "森",
+       "py": "",
+       "vi": "rừng lớn (3 cây)"
+      },
+      {
+       "zh": "本",
+       "py": "",
+       "vi": "gốc"
+      },
+      {
+       "zh": "校",
+       "py": "",
+       "vi": "trường học"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-21",
@@ -1170,7 +1817,7 @@
    "stroke_count": 2,
    "common_position": "phía trên",
    "example_chars": [],
-   "description_raw": "Bộ 冖 có nguồn gốc từ hình tượng một tấm vải hoặc khăn phủ lên trên.\n Hình dạng giống một tấm khăn trải ngang \n Biểu thị hành động che lại, phủ lên, bao trùm\nBộ 冖 thường làm bộ thủ và có vai trò:\nSự che đậy, bao phủ \nKhông gian được phủ kín \nHành động bao trùm từ phía trên \n→ Khi thấy 冖, thường liên tưởng đến “có cái gì đó phủ lên trên”\n\n写 (xiě) – viết",
+   "description_raw": "Bộ 冖 có nguồn gốc từ hình tượng một tấm vải hoặc khăn phủ lên trên.\n Hình dạng giống một tấm khăn trải ngang \n Biểu thị hành động che lại, phủ lên, bao trùm\nBộ 冖 thường làm bộ thủ và có vai trò:\nSự che đậy, bao phủ \nKhông gian được phủ kín \nHành động bao trùm từ phía trên \n→ Khi thấy 冖, thường liên tưởng đến “có cái gì đó phủ lên trên”\n\n写 (xiě) - viết",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 24
@@ -1192,7 +1839,46 @@
      "position": "phía trên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Bộ 冖 có nguồn gốc từ hình tượng một tấm vải hoặc khăn phủ lên trên."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Hình dạng giống một tấm khăn trải ngang",
+      "Biểu thị hành động che lại, phủ lên, bao trùm"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Bộ 冖 thường làm bộ thủ và có vai trò"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Sự che đậy, bao phủ",
+      "Không gian được phủ kín",
+      "Hành động bao trùm từ phía trên"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Khi thấy 冖, thường liên tưởng đến \"có cái gì đó phủ lên trên\""
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "写",
+       "py": "xiě",
+       "vi": "viết"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-22",
@@ -1206,7 +1892,7 @@
    "stroke_count": 3,
    "common_position": "phía trên",
    "example_chars": [],
-   "description_raw": "Bộ 宀 có nguồn gốc từ chữ tượng hình, mô phỏng hình ảnh mái nhà nhìn từ phía trước.\n\nBộ 宀 thường làm bộ thủ (偏旁) trong chữ Hán và có vai trò:\nGợi ý nghĩa liên quan đến: \nNhà cửa, nơi ở (家, 室) \nSự yên ổn, an toàn (安) \nKhông gian bên trong / sự chứa đựng (容) \n→ Khi gặp chữ có 宀, có thể suy đoán nghĩa thường liên quan đến “ở trong nhà” hoặc “được che chắn”\n\n家 (jiā) – nhà\n安 (ān) – yên ổn\n室 (shì) – phòng",
+   "description_raw": "Bộ 宀 có nguồn gốc từ chữ tượng hình, mô phỏng hình ảnh mái nhà nhìn từ phía trước.\n\nBộ 宀 thường làm bộ thủ (偏旁) trong chữ Hán và có vai trò:\nGợi ý nghĩa liên quan đến: \nNhà cửa, nơi ở (家, 室) \nSự yên ổn, an toàn (安) \nKhông gian bên trong / sự chứa đựng (容) \n→ Khi gặp chữ có 宀, có thể suy đoán nghĩa thường liên quan đến “ở trong nhà” hoặc “được che chắn”\n\n家 (jiā) - nhà\n安 (ān) - yên ổn\n室 (shì) - phòng",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 25
@@ -1248,7 +1934,53 @@
      "position": "phía trên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Bộ 宀 có nguồn gốc từ chữ tượng hình, mô phỏng hình ảnh mái nhà nhìn từ phía trước."
+    },
+    {
+     "t": "h",
+     "text": "Bộ 宀 thường làm bộ thủ (偏旁) trong chữ Hán và có vai trò"
+    },
+    {
+     "t": "h",
+     "text": "Gợi ý nghĩa liên quan đến"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Nhà cửa, nơi ở (家, 室)",
+      "Sự yên ổn, an toàn (安)",
+      "Không gian bên trong / sự chứa đựng (容)"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Khi gặp chữ có 宀, có thể suy đoán nghĩa thường liên quan đến \"ở trong nhà\" hoặc \"được che chắn\""
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "家",
+       "py": "jiā",
+       "vi": "nhà"
+      },
+      {
+       "zh": "安",
+       "py": "ān",
+       "vi": "yên ổn"
+      },
+      {
+       "zh": "室",
+       "py": "shì",
+       "vi": "phòng"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-23",
@@ -1262,7 +1994,7 @@
    "stroke_count": 7,
    "common_position": null,
    "example_chars": [],
-   "description_raw": "Hình dáng cổ tự: Chữ 身 nguyên thủy mô phỏng hình ảnh một người phụ nữ nhìn nghiêng đang mang thai.\nĐặc điểm chi tiết:  Phần giữa phình to ra chính là cái bụng bầu. Nét gạch hoặc chấm ở giữa bụng (trong chữ cổ) là một ký hiệu chỉ sự việc, nhấn mạnh vào bào thai bên trong.\nCác chữ có chứa bộ Thân (身) thường liên quan mật thiết đến: Thân thể con người, tư thế/Động tác, sự ẩn nấp/Di chuyển: \n\n\n身体 (shēntǐ) – Thân thể, sức khỏe.\n躺 (tǎng) Nằm\n射 (shè) Bắn (cung)",
+   "description_raw": "Hình dáng cổ tự: Chữ 身 nguyên thủy mô phỏng hình ảnh một người phụ nữ nhìn nghiêng đang mang thai.\nĐặc điểm chi tiết: Phần giữa phình to ra chính là cái bụng bầu. Nét gạch hoặc chấm ở giữa bụng (trong chữ cổ) là một ký hiệu chỉ sự việc, nhấn mạnh vào bào thai bên trong.\nCác chữ có chứa bộ Thân (身) thường liên quan mật thiết đến: Thân thể con người, tư thế/Động tác, sự ẩn nấp/Di chuyển: \n\n\n身体 (shēntǐ) - Thân thể, sức khỏe.\n躺 (tǎng) Nằm\n射 (shè) Bắn (cung)",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 26
@@ -1278,7 +2010,43 @@
    "notes": null,
    "variant_strokes": {},
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "kv",
+     "k": "Hình dáng cổ tự",
+     "v": "Chữ 身 nguyên thủy mô phỏng hình ảnh một người phụ nữ nhìn nghiêng đang mang thai."
+    },
+    {
+     "t": "kv",
+     "k": "Đặc điểm chi tiết",
+     "v": "Phần giữa phình to ra chính là cái bụng bầu. Nét gạch hoặc chấm ở giữa bụng (trong chữ cổ) là một ký hiệu chỉ sự việc, nhấn mạnh vào bào thai bên trong."
+    },
+    {
+     "t": "p",
+     "text": "Các chữ có chứa bộ Thân (身) thường liên quan mật thiết đến: Thân thể con người, tư thế/Động tác, sự ẩn nấp/Di chuyển:"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "身体",
+       "py": "shēntǐ",
+       "vi": "thân thể, sức khỏe"
+      },
+      {
+       "zh": "躺",
+       "py": "tǎng",
+       "vi": "nằm"
+      },
+      {
+       "zh": "射",
+       "py": "shè",
+       "vi": "bắn (cung)"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-24",
@@ -1292,7 +2060,7 @@
    "stroke_count": 2,
    "common_position": "bên trong",
    "example_chars": [],
-   "description_raw": "Hình ảnh một bàn tay bên phải với năm ngón, trải qua các thời kỳ biến đổi, giản lược thành ba ngón tay, sau đó tiếp tục biến đổi để cân đối hơn khi viết, và cuối cùng viết nhanh thành 又.\nDo đó, trong chữ Hán, những chữ có bộ phận 又 đa số biểu thị bàn tay.\nDùng hình ảnh bàn tay để thể hiện việc làm đi làm lại, nên mang nghĩa:\u000b→ “lại”, “lặp lại lần nữa”, “thêm nữa”\n\n朋友 (péng yǒu – Bằng hữu) – bạn bè",
+   "description_raw": "Hình ảnh một bàn tay bên phải với năm ngón, trải qua các thời kỳ biến đổi, giản lược thành ba ngón tay, sau đó tiếp tục biến đổi để cân đối hơn khi viết, và cuối cùng viết nhanh thành 又.\nDo đó, trong chữ Hán, những chữ có bộ phận 又 đa số biểu thị bàn tay.\nDùng hình ảnh bàn tay để thể hiện việc làm đi làm lại, nên mang nghĩa: → “lại”, “lặp lại lần nữa”, “thêm nữa”\n\n朋友 (péng yǒu - Bằng hữu) - bạn bè",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 27
@@ -1314,7 +2082,31 @@
      "position": "bên trong"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh một bàn tay bên phải với năm ngón, trải qua các thời kỳ biến đổi, giản lược thành ba ngón tay, sau đó tiếp tục biến đổi để cân đối hơn khi viết, và cuối cùng viết nhanh thành 又."
+    },
+    {
+     "t": "p",
+     "text": "Do đó, trong chữ Hán, những chữ có bộ phận 又 đa số biểu thị bàn tay."
+    },
+    {
+     "t": "p",
+     "text": "Dùng hình ảnh bàn tay để thể hiện việc làm đi làm lại, nên mang nghĩa: → \"lại\", \"lặp lại lần nữa\", \"thêm nữa\""
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "朋友",
+       "py": "péngyou",
+       "vi": "bạn bè (Hán Việt: bằng hữu)"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-25",
@@ -1330,7 +2122,7 @@
    "stroke_count": 4,
    "common_position": "đứng độc lập",
    "example_chars": [],
-   "description_raw": "Hình ảnh chiếc xe với hai bánh xe được giản lược là (一), bên trong là thùng xe (曰) để người ngồi, (丨) là trục bánh xe. Chữ giản thể giản lược hình ảnh thùng xe, viết thành (车).\nBộ 车 thường làm bộ thủ, gợi ý nghĩa liên quan đến xe cộ, phương tiện giao thông, bánh xe, sự di chuyển và các thiết bị máy móc có tính vận hành.\n\n车 (chē) – xe \n开车 (kāi chē) – lái xe \n火车 (huǒ chē) – tàu hỏa",
+   "description_raw": "Hình ảnh chiếc xe với hai bánh xe được giản lược là (一), bên trong là thùng xe (曰) để người ngồi, (丨) là trục bánh xe. Chữ giản thể giản lược hình ảnh thùng xe, viết thành (车).\nBộ 车 thường làm bộ thủ, gợi ý nghĩa liên quan đến xe cộ, phương tiện giao thông, bánh xe, sự di chuyển và các thiết bị máy móc có tính vận hành.\n\n车 (chē) - xe \n开车 (kāi chē) - lái xe \n火车 (huǒ chē) - tàu hỏa",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 28
@@ -1354,7 +2146,37 @@
      "position": "đứng độc lập"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh chiếc xe với hai bánh xe được giản lược là (一), bên trong là thùng xe (曰) để người ngồi, (丨) là trục bánh xe. Chữ giản thể giản lược hình ảnh thùng xe, viết thành (车)."
+    },
+    {
+     "t": "p",
+     "text": "Bộ 车 thường làm bộ thủ, gợi ý nghĩa liên quan đến xe cộ, phương tiện giao thông, bánh xe, sự di chuyển và các thiết bị máy móc có tính vận hành."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "车",
+       "py": "chē",
+       "vi": "xe"
+      },
+      {
+       "zh": "开车",
+       "py": "kāi chē",
+       "vi": "lái xe"
+      },
+      {
+       "zh": "火车",
+       "py": "huǒ chē",
+       "vi": "tàu hỏa"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-26",
@@ -1368,7 +2190,7 @@
    "stroke_count": 3,
    "common_position": "phía dưới",
    "example_chars": [],
-   "description_raw": "Hình ảnh ban đầu của 巾 là một tấm vải treo xuống, dùng để lau hoặc che.\u000bTrong chữ cổ, nó giống như một miếng vải được treo trên giá hoặc buộc trên đầu.\n\nBộ 巾 thường làm bộ thủ, biểu thị ý nghĩa liên quan đến: vải vóc, quần áo, đồ dùng bằng vải.\n\n围巾 (wéijīn) – khăn quàng cổ\n帽子 （màozi）- cái mũ",
+   "description_raw": "Hình ảnh ban đầu của 巾 là một tấm vải treo xuống, dùng để lau hoặc che. Trong chữ cổ, nó giống như một miếng vải được treo trên giá hoặc buộc trên đầu.\n\nBộ 巾 thường làm bộ thủ, biểu thị ý nghĩa liên quan đến: vải vóc, quần áo, đồ dùng bằng vải.\n\n围巾 (wéijīn) - khăn quàng cổ\n帽子 （màozi）- cái mũ",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 29
@@ -1400,7 +2222,32 @@
      "position": null
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh ban đầu của 巾 là một tấm vải treo xuống, dùng để lau hoặc che. Trong chữ cổ, nó giống như một miếng vải được treo trên giá hoặc buộc trên đầu."
+    },
+    {
+     "t": "p",
+     "text": "Bộ 巾 thường làm bộ thủ, biểu thị ý nghĩa liên quan đến: vải vóc, quần áo, đồ dùng bằng vải."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "围巾",
+       "py": "wéijīn",
+       "vi": "khăn quàng cổ"
+      },
+      {
+       "zh": "帽子",
+       "py": "màozi",
+       "vi": "cái mũ"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-27",
@@ -1414,7 +2261,7 @@
    "stroke_count": 4,
    "common_position": "đứng độc lập",
    "example_chars": [],
-   "description_raw": "Hình ảnh ban đầu của 斤 là một cái rìu (dụng cụ chặt).  Bộ 斤 thường liên quan đến: chặt, cắt, đo lường (cân nặng)\n\n斧 – fǔ – rìu\u000b新 – xīn – mới",
+   "description_raw": "Hình ảnh ban đầu của 斤 là một cái rìu (dụng cụ chặt). Bộ 斤 thường liên quan đến: chặt, cắt, đo lường (cân nặng)\n\n斧 - fǔ - rìu 新 - xīn - mới",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 30
@@ -1441,7 +2288,28 @@
      "position": "bên phải"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh ban đầu của 斤 là một cái rìu (dụng cụ chặt). Bộ 斤 thường liên quan đến: chặt, cắt, đo lường (cân nặng)"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "斧",
+       "py": "fǔ",
+       "vi": "rìu"
+      },
+      {
+       "zh": "新",
+       "py": "xīn",
+       "vi": "mới"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-28",
@@ -1457,7 +2325,7 @@
    "stroke_count": 8,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Hình ảnh ban đầu của 金 là kim loại (đặc biệt là vàng), thường được biểu diễn bằng hình khối kim loại hoặc đồ vật bằng kim loại. Trong chữ cổ, 金 còn gợi hình ảnh kim loại được nấu chảy trong lò.\nKết cấu: Chữ tượng hình \n Phần trên: giống vật phát sáng / khối kim loại \n Phần dưới: lò lửa đang cháy\n\nBộ 金 (钅) thường liên quan đến: kim loại, tiền bạc, công cụ kim loại \nDạng biến thể: 钅 (bộ đứng bên trái)\n\n钱 (qián) – tiền. 铁 (tiě) – sắt\n银 (yín) – bạc. 锁 (suǒ) – ổ khóa\n针 (zhēn) – kim",
+   "description_raw": "Hình ảnh ban đầu của 金 là kim loại (đặc biệt là vàng), thường được biểu diễn bằng hình khối kim loại hoặc đồ vật bằng kim loại. Trong chữ cổ, 金 còn gợi hình ảnh kim loại được nấu chảy trong lò.\nKết cấu: Chữ tượng hình \n Phần trên: giống vật phát sáng / khối kim loại \n Phần dưới: lò lửa đang cháy\n\nBộ 金 (钅) thường liên quan đến: kim loại, tiền bạc, công cụ kim loại \nDạng biến thể: 钅 (bộ đứng bên trái)\n\n钱 (qián) - tiền. 铁 (tiě) - sắt\n银 (yín) - bạc. 锁 (suǒ) - ổ khóa\n针 (zhēn) - kim",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 31
@@ -1486,7 +2354,67 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh ban đầu của 金 là kim loại (đặc biệt là vàng), thường được biểu diễn bằng hình khối kim loại hoặc đồ vật bằng kim loại. Trong chữ cổ, 金 còn gợi hình ảnh kim loại được nấu chảy trong lò."
+    },
+    {
+     "t": "kv",
+     "k": "Kết cấu",
+     "v": "Chữ tượng hình"
+    },
+    {
+     "t": "kv",
+     "k": "Phần trên",
+     "v": "giống vật phát sáng / khối kim loại"
+    },
+    {
+     "t": "kv",
+     "k": "Phần dưới",
+     "v": "lò lửa đang cháy"
+    },
+    {
+     "t": "p",
+     "text": "Bộ 金 (钅) thường liên quan đến: kim loại, tiền bạc, công cụ kim loại"
+    },
+    {
+     "t": "kv",
+     "k": "Dạng biến thể",
+     "v": "钅 (bộ đứng bên trái)"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "钱",
+       "py": "qián",
+       "vi": "tiền"
+      },
+      {
+       "zh": "铁",
+       "py": "tiě",
+       "vi": "sắt"
+      },
+      {
+       "zh": "银",
+       "py": "yín",
+       "vi": "bạc"
+      },
+      {
+       "zh": "锁",
+       "py": "suǒ",
+       "vi": "ổ khóa"
+      },
+      {
+       "zh": "针",
+       "py": "zhēn",
+       "vi": "kim"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-29",
@@ -1502,7 +2430,7 @@
    "stroke_count": 4,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Chữ 手 là chữ tượng hình, mô phỏng hình ảnh bàn tay với các ngón tay xòe ra.\n\nBộ 手 (扌) thường làm bộ thủ, gợi ý nghĩa liên quan đến tay, động tác của tay, thao tác, hành động hoặc sự tác động của con người.\n\n手 (shǒu) – tay \n打 (dǎ) – đánh\n拉 (lā) – kéo\n拉门 (lā mén) – kéo cửa",
+   "description_raw": "Chữ 手 là chữ tượng hình, mô phỏng hình ảnh bàn tay với các ngón tay xòe ra.\n\nBộ 手 (扌) thường làm bộ thủ, gợi ý nghĩa liên quan đến tay, động tác của tay, thao tác, hành động hoặc sự tác động của con người.\n\n手 (shǒu) - tay \n打 (dǎ) - đánh\n拉 (lā) - kéo\n拉门 (lā mén) - kéo cửa",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 32
@@ -1541,7 +2469,42 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 手 là chữ tượng hình, mô phỏng hình ảnh bàn tay với các ngón tay xòe ra."
+    },
+    {
+     "t": "p",
+     "text": "Bộ 手 (扌) thường làm bộ thủ, gợi ý nghĩa liên quan đến tay, động tác của tay, thao tác, hành động hoặc sự tác động của con người."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "手",
+       "py": "shǒu",
+       "vi": "tay"
+      },
+      {
+       "zh": "打",
+       "py": "dǎ",
+       "vi": "đánh"
+      },
+      {
+       "zh": "拉",
+       "py": "lā",
+       "vi": "kéo"
+      },
+      {
+       "zh": "拉门",
+       "py": "lā mén",
+       "vi": "kéo cửa"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-30",
@@ -1555,7 +2518,7 @@
    "stroke_count": 2,
    "common_position": null,
    "example_chars": [],
-   "description_raw": "Ngày xưa trong cuộc sống nông nghiệp cần dùng đến sức người để kéo cày, do đó dùng hình ảnh chiếc cày để thể hiện sức mạnh, sức lực.\n力 (lì) – sức lực \n力气 (lì qi) – sức lực, sức khỏe\n动 (dòng) – động (vận động)",
+   "description_raw": "Ngày xưa trong cuộc sống nông nghiệp cần dùng đến sức người để kéo cày, do đó dùng hình ảnh chiếc cày để thể hiện sức mạnh, sức lực.\n力 (lì) - sức lực \n力气 (lì qi) - sức lực, sức khỏe\n动 (dòng) - động (vận động)",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 33
@@ -1571,7 +2534,33 @@
    "notes": null,
    "variant_strokes": {},
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Ngày xưa trong cuộc sống nông nghiệp cần dùng đến sức người để kéo cày, do đó dùng hình ảnh chiếc cày để thể hiện sức mạnh, sức lực."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "力",
+       "py": "lì",
+       "vi": "sức lực"
+      },
+      {
+       "zh": "力气",
+       "py": "lì qi",
+       "vi": "sức lực, sức khỏe"
+      },
+      {
+       "zh": "动",
+       "py": "dòng",
+       "vi": "động (vận động)"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-31",
@@ -1585,7 +2574,7 @@
    "stroke_count": 5,
    "common_position": "phía trên",
    "example_chars": [],
-   "description_raw": "Bộ 田 là chữ tượng hình, mô phỏng hình ảnh thửa ruộng được chia ô nhìn từ trên xuống.\n\n男 (nán) – nam (田 + 力)",
+   "description_raw": "Bộ 田 là chữ tượng hình, mô phỏng hình ảnh thửa ruộng được chia ô nhìn từ trên xuống.\n\n男 (nán) - nam (田 + 力)",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 34
@@ -1607,7 +2596,23 @@
      "position": "phía trên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Bộ 田 là chữ tượng hình, mô phỏng hình ảnh thửa ruộng được chia ô nhìn từ trên xuống."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "男",
+       "py": "nán",
+       "vi": "nam (田 + 力)"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-32",
@@ -1621,7 +2626,7 @@
    "stroke_count": 5,
    "common_position": "phía dưới",
    "example_chars": [],
-   "description_raw": "Hình ảnh ban đầu của 目 là một con mắt 👁️, được vẽ rất giống thật trong giáp cốt văn và kim văn.\nVề sau chữ được viết đơn giản hơn thành hình hình chữ nhật có các nét bên trong, tượng trưng cho: lòng đen, tròng mắt.\n\n眼 – yǎn – mắt\u000b眼睛 – yǎnjing – đôi mắt\u000b看 – kàn – nhìn\u000b睡觉 – shuìjiào – ngủ",
+   "description_raw": "Hình ảnh ban đầu của 目 là một con mắt 👁️, được vẽ rất giống thật trong giáp cốt văn và kim văn.\nVề sau chữ được viết đơn giản hơn thành hình hình chữ nhật có các nét bên trong, tượng trưng cho: lòng đen, tròng mắt.\n\n眼 - yǎn - mắt 眼睛 - yǎnjing - đôi mắt 看 - kàn - nhìn 睡觉 - shuìjiào - ngủ",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 35
@@ -1653,7 +2658,42 @@
      "position": null
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh ban đầu của 目 là một con mắt, được vẽ rất giống thật trong giáp cốt văn và kim văn."
+    },
+    {
+     "t": "p",
+     "text": "Về sau chữ được viết đơn giản hơn thành hình chữ nhật có các nét bên trong, tượng trưng cho: lòng đen, tròng mắt."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "眼",
+       "py": "yǎn",
+       "vi": "mắt"
+      },
+      {
+       "zh": "眼睛",
+       "py": "yǎnjing",
+       "vi": "đôi mắt"
+      },
+      {
+       "zh": "看",
+       "py": "kàn",
+       "vi": "nhìn"
+      },
+      {
+       "zh": "睡觉",
+       "py": "shuìjiào",
+       "vi": "ngủ"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-33",
@@ -1667,7 +2707,7 @@
    "stroke_count": 3,
    "common_position": "phía trên",
    "example_chars": [],
-   "description_raw": "Hình ảnh ban đầu của 艹 là những ngọn cỏ mọc lên từ mặt đất. Thường nằm trên đầu chữ nên hay gọi là (bộ Thảo đầu)\n\n草 – cǎo – cỏ\u000b花 – huā – hoa\u000b茶 – chá – trà\u000b菜 – cài – rau, món ăn\u000b药 – yào – thuốc",
+   "description_raw": "Hình ảnh ban đầu của 艹 là những ngọn cỏ mọc lên từ mặt đất. Thường nằm trên đầu chữ nên hay gọi là (bộ Thảo đầu)\n\n草 - cǎo - cỏ 花 - huā - hoa 茶 - chá - trà 菜 - cài - rau, món ăn 药 - yào - thuốc",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 36
@@ -1704,7 +2744,43 @@
      "position": "phía trên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh ban đầu của 艹 là những ngọn cỏ mọc lên từ mặt đất. Thường nằm trên đầu chữ nên hay được gọi là \"bộ Thảo đầu\""
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "草",
+       "py": "cǎo",
+       "vi": "cỏ"
+      },
+      {
+       "zh": "花",
+       "py": "huā",
+       "vi": "hoa"
+      },
+      {
+       "zh": "茶",
+       "py": "chá",
+       "vi": "trà"
+      },
+      {
+       "zh": "菜",
+       "py": "cài",
+       "vi": "rau, món ăn"
+      },
+      {
+       "zh": "药",
+       "py": "yào",
+       "vi": "thuốc"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-34",
@@ -1718,9 +2794,9 @@
    "meaning_vi": "Đi bộ, bước đi",
    "mnemonic": "Hình ảnh bàn chân bước đi",
    "stroke_count": 3,
-   "common_position": "bao dưới – trái",
+   "common_position": "bao dưới - trái",
    "example_chars": [],
-   "description_raw": "Hình ảnh ban đầu của 辶 là bàn chân đang bước đi\nTrong chữ cổ, nó giống như: một người đang đi hoặc dấu chân di chuyển\nThường nằm bên trái\n\n过 – guò – đi qua\u000b进 – jìn – vào",
+   "description_raw": "Hình ảnh ban đầu của 辶 là bàn chân đang bước đi\nTrong chữ cổ, nó giống như: một người đang đi hoặc dấu chân di chuyển\nThường nằm bên trái\n\n过 - guò - đi qua 进 - jìn - vào",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 37
@@ -1741,25 +2817,55 @@
     {
      "char": "边",
      "word": "边",
-     "position": "bao dưới – trái"
+     "position": "bao dưới - trái"
     },
     {
      "char": "还",
      "word": "还",
-     "position": "bao dưới – trái"
+     "position": "bao dưới - trái"
     },
     {
      "char": "这",
      "word": "这",
-     "position": "bao dưới – trái"
+     "position": "bao dưới - trái"
     },
     {
      "char": "道",
      "word": "知道",
-     "position": "bao dưới – trái"
+     "position": "bao dưới - trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh ban đầu của 辶 là bàn chân đang bước đi"
+    },
+    {
+     "t": "kv",
+     "k": "Trong chữ cổ, nó giống như",
+     "v": "một người đang đi hoặc dấu chân di chuyển"
+    },
+    {
+     "t": "p",
+     "text": "Thường nằm bên trái"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "过",
+       "py": "guò",
+       "vi": "đi qua"
+      },
+      {
+       "zh": "进",
+       "py": "jìn",
+       "vi": "vào"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-35",
@@ -1769,11 +2875,11 @@
    "pinyin": "niú",
    "han_viet": "NGƯU",
    "meaning_vi": "Trâu; Bò; ngưu",
-   "mnemonic": "Người (亻) cầm cái liềm cắt 10  (十 )nắm cỏ để cho trâu 牛 ăn",
+   "mnemonic": "Người (亻) cầm cái liềm cắt 10 (十 )nắm cỏ để cho trâu 牛 ăn",
    "stroke_count": 4,
    "common_position": "đứng độc lập",
    "example_chars": [],
-   "description_raw": "Hình ảnh ban đầu của 牛 là đầu con trâu / bò với hai cái sừng 🐂\nTrong chữ cổ, có thể thấy rõ: hai sừng ở trên, đầu ở giữa\n\n牛奶 – niúnǎi – sữa bò\u000b牛肉 – niúròu – thịt bò\u000b水牛 – shuǐniú – trâu nước\n牵 – qiān – dắt, kéo\n物 – wù – đồ vật\n牧 – mù – chăn nuôi",
+   "description_raw": "Hình ảnh ban đầu của 牛 là đầu con trâu / bò với hai cái sừng 🐂\nTrong chữ cổ, có thể thấy rõ: hai sừng ở trên, đầu ở giữa\n\n牛奶 - niúnǎi - sữa bò 牛肉 - niúròu - thịt bò 水牛 - shuǐniú - trâu nước\n牵 - qiān - dắt, kéo\n物 - wù - đồ vật\n牧 - mù - chăn nuôi",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 38
@@ -1795,7 +2901,53 @@
      "position": "đứng độc lập"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh ban đầu của 牛 là đầu con trâu / bò với hai cái sừng"
+    },
+    {
+     "t": "kv",
+     "k": "Trong chữ cổ, có thể thấy rõ",
+     "v": "hai sừng ở trên, đầu ở giữa"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "牛奶",
+       "py": "niúnǎi",
+       "vi": "sữa bò"
+      },
+      {
+       "zh": "牛肉",
+       "py": "niúròu",
+       "vi": "thịt bò"
+      },
+      {
+       "zh": "水牛",
+       "py": "shuǐniú",
+       "vi": "trâu nước"
+      },
+      {
+       "zh": "牵",
+       "py": "qiān",
+       "vi": "dắt, kéo"
+      },
+      {
+       "zh": "物",
+       "py": "wù",
+       "vi": "đồ vật"
+      },
+      {
+       "zh": "牧",
+       "py": "mù",
+       "vi": "chăn nuôi"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-36",
@@ -1809,7 +2961,7 @@
    "stroke_count": 6,
    "common_position": "phía dưới",
    "example_chars": [],
-   "description_raw": "Hình ảnh ban đầu của 虫 là một con sâu / con rắn nhỏ \nTrong chữ cổ, nó giống: thân dài uốn cong，đầu nhọn\n\n虫子 – chóngzi – côn trùng\u000b小虫 – xiǎochóng – con sâu nhỏ\u000b蚂蚁 – mǎyǐ – con kiến\u000b蚊子 – wénzi – con muỗi\u000b蛇 – shé – con rắn\n蜜蜂 – mìfēng – con ong\u000b蝴蝶 – húdié – bướm\u000b蜗牛 – wōniú – ốc sên",
+   "description_raw": "Hình ảnh ban đầu của 虫 là một con sâu / con rắn nhỏ \nTrong chữ cổ, nó giống: thân dài uốn cong，đầu nhọn\n\n虫子 - chóngzi - côn trùng 小虫 - xiǎochóng - con sâu nhỏ 蚂蚁 - mǎyǐ - con kiến 蚊子 - wénzi - con muỗi 蛇 - shé - con rắn\n蜜蜂 - mìfēng - con ong 蝴蝶 - húdié - bướm 蜗牛 - wōniú - ốc sên",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 39
@@ -1831,7 +2983,63 @@
      "position": "phía dưới"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh ban đầu của 虫 là một con sâu / con rắn nhỏ"
+    },
+    {
+     "t": "kv",
+     "k": "Trong chữ cổ, nó giống",
+     "v": "thân dài uốn cong, đầu nhọn"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "虫子",
+       "py": "chóngzi",
+       "vi": "côn trùng"
+      },
+      {
+       "zh": "小虫",
+       "py": "xiǎochóng",
+       "vi": "con sâu nhỏ"
+      },
+      {
+       "zh": "蚂蚁",
+       "py": "mǎyǐ",
+       "vi": "con kiến"
+      },
+      {
+       "zh": "蚊子",
+       "py": "wénzi",
+       "vi": "con muỗi"
+      },
+      {
+       "zh": "蛇",
+       "py": "shé",
+       "vi": "con rắn"
+      },
+      {
+       "zh": "蜜蜂",
+       "py": "mìfēng",
+       "vi": "con ong"
+      },
+      {
+       "zh": "蝴蝶",
+       "py": "húdié",
+       "vi": "bướm"
+      },
+      {
+       "zh": "蜗牛",
+       "py": "wōniú",
+       "vi": "ốc sên"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-37",
@@ -1845,7 +3053,7 @@
    "stroke_count": 6,
    "common_position": null,
    "example_chars": [],
-   "description_raw": "Hình ảnh ban đầu của 羊 là đầu con dê / cừu nhìn chính diện 🐐\nTrong chữ cổ, có thể thấy: hai sừng cong hai bên và đầu ở giữa\n祥 – xiáng – tốt lành\u000b吉祥 – jíxiáng – may mắn\n美 – měi – đẹp\u000b善 – shàn – tốt, thiện\n羊肉 – yángròu – thịt dê\u000b羊汤 – yángtāng – canh dê\u000b羊奶 – yángnǎi – sữa dê",
+   "description_raw": "Hình ảnh ban đầu của 羊 là đầu con dê / cừu nhìn chính diện 🐐\nTrong chữ cổ, có thể thấy: hai sừng cong hai bên và đầu ở giữa\n祥 - xiáng - tốt lành 吉祥 - jíxiáng - may mắn\n美 - měi - đẹp 善 - shàn - tốt, thiện\n羊肉 - yángròu - thịt dê 羊汤 - yángtāng - canh dê 羊奶 - yángnǎi - sữa dê",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 40
@@ -1861,7 +3069,58 @@
    "notes": null,
    "variant_strokes": {},
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình ảnh ban đầu của 羊 là đầu con dê / cừu nhìn chính diện"
+    },
+    {
+     "t": "kv",
+     "k": "Trong chữ cổ, có thể thấy",
+     "v": "hai sừng cong hai bên và đầu ở giữa"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "祥",
+       "py": "xiáng",
+       "vi": "tốt lành"
+      },
+      {
+       "zh": "吉祥",
+       "py": "jíxiáng",
+       "vi": "may mắn"
+      },
+      {
+       "zh": "美",
+       "py": "měi",
+       "vi": "đẹp"
+      },
+      {
+       "zh": "善",
+       "py": "shàn",
+       "vi": "tốt, thiện"
+      },
+      {
+       "zh": "羊肉",
+       "py": "yángròu",
+       "vi": "thịt dê"
+      },
+      {
+       "zh": "羊汤",
+       "py": "yángtāng",
+       "vi": "canh dê"
+      },
+      {
+       "zh": "羊奶",
+       "py": "yángnǎi",
+       "vi": "sữa dê"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-38",
@@ -1877,7 +3136,7 @@
    "stroke_count": 9,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Chữ 食 là chữ tượng hình, mô phỏng hình ảnh một cái bát/đồ đựng thức ăn có nắp:\n Phần trên: giống nắp đậy \n Phần dưới: giống đồ đựng thức ăn\nBộ 食 (饣) thường làm bộ thủ, gợi ý nghĩa liên quan đến ăn uống, thực phẩm, dinh dưỡng hoặc các hoạt động liên quan đến việc ăn.\n\n食品 (shí pǐn) – thực phẩm\n饭 (fàn) – cơm \n米饭 (mǐ fàn) – cơm trắng \n饱 (bǎo) – no \n吃饱 (chī bǎo) – ăn no",
+   "description_raw": "Chữ 食 là chữ tượng hình, mô phỏng hình ảnh một cái bát/đồ đựng thức ăn có nắp:\n Phần trên: giống nắp đậy \n Phần dưới: giống đồ đựng thức ăn\nBộ 食 (饣) thường làm bộ thủ, gợi ý nghĩa liên quan đến ăn uống, thực phẩm, dinh dưỡng hoặc các hoạt động liên quan đến việc ăn.\n\n食品 (shí pǐn) - thực phẩm\n饭 (fàn) - cơm \n米饭 (mǐ fàn) - cơm trắng \n饱 (bǎo) - no \n吃饱 (chī bǎo) - ăn no",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 41
@@ -1906,7 +3165,57 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 食 là chữ tượng hình, mô phỏng hình ảnh một cái bát/đồ đựng thức ăn có nắp:"
+    },
+    {
+     "t": "kv",
+     "k": "Phần trên",
+     "v": "giống nắp đậy"
+    },
+    {
+     "t": "kv",
+     "k": "Phần dưới",
+     "v": "giống đồ đựng thức ăn"
+    },
+    {
+     "t": "p",
+     "text": "Bộ 食 (饣) thường làm bộ thủ, gợi ý nghĩa liên quan đến ăn uống, thực phẩm, dinh dưỡng hoặc các hoạt động liên quan đến việc ăn."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "食品",
+       "py": "shí pǐn",
+       "vi": "thực phẩm"
+      },
+      {
+       "zh": "饭",
+       "py": "fàn",
+       "vi": "cơm"
+      },
+      {
+       "zh": "米饭",
+       "py": "mǐ fàn",
+       "vi": "cơm trắng"
+      },
+      {
+       "zh": "饱",
+       "py": "bǎo",
+       "vi": "no"
+      },
+      {
+       "zh": "吃饱",
+       "py": "chī bǎo",
+       "vi": "ăn no"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-39",
@@ -1952,7 +3261,8 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": []
   },
   {
    "id": "rad-40",
@@ -1982,7 +3292,8 @@
    "notes": null,
    "variant_strokes": {},
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": []
   },
   {
    "id": "rad-41",
@@ -1998,7 +3309,7 @@
    "stroke_count": 6,
    "common_position": "đứng độc lập",
    "example_chars": [],
-   "description_raw": "Chữ 衣 là chữ tượng hình, mô phỏng hình ảnh quần áo mặc trên người.\n\n Phần trên giống cổ áo / vai áo \n Hai bên xòe ra như tay áo \n Phần dưới giống vạt áo buông xuống \n→ Nhìn tổng thể giống một chiếc áo đang mặc trên người\n\nBộ thủ:  (衤) thường làm bộ thủ\u000b→ Liên quan đến: quần áo, trang phục, mặc\n\n毛衣 (máoyī) — áo len\n衬衫 (chènshān) — áo sơ mi \n袜子 (wàzi) — tất 裤子 \n(kùzi) — quần",
+   "description_raw": "Chữ 衣 là chữ tượng hình, mô phỏng hình ảnh quần áo mặc trên người.\n\n Phần trên giống cổ áo / vai áo \n Hai bên xòe ra như tay áo \n Phần dưới giống vạt áo buông xuống \n→ Nhìn tổng thể giống một chiếc áo đang mặc trên người\n\nBộ thủ: (衤) thường làm bộ thủ → Liên quan đến: quần áo, trang phục, mặc\n\n毛衣 (máoyī) - áo len\n衬衫 (chènshān) - áo sơ mi \n袜子 (wàzi) - tất 裤子 \n(kùzi) - quần",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 43
@@ -2022,7 +3333,55 @@
      "position": "đứng độc lập"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 衣 là chữ tượng hình, mô phỏng hình ảnh quần áo mặc trên người."
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Phần trên giống cổ áo / vai áo",
+      "Hai bên xòe ra như tay áo",
+      "Phần dưới giống vạt áo buông xuống"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Nhìn tổng thể giống một chiếc áo đang mặc trên người"
+    },
+    {
+     "t": "kv",
+     "k": "Bộ thủ",
+     "v": "(衤) thường làm bộ thủ → Liên quan đến: quần áo, trang phục, mặc"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "毛衣",
+       "py": "máoyī",
+       "vi": "áo len"
+      },
+      {
+       "zh": "衬衫",
+       "py": "chènshān",
+       "vi": "áo sơ mi"
+      },
+      {
+       "zh": "袜子",
+       "py": "wàzi",
+       "vi": "tất"
+      },
+      {
+       "zh": "裤子",
+       "py": "kùzi",
+       "vi": "quần"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-42",
@@ -2036,7 +3395,7 @@
    "stroke_count": 4,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Dùng hình ảnh chiếc rìu để thể hiện quyền lực, sức mạnh. Đại vương \"là người có quyền sinh sát, sát phạt trong tay\" tức là vua chúa, thủ lĩnh. Sau này dùng làm họ Vương\n\n王 (wáng) — vua \n国王 (guówáng) — quốc vương \n王子 (wángzǐ) — hoàng tử \n女王 (nǚwáng) — nữ vương",
+   "description_raw": "Dùng hình ảnh chiếc rìu để thể hiện quyền lực, sức mạnh. Đại vương \"là người có quyền sinh sát, sát phạt trong tay\" tức là vua chúa, thủ lĩnh. Sau này dùng làm họ Vương\n\n王 (wáng) - vua \n国王 (guówáng) - quốc vương \n王子 (wángzǐ) - hoàng tử \n女王 (nǚwáng) - nữ vương",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 44
@@ -2073,7 +3432,38 @@
      "position": "đứng độc lập"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Dùng hình ảnh chiếc rìu để thể hiện quyền lực, sức mạnh. Đại vương là \"người có quyền sinh sát, sát phạt trong tay\", tức là vua chúa, thủ lĩnh. Sau này dùng làm họ Vương"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "王",
+       "py": "wáng",
+       "vi": "vua"
+      },
+      {
+       "zh": "国王",
+       "py": "guówáng",
+       "vi": "quốc vương"
+      },
+      {
+       "zh": "王子",
+       "py": "wángzǐ",
+       "vi": "hoàng tử"
+      },
+      {
+       "zh": "女王",
+       "py": "nǚwáng",
+       "vi": "nữ vương"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-43",
@@ -2087,7 +3477,7 @@
    "stroke_count": 5,
    "common_position": null,
    "example_chars": [],
-   "description_raw": "Trong chữ cổ, chữ 玉 có nguồn gốc từ hình ảnh chuỗi ngọc được xâu lại bằng dây.\n\nChi tiết:\n Các nét ngang: tượng trưng cho những viên ngọc \n Nét dọc: là sợi dây xuyên qua \n Dấu chấm (丶): phân biệt với chữ 王, nhấn mạnh đây là ngọc thật (vật quý)\n\n王 vs 玉 (⺩)\n 王: vua (đứng độc lập) \n 玉: ngọc (có thêm dấu chấm) \n ⺩: bộ ngọc (biến thể của 玉 khi đứng bên trái)\n\n珠 (zhū) — ngọc trai\n珍珠 (zhēnzhū) — trân châu",
+   "description_raw": "Trong chữ cổ, chữ 玉 có nguồn gốc từ hình ảnh chuỗi ngọc được xâu lại bằng dây.\n\nChi tiết:\n Các nét ngang: tượng trưng cho những viên ngọc \n Nét dọc: là sợi dây xuyên qua \n Dấu chấm (丶): phân biệt với chữ 王, nhấn mạnh đây là ngọc thật (vật quý)\n\n王 vs 玉 (⺩)\n 王: vua (đứng độc lập) \n 玉: ngọc (có thêm dấu chấm) \n ⺩: bộ ngọc (biến thể của 玉 khi đứng bên trái)\n\n珠 (zhū) - ngọc trai\n珍珠 (zhēnzhū) - trân châu",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 45
@@ -2103,7 +3493,59 @@
    "notes": null,
    "variant_strokes": {},
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Trong chữ cổ, chữ 玉 có nguồn gốc từ hình ảnh chuỗi ngọc được xâu lại bằng dây."
+    },
+    {
+     "t": "h",
+     "text": "Chi tiết"
+    },
+    {
+     "t": "kv",
+     "k": "Các nét ngang",
+     "v": "tượng trưng cho những viên ngọc"
+    },
+    {
+     "t": "kv",
+     "k": "Nét dọc",
+     "v": "là sợi dây xuyên qua"
+    },
+    {
+     "t": "kv",
+     "k": "Dấu chấm (丶)",
+     "v": "phân biệt với chữ 王, nhấn mạnh đây là ngọc thật (vật quý)"
+    },
+    {
+     "t": "p",
+     "text": "王 vs 玉 (⺩)"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "王: vua (đứng độc lập)",
+      "玉: ngọc (có thêm dấu chấm)",
+      "⺩: bộ ngọc (biến thể của 玉 khi đứng bên trái)"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "珠",
+       "py": "zhū",
+       "vi": "ngọc trai"
+      },
+      {
+       "zh": "珍珠",
+       "py": "zhēnzhū",
+       "vi": "trân châu"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-44",
@@ -2115,9 +3557,9 @@
    "meaning_vi": "bệnh; bệnh tật",
    "mnemonic": "Hình ảnh cái giường bệnh",
    "stroke_count": 5,
-   "common_position": "bao trên – trái",
+   "common_position": "bao trên - trái",
    "example_chars": [],
-   "description_raw": "Vai trò bộ thủ: 疒 thường đứng bên trái\u000b→ gợi ý nghĩa liên quan đến:  bệnh tật, cơ thể, triệu chứng\n\n病 (bìng) — bệnh \n疼 (téng) — đau",
+   "description_raw": "Vai trò bộ thủ: 疒 thường đứng bên trái → gợi ý nghĩa liên quan đến: bệnh tật, cơ thể, triệu chứng\n\n病 (bìng) - bệnh \n疼 (téng) - đau",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 46
@@ -2136,10 +3578,32 @@
     {
      "char": "病",
      "word": "病",
-     "position": "bao trên – trái"
+     "position": "bao trên - trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "kv",
+     "k": "Vai trò bộ thủ",
+     "v": "疒 thường đứng bên trái → gợi ý nghĩa liên quan đến: bệnh tật, cơ thể, triệu chứng"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "病",
+       "py": "bìng",
+       "vi": "bệnh"
+      },
+      {
+       "zh": "疼",
+       "py": "téng",
+       "vi": "đau"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-45",
@@ -2153,7 +3617,7 @@
    "stroke_count": 5,
    "common_position": null,
    "example_chars": [],
-   "description_raw": "Nét trên: giống vách núi / mái đá \n Phần dưới: tảng đá nằm bên dưới \n→ Tổng thể: đá trong tự nhiên\nVai trò bộ thủ:\n石 thường làm bộ thủ (đứng bên trái hoặc dưới)\u000b→ gợi ý nghĩa liên quan đến: đá, khoáng vật, vật cứng\n\n石头 (shítou) — hòn đá\n碗 (wǎn) — cái bát \n砖 (zhuān) — gạch",
+   "description_raw": "Nét trên: giống vách núi / mái đá \n Phần dưới: tảng đá nằm bên dưới \n→ Tổng thể: đá trong tự nhiên\nVai trò bộ thủ:\n石 thường làm bộ thủ (đứng bên trái hoặc dưới) → gợi ý nghĩa liên quan đến: đá, khoáng vật, vật cứng\n\n石头 (shítou) - hòn đá\n碗 (wǎn) - cái bát \n砖 (zhuān) - gạch",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 47
@@ -2169,7 +3633,51 @@
    "notes": null,
    "variant_strokes": {},
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "kv",
+     "k": "Nét trên",
+     "v": "giống vách núi / mái đá"
+    },
+    {
+     "t": "kv",
+     "k": "Phần dưới",
+     "v": "tảng đá nằm bên dưới"
+    },
+    {
+     "t": "note",
+     "text": "Tổng thể: đá trong tự nhiên"
+    },
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "p",
+     "text": "石 thường làm bộ thủ (đứng bên trái hoặc dưới) → gợi ý nghĩa liên quan đến: đá, khoáng vật, vật cứng"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "石头",
+       "py": "shítou",
+       "vi": "hòn đá"
+      },
+      {
+       "zh": "碗",
+       "py": "wǎn",
+       "vi": "cái bát"
+      },
+      {
+       "zh": "砖",
+       "py": "zhuān",
+       "vi": "gạch"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-46",
@@ -2181,11 +3689,11 @@
    "pinyin": "yú",
    "han_viet": "NGƯ",
    "meaning_vi": "cá; ngư; con cá",
-   "mnemonic": "Hình ảnh con cá với đầu – thân – đuôi rõ ràng 🐟",
+   "mnemonic": "Hình ảnh con cá với đầu - thân - đuôi rõ ràng 🐟",
    "stroke_count": 8,
    "common_position": null,
    "example_chars": [],
-   "description_raw": "Chữ 鱼 là chữ tượng hình, mô phỏng hình ảnh một con cá.\n Phần trên: đầu cá \n Phần giữa: thân cá (có vảy) \n Phần dưới: đuôi cá \n→ Nhìn tổng thể giống một con cá hoàn chỉnh\nVai trò bộ thủ:\n鱼 (魚) thường làm bộ thủ (viết giản thể là ⻥)\u000b→ gợi ý nghĩa liên quan đến: cá, động vật dưới nước, hải sản\n\n鱼肉 (yúròu) — thịt cá\n鱼汤 (yútāng) — canh cá\n鲜 (xiān) — tươi",
+   "description_raw": "Chữ 鱼 là chữ tượng hình, mô phỏng hình ảnh một con cá.\n Phần trên: đầu cá \n Phần giữa: thân cá (có vảy) \n Phần dưới: đuôi cá \n→ Nhìn tổng thể giống một con cá hoàn chỉnh\nVai trò bộ thủ:\n鱼 (魚) thường làm bộ thủ (viết giản thể là ⻥) → gợi ý nghĩa liên quan đến: cá, động vật dưới nước, hải sản\n\n鱼肉 (yúròu) - thịt cá\n鱼汤 (yútāng) - canh cá\n鲜 (xiān) - tươi",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 48
@@ -2203,7 +3711,60 @@
     "魚": 11
    },
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 鱼 là chữ tượng hình, mô phỏng hình ảnh một con cá."
+    },
+    {
+     "t": "kv",
+     "k": "Phần trên",
+     "v": "đầu cá"
+    },
+    {
+     "t": "kv",
+     "k": "Phần giữa",
+     "v": "thân cá (có vảy)"
+    },
+    {
+     "t": "kv",
+     "k": "Phần dưới",
+     "v": "đuôi cá"
+    },
+    {
+     "t": "note",
+     "text": "Nhìn tổng thể giống một con cá hoàn chỉnh"
+    },
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "p",
+     "text": "鱼 (魚) thường làm bộ thủ (viết giản thể là ⻥) → gợi ý nghĩa liên quan đến: cá, động vật dưới nước, hải sản"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "鱼肉",
+       "py": "yúròu",
+       "vi": "thịt cá"
+      },
+      {
+       "zh": "鱼汤",
+       "py": "yútāng",
+       "vi": "canh cá"
+      },
+      {
+       "zh": "鲜",
+       "py": "xiān",
+       "vi": "tươi"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-47",
@@ -2219,7 +3780,7 @@
    "stroke_count": 3,
    "common_position": "bao phía trên",
    "example_chars": [],
-   "description_raw": "Chữ 门 là chữ tượng hình, mô phỏng hình ảnh cánh cửa hai cánh.\nVai trò bộ thủ: 门 (門) thường làm bộ thủ (bao ngoài hoặc bên trái)\u000b→ gợi ý nghĩa liên quan đến: cửa, lối vào, không gian bên trong, phòng\n\n开门 (kāimén) — mở cửa \n关门 (guānmén) — đóng cửa \n门口 (ménkǒu) — cửa ra vào\n间 (jiān) — phòng / khoảng\n闭 (bì) — đóng",
+   "description_raw": "Chữ 门 là chữ tượng hình, mô phỏng hình ảnh cánh cửa hai cánh.\nVai trò bộ thủ: 门 (門) thường làm bộ thủ (bao ngoài hoặc bên trái) → gợi ý nghĩa liên quan đến: cửa, lối vào, không gian bên trong, phòng\n\n开门 (kāimén) - mở cửa \n关门 (guānmén) - đóng cửa \n门口 (ménkǒu) - cửa ra vào\n间 (jiān) - phòng / khoảng\n闭 (bì) - đóng",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 49
@@ -2248,7 +3809,48 @@
      "position": "bao phía trên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 门 là chữ tượng hình, mô phỏng hình ảnh cánh cửa hai cánh."
+    },
+    {
+     "t": "kv",
+     "k": "Vai trò bộ thủ",
+     "v": "门 (門) thường làm bộ thủ (bao ngoài hoặc bên trái) → gợi ý nghĩa liên quan đến: cửa, lối vào, không gian bên trong, phòng"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "开门",
+       "py": "kāimén",
+       "vi": "mở cửa"
+      },
+      {
+       "zh": "关门",
+       "py": "guānmén",
+       "vi": "đóng cửa"
+      },
+      {
+       "zh": "门口",
+       "py": "ménkǒu",
+       "vi": "cửa ra vào"
+      },
+      {
+       "zh": "间",
+       "py": "jiān",
+       "vi": "phòng / khoảng"
+      },
+      {
+       "zh": "闭",
+       "py": "bì",
+       "vi": "đóng"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-48",
@@ -2264,7 +3866,7 @@
    "stroke_count": 3,
    "common_position": null,
    "example_chars": [],
-   "description_raw": "Chữ 马 là chữ tượng hình, mô phỏng hình ảnh con ngựa.\n\n Phần trên: đầu và bờm ngựa \n Nét cong: thân ngựa \n Nét móc phía dưới: chân / đuôi ngựa \n→ Tổng thể giống con ngựa đang đứng\n\nVai trò bộ thủ: 马 (馬) thường làm bộ thủ\u000b→ gợi ý nghĩa liên quan đến: ngựa, động vật, di chuyển \n\n骑马 (qímǎ) — cưỡi ngựa\n驾 (jià) — lái xe",
+   "description_raw": "Chữ 马 là chữ tượng hình, mô phỏng hình ảnh con ngựa.\n\n Phần trên: đầu và bờm ngựa \n Nét cong: thân ngựa \n Nét móc phía dưới: chân / đuôi ngựa \n→ Tổng thể giống con ngựa đang đứng\n\nVai trò bộ thủ: 马 (馬) thường làm bộ thủ → gợi ý nghĩa liên quan đến: ngựa, động vật, di chuyển \n\n骑马 (qímǎ) - cưỡi ngựa\n驾 (jià) - lái xe",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 50
@@ -2282,7 +3884,52 @@
     "馬": 10
    },
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 马 là chữ tượng hình, mô phỏng hình ảnh con ngựa."
+    },
+    {
+     "t": "kv",
+     "k": "Phần trên",
+     "v": "đầu và bờm ngựa"
+    },
+    {
+     "t": "kv",
+     "k": "Nét cong",
+     "v": "thân ngựa"
+    },
+    {
+     "t": "kv",
+     "k": "Nét móc phía dưới",
+     "v": "chân / đuôi ngựa"
+    },
+    {
+     "t": "note",
+     "text": "Tổng thể giống con ngựa đang đứng"
+    },
+    {
+     "t": "kv",
+     "k": "Vai trò bộ thủ",
+     "v": "马 (馬) thường làm bộ thủ → gợi ý nghĩa liên quan đến: ngựa, động vật, di chuyển"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "骑马",
+       "py": "qímǎ",
+       "vi": "cưỡi ngựa"
+      },
+      {
+       "zh": "驾",
+       "py": "jià",
+       "vi": "lái xe"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-49",
@@ -2291,7 +3938,7 @@
    "display": "寸",
    "pinyin": "cùn",
    "han_viet": "THỐN",
-   "meaning_vi": "Tấc;  cái tay",
+   "meaning_vi": "Tấc; cái tay",
    "mnemonic": null,
    "stroke_count": 3,
    "common_position": "bên phải",
@@ -2318,7 +3965,23 @@
      "position": "bên phải"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Trong Giáp cốt văn, chữ 寸 trông giống như một bàn tay (bộ 手 - Thủ), nhưng có thêm một nét gạch ngắn hoặc một dấu chấm ở phía dưới cổ tay."
+    },
+    {
+     "t": "kv",
+     "k": "Ý nghĩa",
+     "v": "Nét gạch đó chỉ ra vị trí của huyệt Thốn khẩu (nơi bắt mạch trên cổ tay). Khoảng cách từ lằn chỉ cổ tay đến điểm bắt mạch này chính là 1 Thốn."
+    },
+    {
+     "t": "kv",
+     "k": "Mở rộng",
+     "v": "Vì \"Thốn\" là một khoảng cách rất ngắn, nên bộ này mang ý nghĩa gốc là đo lường, phép tắc, hoặc những thứ nhỏ bé, ngắn ngủi."
+    }
+   ]
   },
   {
    "id": "rad-50",
@@ -2334,7 +3997,7 @@
    "stroke_count": 4,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Vai trò bộ thủ:\n\n犬 (viết nguyên thể) thường nằm dưới hoặc bên phải.\n犭 (biến thể - bộ Khuyển đứng) luôn nằm bên trái của chữ ghép.\nGợi ý nghĩa liên quan đến: thú săn, động vật bốn chân, hoặc tính chất hung dữ.\n\nVí dụ:\n狗 (gǒu) — con chó (chữ phổ thông hiện đại).\n猫 (māo) — con mèo.\n狼 (láng) — con sói.",
+   "description_raw": "Vai trò bộ thủ:\n\n犬 (viết nguyên thể) thường nằm dưới hoặc bên phải.\n犭 (biến thể - bộ Khuyển đứng) luôn nằm bên trái của chữ ghép.\nGợi ý nghĩa liên quan đến: thú săn, động vật bốn chân, hoặc tính chất hung dữ.\n\nVí dụ:\n狗 (gǒu) - con chó (chữ phổ thông hiện đại).\n猫 (māo) - con mèo.\n狼 (láng) - con sói.",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 52
@@ -2363,7 +4026,50 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "p",
+     "text": "犬 (viết nguyên thể) thường nằm dưới hoặc bên phải."
+    },
+    {
+     "t": "p",
+     "text": "犭 (biến thể - bộ Khuyển đứng) luôn nằm bên trái của chữ ghép."
+    },
+    {
+     "t": "kv",
+     "k": "Gợi ý nghĩa liên quan đến",
+     "v": "thú săn, động vật bốn chân, hoặc tính chất hung dữ."
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "狗",
+       "py": "gǒu",
+       "vi": "con chó (chữ phổ thông hiện đại)"
+      },
+      {
+       "zh": "猫",
+       "py": "māo",
+       "vi": "con mèo"
+      },
+      {
+       "zh": "狼",
+       "py": "láng",
+       "vi": "con sói"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-51",
@@ -2377,7 +4083,7 @@
    "stroke_count": 3,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Vai trò bộ thủ:\n彳 thường được gọi là bộ Chim Chích hoặc bộ Nhân kép (vì trông giống 2 chữ Nhân đứng chồng lên nhau).\nGợi ý nghĩa liên quan đến: đi lại, hành trình, đường sá, hoặc các trạng thái vận động.\n\nVí dụ:\n行 (xíng) — đi, hành động (kết hợp bước chân trái 彳 và bước chân phải 亍).\n往 (wǎng) — đi hướng về phía nào đó.",
+   "description_raw": "Vai trò bộ thủ:\n彳 thường được gọi là bộ Chim Chích hoặc bộ Nhân kép (vì trông giống 2 chữ Nhân đứng chồng lên nhau).\nGợi ý nghĩa liên quan đến: đi lại, hành trình, đường sá, hoặc các trạng thái vận động.\n\nVí dụ:\n行 (xíng) - đi, hành động (kết hợp bước chân trái 彳 và bước chân phải 亍).\n往 (wǎng) - đi hướng về phía nào đó.",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 53
@@ -2404,7 +4110,41 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "p",
+     "text": "彳 thường được gọi là bộ Chim Chích hoặc bộ Nhân kép (vì trông giống 2 chữ Nhân đứng chồng lên nhau)."
+    },
+    {
+     "t": "kv",
+     "k": "Gợi ý nghĩa liên quan đến",
+     "v": "đi lại, hành trình, đường sá, hoặc các trạng thái vận động."
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "行",
+       "py": "xíng",
+       "vi": "đi, hành động (bước chân trái 彳 kết hợp bước chân phải 亍)"
+      },
+      {
+       "zh": "往",
+       "py": "wǎng",
+       "vi": "đi về phía nào đó"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-52",
@@ -2418,9 +4158,9 @@
    "meaning_vi": "mái nhà",
    "mnemonic": "Hình mái nhà, liên quan đến công trình kiến trúc, nhà cửa.",
    "stroke_count": 3,
-   "common_position": "bao trên – trái",
+   "common_position": "bao trên - trái",
    "example_chars": [],
-   "description_raw": "Trong chữ 广 gồm:\n Hình dáng cổ văn: Mô phỏng hình ảnh một ngôi nhà lớn được xây dựng dựa vào vách núi hoặc nhà kho có mái che nhưng không có tường bao quanh 4 mặt.\n\nVai trò bộ thủ:\n广 thường làm bộ thủ bao bọc bên ngoài.\n Gợi ý nghĩa liên quan đến: tòa nhà, nơi chốn, kho tàng hoặc không gian rộng.\n\n广场 (guǎngchǎng) — quảng trường\n店 (diàn) — cửa hàng (ngôi nhà có bệ chiếm giữ 占)\n府 (fǔ) — phủ, dinh thự \n庙/miào/: đền, miếu",
+   "description_raw": "Trong chữ 广 gồm:\n Hình dáng cổ văn: Mô phỏng hình ảnh một ngôi nhà lớn được xây dựng dựa vào vách núi hoặc nhà kho có mái che nhưng không có tường bao quanh 4 mặt.\n\nVai trò bộ thủ:\n广 thường làm bộ thủ bao bọc bên ngoài.\n Gợi ý nghĩa liên quan đến: tòa nhà, nơi chốn, kho tàng hoặc không gian rộng.\n\n广场 (guǎngchǎng) - quảng trường\n店 (diàn) - cửa hàng (ngôi nhà có bệ chiếm giữ 占)\n府 (fǔ) - phủ, dinh thự \n庙/miào/: đền, miếu",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 54
@@ -2441,15 +4181,62 @@
     {
      "char": "店",
      "word": "店",
-     "position": "bao trên – trái"
+     "position": "bao trên - trái"
     },
     {
      "char": "床",
      "word": "起床",
-     "position": "bao trên – trái"
+     "position": "bao trên - trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "kv",
+     "k": "Hình dáng cổ văn",
+     "v": "Mô phỏng hình ảnh một ngôi nhà lớn được xây dựng dựa vào vách núi hoặc nhà kho có mái che nhưng không có tường bao quanh 4 mặt."
+    },
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "广 thường làm bộ thủ bao bọc bên ngoài."
+     ]
+    },
+    {
+     "t": "kv",
+     "k": "Gợi ý nghĩa liên quan đến",
+     "v": "tòa nhà, nơi chốn, kho tàng hoặc không gian rộng."
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "广场",
+       "py": "guǎngchǎng",
+       "vi": "quảng trường"
+      },
+      {
+       "zh": "店",
+       "py": "diàn",
+       "vi": "cửa hàng (ngôi nhà có bệ chiếm giữ 占)"
+      },
+      {
+       "zh": "府",
+       "py": "fǔ",
+       "vi": "phủ, dinh thự"
+      },
+      {
+       "zh": "庙",
+       "py": "miào",
+       "vi": "đền, miếu"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-53",
@@ -2465,7 +4252,7 @@
    "stroke_count": 6,
    "common_position": "phía trên",
    "example_chars": [],
-   "description_raw": "Trong chữ 竹:\nHình dạng mô phỏng cây tre / cây trúc \nPhần trên: hai nhánh lá tách ra \nPhần dưới: thân cây \n→ biểu thị cây tre với lá xòe ra\n\nVai trò bộ thủ:\nLà bộ 竹 (bộ Trúc) \nKhi làm bộ, thường viết thành ⺮ (ở trên) \nThường xuất hiện trong các chữ liên quan đến: \nĐồ vật làm từ tre \nDụng cụ, vật dụng\n\n笔 (bǐ) — bút\u000b箱 (xiāng) — cái hộp, vali\u000b筷子 (kuàizi) — đũa",
+   "description_raw": "Trong chữ 竹:\nHình dạng mô phỏng cây tre / cây trúc \nPhần trên: hai nhánh lá tách ra \nPhần dưới: thân cây \n→ biểu thị cây tre với lá xòe ra\n\nVai trò bộ thủ:\nLà bộ 竹 (bộ Trúc) \nKhi làm bộ, thường viết thành ⺮ (ở trên) \nThường xuất hiện trong các chữ liên quan đến: \nĐồ vật làm từ tre \nDụng cụ, vật dụng\n\n笔 (bǐ) - bút 箱 (xiāng) - cái hộp, vali 筷子 (kuàizi) - đũa",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 55
@@ -2489,7 +4276,75 @@
      "position": "phía trên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "h",
+     "text": "Trong chữ 竹"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Hình dạng mô phỏng cây tre / cây trúc"
+     ]
+    },
+    {
+     "t": "kv",
+     "k": "Phần trên",
+     "v": "hai nhánh lá tách ra"
+    },
+    {
+     "t": "kv",
+     "k": "Phần dưới",
+     "v": "thân cây"
+    },
+    {
+     "t": "note",
+     "text": "biểu thị cây tre với lá xòe ra"
+    },
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Là bộ 竹 (bộ Trúc)",
+      "Khi làm bộ, thường viết thành ⺮ (ở trên)"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Thường xuất hiện trong các chữ liên quan đến"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Đồ vật làm từ tre",
+      "Dụng cụ, vật dụng"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "笔",
+       "py": "bǐ",
+       "vi": "bút"
+      },
+      {
+       "zh": "箱",
+       "py": "xiāng",
+       "vi": "cái hộp, vali"
+      },
+      {
+       "zh": "筷子",
+       "py": "kuàizi",
+       "vi": "đũa"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-54",
@@ -2503,7 +4358,7 @@
    "stroke_count": 5,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Trong chữ 禾:\nHình dạng mô phỏng cây lúa / cây ngũ cốc \nPhần trên: bông lúa rủ xuống \nPhần dưới: thân cây và rễ \n→ biểu thị cây lúa chín\n\nVai trò bộ thủ:\nLà bộ 禾 (bộ Lúa) \nThường xuất hiện trong các chữ liên quan đến: \nNông nghiệp \nLương thực \nCây trồng\n\n秋 (qiū) — mùa thu\u000b种 (zhòng) — trồng\u000b稻 (dào) — lúa",
+   "description_raw": "Trong chữ 禾:\nHình dạng mô phỏng cây lúa / cây ngũ cốc \nPhần trên: bông lúa rủ xuống \nPhần dưới: thân cây và rễ \n→ biểu thị cây lúa chín\n\nVai trò bộ thủ:\nLà bộ 禾 (bộ Lúa) \nThường xuất hiện trong các chữ liên quan đến: \nNông nghiệp \nLương thực \nCây trồng\n\n秋 (qiū) - mùa thu 种 (zhòng) - trồng 稻 (dào) - lúa",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 56
@@ -2525,7 +4380,75 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "h",
+     "text": "Trong chữ 禾"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Hình dạng mô phỏng cây lúa / cây ngũ cốc"
+     ]
+    },
+    {
+     "t": "kv",
+     "k": "Phần trên",
+     "v": "bông lúa rủ xuống"
+    },
+    {
+     "t": "kv",
+     "k": "Phần dưới",
+     "v": "thân cây và rễ"
+    },
+    {
+     "t": "note",
+     "text": "biểu thị cây lúa chín"
+    },
+    {
+     "t": "h",
+     "text": "Vai trò bộ thủ"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Là bộ 禾 (bộ Lúa)"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Thường xuất hiện trong các chữ liên quan đến"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Nông nghiệp",
+      "Lương thực",
+      "Cây trồng"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "秋",
+       "py": "qiū",
+       "vi": "mùa thu"
+      },
+      {
+       "zh": "种",
+       "py": "zhòng",
+       "vi": "trồng"
+      },
+      {
+       "zh": "稻",
+       "py": "dào",
+       "vi": "lúa"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-55",
@@ -2539,7 +4462,7 @@
    "stroke_count": 8,
    "common_position": "phía trên",
    "example_chars": [],
-   "description_raw": "雨 là chữ TƯỢNG HÌNH\nPhần trên: giống đám mây \nPhần dưới: các giọt mưa rơi xuống\n\nThường xuất hiện trong các chữ liên quan đến:\n Thời tiết \n Hiện tượng tự nhiên\n\n雪 (xuě) — tuyết\u000b雷 (léi) — sấm",
+   "description_raw": "雨 là chữ TƯỢNG HÌNH\nPhần trên: giống đám mây \nPhần dưới: các giọt mưa rơi xuống\n\nThường xuất hiện trong các chữ liên quan đến:\n Thời tiết \n Hiện tượng tự nhiên\n\n雪 (xuě) - tuyết 雷 (léi) - sấm",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 57
@@ -2571,7 +4494,49 @@
      "position": "phía trên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Chữ 雨 là chữ TƯỢNG HÌNH."
+    },
+    {
+     "t": "kv",
+     "k": "Phần trên",
+     "v": "giống đám mây"
+    },
+    {
+     "t": "kv",
+     "k": "Phần dưới",
+     "v": "các giọt mưa rơi xuống"
+    },
+    {
+     "t": "h",
+     "text": "Thường xuất hiện trong các chữ liên quan đến"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Thời tiết",
+      "Hiện tượng tự nhiên"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "雪",
+       "py": "xuě",
+       "vi": "tuyết"
+      },
+      {
+       "zh": "雷",
+       "py": "léi",
+       "vi": "sấm"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-56",
@@ -2587,7 +4552,7 @@
    "stroke_count": 7,
    "common_position": "bên phải",
    "example_chars": [],
-   "description_raw": "Phân biệt nhanh:\n阝 bên phải (⻏) → Ấp → liên quan địa điểm, thành phố Ví dụ: 都 (đô) thủ đô, 郊 (jiāo) — ngoại ô\n\n阝 bên trái (⻖) → Phụ → liên quan địa hình, đất, núi Ví dụ: 院 (viện), 院子 (sân), 附 (gần)",
+   "description_raw": "Phân biệt nhanh:\n阝 bên phải (⻏) → Ấp → liên quan địa điểm, thành phố Ví dụ: 都 (đô) thủ đô, 郊 (jiāo) - ngoại ô\n\n阝 bên trái (⻖) → Phụ → liên quan địa hình, đất, núi Ví dụ: 院 (viện), 院子 (sân), 附 (gần)",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 58
@@ -2616,7 +4581,66 @@
      "position": "bên phải"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "h",
+     "text": "Phân biệt nhanh"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "阝 bên phải (⻏) → Ấp → liên quan địa điểm, thành phố"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "都",
+       "py": "dū",
+       "vi": "thủ đô"
+      },
+      {
+       "zh": "郊",
+       "py": "jiāo",
+       "vi": "ngoại ô"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "阝 bên trái (⻖) → Phụ → liên quan địa hình, đất, núi"
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "院",
+       "py": "yuàn",
+       "vi": "viện"
+      },
+      {
+       "zh": "院子",
+       "py": "yuànzi",
+       "vi": "sân"
+      },
+      {
+       "zh": "附",
+       "py": "fù",
+       "vi": "gần"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-57",
@@ -2627,12 +4651,12 @@
    "display": "阜 (阝)",
    "pinyin": "fù",
    "han_viet": "PHỤ",
-   "meaning_vi": "đống đất, gò đất, tường thành  (Bộ tai trái)",
+   "meaning_vi": "đống đất, gò đất, tường thành (Bộ tai trái)",
    "mnemonic": "Nằm bên trái, viết nhỏ, nét sổ dọc",
    "stroke_count": 8,
    "common_position": "bên trái",
    "example_chars": [],
-   "description_raw": "Phân biệt nhanh:\n阝 bên phải (⻏) → Ấp → liên quan địa điểm, thành phố Ví dụ: 都 (đô) thủ đô, 郊 (jiāo) — ngoại ô\n\n阝 bên trái (⻖) → Phụ → liên quan địa hình, đất, núi Ví dụ: 院 (viện), 院子 (sân), 附 (gần)",
+   "description_raw": "Phân biệt nhanh:\n阝 bên phải (⻏) → Ấp → liên quan địa điểm, thành phố Ví dụ: 都 (đô) thủ đô, 郊 (jiāo) - ngoại ô\n\n阝 bên trái (⻖) → Phụ → liên quan địa hình, đất, núi Ví dụ: 院 (viện), 院子 (sân), 附 (gần)",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 58
@@ -2656,7 +4680,66 @@
      "position": "bên trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "h",
+     "text": "Phân biệt nhanh"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "阝 bên phải (⻏) → Ấp → liên quan địa điểm, thành phố"
+     ]
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "都",
+       "py": "dū",
+       "vi": "thủ đô"
+      },
+      {
+       "zh": "郊",
+       "py": "jiāo",
+       "vi": "ngoại ô"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "阝 bên trái (⻖) → Phụ → liên quan địa hình, đất, núi"
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "院",
+       "py": "yuàn",
+       "vi": "viện"
+      },
+      {
+       "zh": "院子",
+       "py": "yuànzi",
+       "vi": "sân"
+      },
+      {
+       "zh": "附",
+       "py": "fù",
+       "vi": "gần"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-58",
@@ -2672,7 +4755,7 @@
    "stroke_count": 4,
    "common_position": null,
    "example_chars": [],
-   "description_raw": "攴 (pū, Phộc đầy đủ): Dạng này là hình thức đầy đủ của bộ Phộc, thường xuất hiện ở phía trên hoặc bên phải của chữ, nhưng ít phổ biến hơn trong các chữ Hán hiện đại.\nVí dụ: 敲 (qiāo – gõ, đánh).\n\n攵 (pū, Phộc gẩy/Phộc gọn): Dạng này là biến thể phổ biến nhất của bộ Phộc khi nó nằm ở phía bên phải của chữ. Đây là dạng thường gặp nhất trong các chữ Hán ngày nay.\nVí dụ: 教 (jiào – dạy), 改 (gǎi – sửa), 收 (shōu – thu), 放 (fàng – thả, đặt), 政 (zhèng – chính trị), 故 (gù – cũ, cố, nguyên nhân).",
+   "description_raw": "攴 (pū, Phộc đầy đủ): Dạng này là hình thức đầy đủ của bộ Phộc, thường xuất hiện ở phía trên hoặc bên phải của chữ, nhưng ít phổ biến hơn trong các chữ Hán hiện đại.\nVí dụ: 敲 (qiāo - gõ, đánh).\n\n攵 (pū, Phộc gẩy/Phộc gọn): Dạng này là biến thể phổ biến nhất của bộ Phộc khi nó nằm ở phía bên phải của chữ. Đây là dạng thường gặp nhất trong các chữ Hán ngày nay.\nVí dụ: 教 (jiào - dạy), 改 (gǎi - sửa), 收 (shōu - thu), 放 (fàng - thả, đặt), 政 (zhèng - chính trị), 故 (gù - cũ, cố, nguyên nhân).",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 59
@@ -2690,7 +4773,70 @@
     "攵": 4
    },
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "攴 (pū, Phộc đầy đủ): Dạng này là hình thức đầy đủ của bộ Phộc, thường xuất hiện ở phía trên hoặc bên phải của chữ, nhưng ít phổ biến hơn trong các chữ Hán hiện đại."
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "敲",
+       "py": "qiāo",
+       "vi": "gõ, đánh"
+      }
+     ]
+    },
+    {
+     "t": "p",
+     "text": "攵 (pū, Phộc gẩy/Phộc gọn): Dạng này là biến thể phổ biến nhất của bộ Phộc khi nó nằm ở phía bên phải của chữ. Đây là dạng thường gặp nhất trong các chữ Hán ngày nay."
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "教",
+       "py": "jiào",
+       "vi": "dạy"
+      },
+      {
+       "zh": "改",
+       "py": "gǎi",
+       "vi": "sửa"
+      },
+      {
+       "zh": "收",
+       "py": "shōu",
+       "vi": "thu"
+      },
+      {
+       "zh": "放",
+       "py": "fàng",
+       "vi": "thả, đặt"
+      },
+      {
+       "zh": "政",
+       "py": "zhèng",
+       "vi": "chính trị"
+      },
+      {
+       "zh": "故",
+       "py": "gù",
+       "vi": "cũ, cố, nguyên nhân"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-59",
@@ -2704,7 +4850,7 @@
    "stroke_count": 3,
    "common_position": "phía trên",
    "example_chars": [],
-   "description_raw": "Hình gốc mô tả bàn chân đang bước đi từ phía sau Thể hiện động tác: đi chậm, theo sau, bước từng bước\n\n备 (bèi) – chuẩn bị\n冬 (dōng) – mùa đông",
+   "description_raw": "Hình gốc mô tả bàn chân đang bước đi từ phía sau Thể hiện động tác: đi chậm, theo sau, bước từng bước\n\n备 (bèi) - chuẩn bị\n冬 (dōng) - mùa đông",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 60
@@ -2726,7 +4872,28 @@
      "position": "phía trên"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình gốc mô tả bàn chân đang bước đi từ phía sau. Thể hiện động tác: đi chậm, theo sau, bước từng bước"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "备",
+       "py": "bèi",
+       "vi": "chuẩn bị"
+      },
+      {
+       "zh": "冬",
+       "py": "dōng",
+       "vi": "mùa đông"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-60",
@@ -2756,7 +4923,8 @@
    "notes": null,
    "variant_strokes": {},
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": []
   },
   {
    "id": "rad-61",
@@ -2768,7 +4936,7 @@
    "meaning_vi": "đi; tẩu",
    "mnemonic": "Chân (足) đạp đất (土) một đường ĐI tới",
    "stroke_count": 7,
-   "common_position": "bao dưới – trái",
+   "common_position": "bao dưới - trái",
    "example_chars": [],
    "description_raw": "",
    "source": {
@@ -2789,15 +4957,16 @@
     {
      "char": "超",
      "word": "超市",
-     "position": "bao dưới – trái"
+     "position": "bao dưới - trái"
     },
     {
      "char": "起",
      "word": "对不起",
-     "position": "bao dưới – trái"
+     "position": "bao dưới - trái"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": []
   },
   {
    "id": "rad-62",
@@ -2842,7 +5011,42 @@
      "position": "phía dưới"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình gốc mô tả những sợi tơ mảnh được xoắn lại với nhau"
+    },
+    {
+     "t": "h",
+     "text": "Là bộ thủ biểu thị"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "sợi, dây",
+      "tơ lụa",
+      "sự liên kết, ràng buộc",
+      "糸: dạng đầy đủ",
+      "纟: dạng giản thể (thường đứng bên trái)"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "线",
+       "py": "xiàn",
+       "vi": "sợi dây, đường"
+      },
+      {
+       "zh": "纸",
+       "py": "zhǐ",
+       "vi": "giấy"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-63",
@@ -2858,7 +5062,7 @@
    "stroke_count": 5,
    "common_position": "bên phải",
    "example_chars": [],
-   "description_raw": "Hình gốc mô tả một con chim: \nphần trên: đầu và mỏ \nphần giữa: thân \nphần dưới: đuôi \n\n鸡 (jī) – gà \n鸭 (yā) – vịt\n鹅 (é) – ngỗng",
+   "description_raw": "Hình gốc mô tả một con chim: \nphần trên: đầu và mỏ \nphần giữa: thân \nphần dưới: đuôi \n\n鸡 (jī) - gà \n鸭 (yā) - vịt\n鹅 (é) - ngỗng",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 63
@@ -2882,7 +5086,41 @@
      "position": "bên phải"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "h",
+     "text": "Hình gốc mô tả một con chim"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "phần trên: đầu và mỏ",
+      "phần giữa: thân",
+      "phần dưới: đuôi"
+     ]
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "鸡",
+       "py": "jī",
+       "vi": "gà"
+      },
+      {
+       "zh": "鸭",
+       "py": "yā",
+       "vi": "vịt"
+      },
+      {
+       "zh": "鹅",
+       "py": "é",
+       "vi": "ngỗng"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-64",
@@ -2927,7 +5165,48 @@
      "position": "phía dưới"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình gốc mô tả vỏ sò / vỏ ốc"
+    },
+    {
+     "t": "ul",
+     "items": [
+      "Thời xưa dùng làm tiền tệ"
+     ]
+    },
+    {
+     "t": "note",
+     "text": "Vì vậy bộ này mang nghĩa: tiền bạc, tài sản, giá trị"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "贝壳",
+       "py": "bèiké",
+       "vi": "vỏ sò"
+      },
+      {
+       "zh": "宝贝",
+       "py": "bǎobèi",
+       "vi": "bảo bối, bảo vật"
+      },
+      {
+       "zh": "贵",
+       "py": "guì",
+       "vi": "đắt"
+      },
+      {
+       "zh": "财",
+       "py": "cái",
+       "vi": "tài sản"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-65",
@@ -2963,7 +5242,49 @@
      "position": "bên trong"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình gốc mô tả cái đầu người nhìn nghiêng"
+    },
+    {
+     "t": "p",
+     "text": "phần trên: đầu"
+    },
+    {
+     "t": "p",
+     "text": "phần dưới: cổ"
+    },
+    {
+     "t": "note",
+     "text": "Về sau phát triển nghĩa: đầu (nghĩa gốc)"
+    },
+    {
+     "t": "note",
+     "text": "mở rộng thành: trang giấy, tờ giấy"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "题",
+       "py": "tí",
+       "vi": "đề bài"
+      },
+      {
+       "zh": "颜",
+       "py": "yán",
+       "vi": "mặt, nhan sắc"
+      },
+      {
+       "zh": "领",
+       "py": "lǐng",
+       "vi": "cổ (áo), lãnh"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-66",
@@ -2993,7 +5314,32 @@
    "notes": null,
    "variant_strokes": {},
    "hsk1_examples": [],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình gốc mô tả một người đứng thẳng trên mặt đất"
+    },
+    {
+     "t": "note",
+     "text": "Biểu thị: đứng, dựng lên, thiết lập"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "位",
+       "py": "wèi",
+       "vi": "vị trí"
+      },
+      {
+       "zh": "站立",
+       "py": "zhànlì",
+       "vi": "đứng"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-67",
@@ -3034,7 +5380,39 @@
      "position": "bên trong"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "kv",
+     "k": "Kết cấu",
+     "v": "2 nét (dạng giản lược của 氵 nhưng mang nghĩa \"lạnh\")"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "冰",
+       "py": "bīng",
+       "vi": "băng"
+      },
+      {
+       "zh": "冷",
+       "py": "lěng",
+       "vi": "lạnh"
+      },
+      {
+       "zh": "冬",
+       "py": "dōng",
+       "vi": "mùa đông"
+      },
+      {
+       "zh": "冻",
+       "py": "dòng",
+       "vi": "đóng băng"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-68",
@@ -3048,7 +5426,7 @@
    "stroke_count": 6,
    "common_position": "đứng độc lập",
    "example_chars": [],
-   "description_raw": "Trong Giáp cốt văn, chữ “米” giống như những hạt gạo (hoặc hạt ngũ cốc) nằm rải rác. Nét gạch ngang ở giữa đại diện cho cái sàng hoặc vách ngăn của giá đỡ dùng để đựng lúa gạo.\nVí dụ:\n米饭 (mǐfàn) – Cơm\n玉米 (yùmǐ) – Ngô (Bắp)",
+   "description_raw": "Trong Giáp cốt văn, chữ “米” giống như những hạt gạo (hoặc hạt ngũ cốc) nằm rải rác. Nét gạch ngang ở giữa đại diện cho cái sàng hoặc vách ngăn của giá đỡ dùng để đựng lúa gạo.\nVí dụ:\n米饭 (mǐfàn) - Cơm\n玉米 (yùmǐ) - Ngô (Bắp)",
    "source": {
     "file": "ppt_70_bothu",
     "slide": 68
@@ -3070,7 +5448,32 @@
      "position": "đứng độc lập"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Trong Giáp cốt văn, chữ \"米\" giống như những hạt gạo (hoặc hạt ngũ cốc) nằm rải rác. Nét gạch ngang ở giữa đại diện cho cái sàng hoặc vách ngăn của giá đỡ dùng để đựng lúa gạo."
+    },
+    {
+     "t": "h",
+     "text": "Ví dụ"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "米饭",
+       "py": "mǐfàn",
+       "vi": "cơm"
+      },
+      {
+       "zh": "玉米",
+       "py": "yùmǐ",
+       "vi": "ngô (bắp)"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "rad-69",
@@ -3120,7 +5523,47 @@
      "position": "bên phải"
     }
    ],
-   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) — cần duyệt"
+   "derived_source": "Số nét, vị trí, ví dụ HSK 1: tính từ Make Me a Hanzi (radical + decomposition) - cần duyệt",
+   "description_blocks": [
+    {
+     "t": "p",
+     "text": "Hình gốc mô tả miếng thịt có thớ"
+    },
+    {
+     "t": "note",
+     "text": "Biểu thị: thịt, cơ thể, bộ phận cơ thể"
+    },
+    {
+     "t": "ex",
+     "items": [
+      {
+       "zh": "腿",
+       "py": "tuǐ",
+       "vi": "chân"
+      },
+      {
+       "zh": "胃",
+       "py": "wèi",
+       "vi": "dạ dày"
+      },
+      {
+       "zh": "肝",
+       "py": "gān",
+       "vi": "gan"
+      },
+      {
+       "zh": "肉",
+       "py": "ròu",
+       "vi": "thịt"
+      },
+      {
+       "zh": "脸",
+       "py": "liǎn",
+       "vi": "mặt"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

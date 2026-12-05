@@ -9,7 +9,7 @@
    "name_zh": "汉语的基本语序",
    "name_vi": "Trật tự từ cơ bản: Chủ ngữ + Vị ngữ (+ Tân ngữ)",
    "formula": "Chủ ngữ + Động từ + Tân ngữ",
-   "meaning": "Câu cơ bản của tiếng Trung theo trật tự Chủ – Vị – Tân, giống tiếng Việt.",
+   "meaning": "Câu cơ bản của tiếng Trung theo trật tự Chủ - Vị - Tân, giống tiếng Việt.",
    "usage": "Động từ đứng sau chủ ngữ, tân ngữ đứng sau động từ. Động từ tiếng Trung không thay đổi theo ngôi hay thì.",
    "position": "Chủ ngữ đầu câu → động từ → tân ngữ.",
    "examples": [
@@ -51,7 +51,7 @@
    },
    "review_status": "draft",
    "type": "Trật tự câu",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g02",
@@ -96,7 +96,7 @@
    },
    "review_status": "draft",
    "type": "Câu đặc biệt",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g03",
@@ -141,7 +141,7 @@
    },
    "review_status": "draft",
    "type": "Trợ từ",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g04",
@@ -156,7 +156,7 @@
     {
      "zh": "你是学生吗？",
      "pinyin": "Nǐ shì xuéshēng ma?",
-     "vi": "Bạn là học sinh phải không?"
+     "vi": "Bạn là học sinh à?"
     },
     {
      "zh": "你忙吗？",
@@ -186,7 +186,7 @@
    },
    "review_status": "draft",
    "type": "Câu hỏi",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g05",
@@ -231,7 +231,7 @@
    },
    "review_status": "draft",
    "type": "Câu đặc biệt",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g06",
@@ -276,7 +276,7 @@
    },
    "review_status": "draft",
    "type": "Số và lượng",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g07",
@@ -321,7 +321,7 @@
    },
    "review_status": "draft",
    "type": "Trợ từ ngữ khí",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g08",
@@ -366,7 +366,7 @@
    },
    "review_status": "draft",
    "type": "Số và lượng",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g09",
@@ -411,7 +411,7 @@
    },
    "review_status": "draft",
    "type": "Thời gian",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g10",
@@ -456,7 +456,7 @@
    },
    "review_status": "draft",
    "type": "Loại câu",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g11",
@@ -501,7 +501,7 @@
    },
    "review_status": "draft",
    "type": "Động từ năng nguyện",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g12",
@@ -546,7 +546,7 @@
    },
    "review_status": "draft",
    "type": "Động từ năng nguyện",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g13",
@@ -591,7 +591,7 @@
    },
    "review_status": "draft",
    "type": "Loại câu",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g14",
@@ -636,7 +636,7 @@
    },
    "review_status": "draft",
    "type": "Câu hỏi",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g15",
@@ -681,7 +681,7 @@
    },
    "review_status": "draft",
    "type": "Thời gian",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g16",
@@ -726,7 +726,7 @@
    },
    "review_status": "draft",
    "type": "Trợ từ ngữ khí",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g17",
@@ -771,7 +771,7 @@
    },
    "review_status": "draft",
    "type": "Trật tự câu",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g18",
@@ -791,7 +791,7 @@
     {
      "zh": "我上课呢。",
      "pinyin": "Wǒ shàngkè ne.",
-     "vi": "Tôi đang học trên lớp."
+     "vi": "Tôi đang trong giờ học."
     }
    ],
    "common_mistakes": [
@@ -816,7 +816,7 @@
    },
    "review_status": "draft",
    "type": "Trợ từ ngữ khí",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g19",
@@ -861,7 +861,7 @@
    },
    "review_status": "draft",
    "type": "Từ loại",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g20",
@@ -906,7 +906,7 @@
    },
    "review_status": "draft",
    "type": "Giới từ",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g21",
@@ -951,7 +951,7 @@
    },
    "review_status": "draft",
    "type": "Động từ năng nguyện",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g22",
@@ -996,7 +996,7 @@
    },
    "review_status": "draft",
    "type": "Câu đặc biệt",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g23",
@@ -1041,7 +1041,7 @@
    },
    "review_status": "draft",
    "type": "Trật tự câu",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g24",
@@ -1086,7 +1086,7 @@
    },
    "review_status": "draft",
    "type": "Số và lượng",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g25",
@@ -1131,7 +1131,7 @@
    },
    "review_status": "draft",
    "type": "Số và lượng",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g26",
@@ -1176,7 +1176,7 @@
    },
    "review_status": "draft",
    "type": "Loại câu",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g27",
@@ -1221,7 +1221,7 @@
    },
    "review_status": "draft",
    "type": "Câu hỏi",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g28",
@@ -1266,7 +1266,7 @@
    },
    "review_status": "draft",
    "type": "Câu hỏi",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g29",
@@ -1311,7 +1311,7 @@
    },
    "review_status": "draft",
    "type": "Phó từ",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g30",
@@ -1356,7 +1356,7 @@
    },
    "review_status": "draft",
    "type": "Động từ năng nguyện",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g31",
@@ -1401,7 +1401,7 @@
    },
    "review_status": "draft",
    "type": "Loại câu",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g32",
@@ -1446,7 +1446,7 @@
    },
    "review_status": "draft",
    "type": "Trợ từ ngữ khí",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g33",
@@ -1491,7 +1491,7 @@
    },
    "review_status": "draft",
    "type": "Cấu trúc",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g34",
@@ -1536,7 +1536,7 @@
    },
    "review_status": "draft",
    "type": "Động từ năng nguyện",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g35",
@@ -1581,7 +1581,7 @@
    },
    "review_status": "draft",
    "type": "Cấu trúc",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g36",
@@ -1626,7 +1626,7 @@
    },
    "review_status": "draft",
    "type": "Loại câu",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g37",
@@ -1646,7 +1646,7 @@
     {
      "zh": "我没看电影。",
      "pinyin": "Wǒ méi kàn diànyǐng.",
-     "vi": "Tôi chưa/không xem phim."
+     "vi": "Tôi (đã) không xem phim."
     }
    ],
    "common_mistakes": [
@@ -1671,7 +1671,7 @@
    },
    "review_status": "draft",
    "type": "Trợ từ",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g38",
@@ -1716,7 +1716,7 @@
    },
    "review_status": "draft",
    "type": "Từ loại",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g39",
@@ -1761,7 +1761,7 @@
    },
    "review_status": "draft",
    "type": "Phó từ",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   },
   {
    "id": "hsk1-g40",
@@ -1776,7 +1776,7 @@
     {
      "zh": "北京很大，也很好玩儿。",
      "pinyin": "Běijīng hěn dà, yě hěn hǎowánr.",
-     "vi": "Bắc Kinh rất lớn, cũng rất vui."
+     "vi": "Bắc Kinh rất rộng, cũng rất thú vị."
     },
     {
      "zh": "我去了北京，还去了西安。",
@@ -1806,7 +1806,7 @@
    },
    "review_status": "draft",
    "type": "Loại câu",
-   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 — chờ duyệt"
+   "content_source": "Biên soạn mới (AI), chỉ dùng từ vựng HSK 1 - chờ duyệt"
   }
  ],
  "types": [
@@ -1824,5 +1824,5 @@
   "Từ loại",
   "Động từ năng nguyện"
  ],
- "note": "Tên điểm ngữ pháp theo mục lục giáo trình. Nội dung (công thức, giải thích, ví dụ, lỗi sai, bài tập) là bản nháp AI biên soạn, chỉ dùng từ HSK 1 — cần duyệt."
+ "note": "Tên điểm ngữ pháp theo mục lục giáo trình. Nội dung (công thức, giải thích, ví dụ, lỗi sai, bài tập) là bản nháp AI biên soạn, chỉ dùng từ HSK 1 - cần duyệt."
 }

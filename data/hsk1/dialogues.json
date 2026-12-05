@@ -1,0 +1,4490 @@
+{
+ "level": 1,
+ "count": 45,
+ "source": "新HSK教程1 (HSK 3.0) - 课文, chép tay và đối chiếu từng trang",
+ "note": "Câu hội thoại lấy nguyên văn từ giáo trình. Bản dịch tiếng Việt, tranh minh hoạ và phần \"Thử nói tương tự\" do AI biên soạn, chờ duyệt.",
+ "characters": {
+  "刘小明": {
+   "pinyin": "Liú Xiǎomíng"
+  },
+  "刘小雪": {
+   "pinyin": "Liú Xiǎoxuě"
+  },
+  "刘明": {
+   "pinyin": "Liú Míng"
+  },
+  "售货员": {
+   "pinyin": "shòuhuòyuán"
+  },
+  "学生们": {
+   "pinyin": "xuéshēngmen"
+  },
+  "安妮": {
+   "pinyin": "Ānnī"
+  },
+  "小语": {
+   "pinyin": "Xiǎoyǔ"
+  },
+  "服务员": {
+   "pinyin": "fúwùyuán"
+  },
+  "李文": {
+   "pinyin": "Lǐ Wén"
+  },
+  "杨同乐": {
+   "pinyin": "Yáng Tónglè"
+  },
+  "王一雪": {
+   "pinyin": "Wáng Yīxuě"
+  },
+  "王一飞": {
+   "pinyin": "Wáng Yīfēi"
+  },
+  "白家月": {
+   "pinyin": "Bái Jiāyuè"
+  },
+  "胡医生": {
+   "pinyin": "Hú yīshēng"
+  },
+  "陈天中": {
+   "pinyin": "Chén Tiānzhōng"
+  }
+ },
+ "items": [
+  {
+   "id": "hsk1-d01-1",
+   "lesson": 1,
+   "no": 1,
+   "title_vi": "Chào hỏi lần đầu",
+   "book_page": 1,
+   "setting": "office",
+   "scene_zh": "开学第一天，在办公室里，王一飞和AI助教小语打招呼。",
+   "scene_vi": "Ngày đầu khai giảng, trong văn phòng, cô Vương Nhất Phi chào trợ giảng AI Tiểu Ngữ.",
+   "speakers": [
+    "王一飞",
+    "小语"
+   ],
+   "lines": [
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "AI小语，你好！",
+     "pinyin": "AI Xiǎoyǔ, nǐ hǎo!",
+     "vi": "Chào Tiểu Ngữ AI!"
+    },
+    {
+     "speaker": "小语",
+     "voice": "f",
+     "zh": "王老师，你好！",
+     "pinyin": "Wáng lǎoshī, nǐ hǎo!",
+     "vi": "Chào cô Vương!"
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "王老师，你好！",
+      "pinyin": "Wáng lǎoshī, nǐ hǎo!",
+      "vi": "Chào cô Vương ạ!"
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "你好，家月！",
+      "pinyin": "Nǐ hǎo, Jiāyuè!",
+      "vi": "Chào Gia Nguyệt!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 16
+   }
+  },
+  {
+   "id": "hsk1-d01-2",
+   "lesson": 1,
+   "no": 2,
+   "title_vi": "Chào cả lớp",
+   "book_page": 2,
+   "setting": "classroom",
+   "scene_zh": "开学第一天，课堂上，学生们学习打招呼用语。",
+   "scene_vi": "Ngày đầu khai giảng, trên lớp, các bạn học cách chào hỏi.",
+   "speakers": [
+    "王一飞",
+    "学生们",
+    "小语"
+   ],
+   "lines": [
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "大家好！",
+     "pinyin": "Dàjiā hǎo!",
+     "vi": "Chào cả lớp!"
+    },
+    {
+     "speaker": "学生们",
+     "voice": "f",
+     "zh": "老师，您好！",
+     "pinyin": "Lǎoshī, nín hǎo!",
+     "vi": "Chúng em chào cô ạ!"
+    },
+    {
+     "speaker": "小语",
+     "voice": "f",
+     "zh": "你们好！",
+     "pinyin": "Nǐmen hǎo!",
+     "vi": "Chào các bạn!"
+    },
+    {
+     "speaker": "学生们",
+     "voice": "f",
+     "zh": "你好，小语！",
+     "pinyin": "Nǐ hǎo, Xiǎoyǔ!",
+     "vi": "Chào Tiểu Ngữ!"
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "同学们好！",
+      "pinyin": "Tóngxuémen hǎo!",
+      "vi": "Chào các em!"
+     },
+     {
+      "speaker": "学生们",
+      "voice": "f",
+      "zh": "王老师，您好！",
+      "pinyin": "Wáng lǎoshī, nín hǎo!",
+      "vi": "Chúng em chào cô Vương ạ!"
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "你们好！",
+      "pinyin": "Nǐmen hǎo!",
+      "vi": "Chào các em!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 17
+   }
+  },
+  {
+   "id": "hsk1-d01-3",
+   "lesson": 1,
+   "no": 3,
+   "title_vi": "Cảm ơn và tạm biệt",
+   "book_page": 3,
+   "setting": "classroom",
+   "scene_zh": "开学第一天，课堂上，学生们学习致谢语、告别语。",
+   "scene_vi": "Ngày đầu khai giảng, trên lớp, các bạn học cách cảm ơn và chào tạm biệt.",
+   "speakers": [
+    "学生们",
+    "小语",
+    "王一飞"
+   ],
+   "lines": [
+    {
+     "speaker": "学生们",
+     "voice": "f",
+     "zh": "谢谢！",
+     "pinyin": "Xièxie!",
+     "vi": "Cảm ơn!"
+    },
+    {
+     "speaker": "小语",
+     "voice": "f",
+     "zh": "不客气！",
+     "pinyin": "Bú kèqi!",
+     "vi": "Không có gì!"
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "同学们，再见！",
+     "pinyin": "Tóngxuémen, zàijiàn!",
+     "vi": "Tạm biệt các em!"
+    },
+    {
+     "speaker": "学生们",
+     "voice": "f",
+     "zh": "老师，再见！",
+     "pinyin": "Lǎoshī, zàijiàn!",
+     "vi": "Chúng em chào cô ạ!"
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "谢谢你！",
+      "pinyin": "Xièxie nǐ!",
+      "vi": "Cảm ơn bạn!"
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "不客气！再见！",
+      "pinyin": "Bú kèqi! Zàijiàn!",
+      "vi": "Không có gì! Tạm biệt!"
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "再见！",
+      "pinyin": "Zàijiàn!",
+      "vi": "Tạm biệt!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 18
+   }
+  },
+  {
+   "id": "hsk1-d02-1",
+   "lesson": 2,
+   "no": 1,
+   "title_vi": "Hỏi tên",
+   "book_page": 5,
+   "setting": "classroom",
+   "scene_zh": "在教室里，王一飞在认识学生。",
+   "scene_vi": "Trong lớp học, cô Vương Nhất Phi làm quen với học sinh.",
+   "speakers": [
+    "王一飞",
+    "陈天中"
+   ],
+   "lines": [
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "请问，你叫什么名字？",
+     "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+     "vi": "Cho cô hỏi, em tên là gì?"
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "我叫陈天中。",
+     "pinyin": "Wǒ jiào Chén Tiānzhōng.",
+     "vi": "Em tên là Trần Thiên Trung."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "请问，你叫什么名字？",
+      "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+      "vi": "Cho mình hỏi, bạn tên là gì?"
+     },
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "我叫安妮。你呢？",
+      "pinyin": "Wǒ jiào Ānnī. Nǐ ne?",
+      "vi": "Mình tên là Annie. Còn bạn?"
+     },
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "我叫陈天中。",
+      "pinyin": "Wǒ jiào Chén Tiānzhōng.",
+      "vi": "Mình tên là Trần Thiên Trung."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 20
+   }
+  },
+  {
+   "id": "hsk1-d02-2",
+   "lesson": 2,
+   "no": 2,
+   "title_vi": "Nhận nhầm người",
+   "book_page": 7,
+   "setting": "campus",
+   "scene_zh": "在校园里，陈天中和白家月打招呼时认错了人。",
+   "scene_vi": "Trong khuôn viên trường, Trần Thiên Trung chào Bạch Gia Nguyệt nhưng nhận nhầm người.",
+   "speakers": [
+    "陈天中",
+    "白家月"
+   ],
+   "lines": [
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "你好，安妮！",
+     "pinyin": "Nǐ hǎo, Ānnī!",
+     "vi": "Chào Annie!"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "你好，陈天中！我不是安妮，我是白家月。",
+     "pinyin": "Nǐ hǎo, Chén Tiānzhōng! Wǒ bú shì Ānnī, wǒ shì Bái Jiāyuè.",
+     "vi": "Chào Thiên Trung! Mình không phải Annie, mình là Bạch Gia Nguyệt."
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "对不起！",
+     "pinyin": "Duìbuqǐ!",
+     "vi": "Xin lỗi nhé!"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "没关系！",
+     "pinyin": "Méi guānxi!",
+     "vi": "Không sao đâu!"
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "你好，王老师！",
+      "pinyin": "Nǐ hǎo, Wáng lǎoshī!",
+      "vi": "Em chào cô Vương!"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我不是王老师，我是她姐姐。",
+      "pinyin": "Wǒ bú shì Wáng lǎoshī, wǒ shì tā jiějie.",
+      "vi": "Cô không phải cô Vương, cô là chị gái cô ấy."
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "对不起！",
+      "pinyin": "Duìbuqǐ!",
+      "vi": "Cháu xin lỗi ạ!"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "没事！",
+      "pinyin": "Méishì!",
+      "vi": "Không sao!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 22
+   }
+  },
+  {
+   "id": "hsk1-d02-3",
+   "lesson": 2,
+   "no": 3,
+   "title_vi": "Rất vui được làm quen",
+   "book_page": 8,
+   "setting": "campus",
+   "scene_zh": "在校园里，李文和白家月第一次相遇。",
+   "scene_vi": "Trong khuôn viên trường, Lý Văn và Bạch Gia Nguyệt gặp nhau lần đầu.",
+   "speakers": [
+    "李文",
+    "白家月"
+   ],
+   "lines": [
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "你好！我叫李文。",
+     "pinyin": "Nǐ hǎo! Wǒ jiào Lǐ Wén.",
+     "vi": "Chào bạn! Mình tên là Lý Văn."
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "你好！我叫白家月。",
+     "pinyin": "Nǐ hǎo! Wǒ jiào Bái Jiāyuè.",
+     "vi": "Chào bạn! Mình tên là Bạch Gia Nguyệt."
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "很高兴认识你。",
+     "pinyin": "Hěn gāoxìng rènshi nǐ.",
+     "vi": "Rất vui được làm quen với bạn."
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "认识你我也很高兴。",
+     "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng.",
+     "vi": "Mình cũng rất vui được làm quen với bạn."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "你好！我叫安妮。",
+      "pinyin": "Nǐ hǎo! Wǒ jiào Ānnī.",
+      "vi": "Chào bạn! Mình tên là Annie."
+     },
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "你好！我叫陈天中。很高兴认识你。",
+      "pinyin": "Nǐ hǎo! Wǒ jiào Chén Tiānzhōng. Hěn gāoxìng rènshi nǐ.",
+      "vi": "Chào bạn! Mình tên là Trần Thiên Trung. Rất vui được làm quen với bạn."
+     },
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "认识你我也很高兴。",
+      "pinyin": "Rènshi nǐ wǒ yě hěn gāoxìng.",
+      "vi": "Mình cũng rất vui được làm quen với bạn."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 23
+   }
+  },
+  {
+   "id": "hsk1-d03-1",
+   "lesson": 3,
+   "no": 1,
+   "title_vi": "Bạn là người nước nào?",
+   "book_page": 10,
+   "setting": "campus",
+   "scene_zh": "在校园里，李文和白家月第一次相遇，两人继续聊天儿。",
+   "scene_vi": "Trong khuôn viên trường, Lý Văn và Bạch Gia Nguyệt gặp nhau lần đầu và tiếp tục trò chuyện.",
+   "speakers": [
+    "李文",
+    "白家月"
+   ],
+   "lines": [
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "我是中国人。",
+     "pinyin": "Wǒ shì Zhōngguó rén.",
+     "vi": "Mình là người Trung Quốc."
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "我是法国人。我的中文老师也是中国人。",
+     "pinyin": "Wǒ shì Fǎguó rén. Wǒ de Zhōngwén lǎoshī yě shì Zhōngguó rén.",
+     "vi": "Mình là người Pháp. Cô giáo dạy tiếng Trung của mình cũng là người Trung Quốc."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "你是哪国人？",
+      "pinyin": "Nǐ shì nǎ guó rén?",
+      "vi": "Bạn là người nước nào?"
+     },
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "我是法国人。你也是法国人吗？",
+      "pinyin": "Wǒ shì Fǎguó rén. Nǐ yě shì Fǎguó rén ma?",
+      "vi": "Mình là người Pháp. Bạn cũng là người Pháp à?"
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "不是，我是中国人。",
+      "pinyin": "Bú shì, wǒ shì Zhōngguó rén.",
+      "vi": "Không, mình là người Trung Quốc."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 25
+   }
+  },
+  {
+   "id": "hsk1-d03-2",
+   "lesson": 3,
+   "no": 2,
+   "title_vi": "Đây là ai?",
+   "book_page": 12,
+   "setting": "classroom",
+   "scene_zh": "在教室里，下课后，安妮在看陈天中手机里的照片。",
+   "scene_vi": "Trong lớp học, sau giờ học, Annie đang xem ảnh trong điện thoại của Trần Thiên Trung.",
+   "speakers": [
+    "安妮",
+    "陈天中"
+   ],
+   "lines": [
+    {
+     "speaker": "安妮",
+     "voice": "f",
+     "zh": "这是谁？",
+     "pinyin": "Zhè shì shuí?",
+     "vi": "Đây là ai thế?"
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "这是我女朋友。",
+     "pinyin": "Zhè shì wǒ nǚpéngyou.",
+     "vi": "Đây là bạn gái mình."
+    },
+    {
+     "speaker": "安妮",
+     "voice": "f",
+     "zh": "你女朋友是哪国人？",
+     "pinyin": "Nǐ nǚpéngyou shì nǎ guó rén?",
+     "vi": "Bạn gái bạn là người nước nào?"
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "她也是泰国人。",
+     "pinyin": "Tā yě shì Tàiguó rén.",
+     "vi": "Cô ấy cũng là người Thái Lan."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "这是谁？",
+      "pinyin": "Zhè shì shuí?",
+      "vi": "Đây là ai thế?"
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "这是我妈妈。",
+      "pinyin": "Zhè shì wǒ māma.",
+      "vi": "Đây là mẹ mình."
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "她是老师吗？",
+      "pinyin": "Tā shì lǎoshī ma?",
+      "vi": "Mẹ bạn là giáo viên à?"
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "她不是老师，她是医生。",
+      "pinyin": "Tā bú shì lǎoshī, tā shì yīshēng.",
+      "vi": "Mẹ mình không phải giáo viên, mẹ mình là bác sĩ."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 27
+   }
+  },
+  {
+   "id": "hsk1-d03-3",
+   "lesson": 3,
+   "no": 3,
+   "title_vi": "Gọi video cho em gái",
+   "book_page": 13,
+   "setting": "video",
+   "scene_zh": "在家里，王一雪给王一飞打视频电话。",
+   "scene_vi": "Ở nhà, Vương Nhất Tuyết gọi video cho Vương Nhất Phi.",
+   "speakers": [
+    "王一雪",
+    "王一飞"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "喂，一飞！",
+     "pinyin": "Wèi, Yīfēi!",
+     "vi": "A lô, Nhất Phi!"
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "姐姐！",
+     "pinyin": "Jiějie!",
+     "vi": "Chị ơi!"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "你工作还忙吗？",
+     "pinyin": "Nǐ gōngzuò hái máng ma?",
+     "vi": "Em vẫn bận công việc à?"
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "对，还很忙。你也很忙吗？",
+     "pinyin": "Duì, hái hěn máng. Nǐ yě hěn máng ma?",
+     "vi": "Vâng, vẫn rất bận. Chị cũng bận lắm à?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "我不太忙。我们很想你。",
+     "pinyin": "Wǒ bú tài máng. Wǒmen hěn xiǎng nǐ.",
+     "vi": "Chị không bận lắm. Mọi người rất nhớ em."
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "我也想你们。",
+     "pinyin": "Wǒ yě xiǎng nǐmen.",
+     "vi": "Em cũng nhớ mọi người."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "喂，姐姐！你忙吗？",
+      "pinyin": "Wèi, jiějie! Nǐ máng ma?",
+      "vi": "A lô, chị ơi! Chị có bận không?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我很忙。你呢？",
+      "pinyin": "Wǒ hěn máng. Nǐ ne?",
+      "vi": "Chị bận lắm. Còn em?"
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "我不太忙。我很想你们。",
+      "pinyin": "Wǒ bú tài máng. Wǒ hěn xiǎng nǐmen.",
+      "vi": "Em không bận lắm. Em rất nhớ mọi người."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 28
+   }
+  },
+  {
+   "id": "hsk1-d04-1",
+   "lesson": 4,
+   "no": 1,
+   "title_vi": "Có bao nhiêu học sinh?",
+   "book_page": 19,
+   "setting": "home",
+   "scene_zh": "在家里，刘明和王一雪在聊天儿。",
+   "scene_vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết đang trò chuyện.",
+   "speakers": [
+    "刘明",
+    "王一雪"
+   ],
+   "lines": [
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "一飞忙吗？",
+     "pinyin": "Yīfēi máng ma?",
+     "vi": "Nhất Phi có bận không?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "她很忙。",
+     "pinyin": "Tā hěn máng.",
+     "vi": "Cô ấy bận lắm."
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "她有多少个学生？",
+     "pinyin": "Tā yǒu duōshao gè xuéshēng?",
+     "vi": "Cô ấy có bao nhiêu học sinh?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "她有二十个学生。",
+     "pinyin": "Tā yǒu èrshí gè xuéshēng.",
+     "vi": "Cô ấy có hai mươi học sinh."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "你们公司有多少个人？",
+      "pinyin": "Nǐmen gōngsī yǒu duōshao gè rén?",
+      "vi": "Công ty em có bao nhiêu người?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我们公司有三十个人。",
+      "pinyin": "Wǒmen gōngsī yǒu sānshí gè rén.",
+      "vi": "Công ty em có ba mươi người."
+     },
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "你们都很忙吗？",
+      "pinyin": "Nǐmen dōu hěn máng ma?",
+      "vi": "Mọi người đều bận lắm à?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "对，都很忙。",
+      "pinyin": "Duì, dōu hěn máng.",
+      "vi": "Vâng, ai cũng bận."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 34
+   }
+  },
+  {
+   "id": "hsk1-d04-2",
+   "lesson": 4,
+   "no": 2,
+   "title_vi": "Nhà bạn có mấy người?",
+   "book_page": 21,
+   "setting": "company",
+   "scene_zh": "在公司里，王一雪和杨同乐休息时聊天儿。",
+   "scene_vi": "Ở công ty, Vương Nhất Tuyết và Dương Đồng Lạc trò chuyện lúc nghỉ giải lao.",
+   "speakers": [
+    "王一雪",
+    "杨同乐"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "我有两个哥哥，你呢？",
+     "pinyin": "Wǒ yǒu liǎng gè gēge, nǐ ne?",
+     "vi": "Chị có hai anh trai, còn em?"
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "我没有哥哥。",
+     "pinyin": "Wǒ méiyǒu gēge.",
+     "vi": "Em không có anh trai."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "你家有几口人？",
+     "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+     "vi": "Nhà em có mấy người?"
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "我家有四口人，爸爸、妈妈、妹妹和我。",
+     "pinyin": "Wǒ jiā yǒu sì kǒu rén, bàba, māma, mèimei hé wǒ.",
+     "vi": "Nhà em có bốn người: bố, mẹ, em gái và em."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "你家有几口人？",
+      "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+      "vi": "Nhà chị có mấy người?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我家有四口人：我、我爱人和两个孩子。",
+      "pinyin": "Wǒ jiā yǒu sì kǒu rén: wǒ, wǒ àiren hé liǎng gè háizi.",
+      "vi": "Nhà chị có bốn người: chị, chồng chị và hai đứa con."
+     },
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "你有姐姐吗？",
+      "pinyin": "Nǐ yǒu jiějie ma?",
+      "vi": "Chị có chị gái không?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我没有姐姐，我有一个妹妹。",
+      "pinyin": "Wǒ méiyǒu jiějie, wǒ yǒu yí gè mèimei.",
+      "vi": "Chị không có chị gái, chị có một em gái."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 36
+   }
+  },
+  {
+   "id": "hsk1-d04-3",
+   "lesson": 4,
+   "no": 3,
+   "title_vi": "Con chị mấy tuổi?",
+   "book_page": 24,
+   "setting": "street",
+   "scene_zh": "在街上，王一雪带着儿子偶遇杨同乐。",
+   "scene_vi": "Trên phố, Vương Nhất Tuyết dắt con trai đi và tình cờ gặp Dương Đồng Lạc.",
+   "speakers": [
+    "杨同乐",
+    "王一雪"
+   ],
+   "lines": [
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "这是您儿子吗？",
+     "pinyin": "Zhè shì nín érzi ma?",
+     "vi": "Đây là con trai chị ạ?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "是的。我有两个孩子，一个儿子，一个女儿。",
+     "pinyin": "Shì de. Wǒ yǒu liǎng gè háizi, yí gè érzi, yí gè nǚ'ér.",
+     "vi": "Ừ. Chị có hai đứa con, một trai, một gái."
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "您儿子几岁？",
+     "pinyin": "Nín érzi jǐ suì?",
+     "vi": "Con trai chị mấy tuổi rồi ạ?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "他今年五岁。",
+     "pinyin": "Tā jīnnián wǔ suì.",
+     "vi": "Năm nay cháu năm tuổi."
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "您女儿多大？",
+     "pinyin": "Nín nǚ'ér duō dà?",
+     "vi": "Con gái chị bao nhiêu tuổi ạ?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "她今年十二。",
+     "pinyin": "Tā jīnnián shí'èr.",
+     "vi": "Năm nay cháu mười hai tuổi."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "这是你妹妹吗？",
+      "pinyin": "Zhè shì nǐ mèimei ma?",
+      "vi": "Đây là em gái em à?"
+     },
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "是的。她今年十岁。",
+      "pinyin": "Shì de. Tā jīnnián shí suì.",
+      "vi": "Vâng ạ. Năm nay em ấy mười tuổi."
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "你今年多大？",
+      "pinyin": "Nǐ jīnnián duō dà?",
+      "vi": "Năm nay em bao nhiêu tuổi?"
+     },
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "我今年二十八岁。",
+      "pinyin": "Wǒ jīnnián èrshíbā suì.",
+      "vi": "Năm nay em hai mươi tám tuổi."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 39
+   }
+  },
+  {
+   "id": "hsk1-d05-1",
+   "lesson": 5,
+   "no": 1,
+   "title_vi": "Hôm nay ngày mấy?",
+   "book_page": 28,
+   "setting": "home",
+   "scene_zh": "在家里，刘明和王一雪在聊天儿。",
+   "scene_vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết đang trò chuyện.",
+   "speakers": [
+    "王一雪",
+    "刘明"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "今天几号？",
+     "pinyin": "Jīntiān jǐ hào?",
+     "vi": "Hôm nay ngày mấy?"
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "今天9月8号。",
+     "pinyin": "Jīntiān jiǔ yuè bā hào.",
+     "vi": "Hôm nay ngày 8 tháng 9.",
+     "say": "今天九月八号。"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "星期几？",
+     "pinyin": "Xīngqī jǐ?",
+     "vi": "Thứ mấy vậy?"
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "星期日。今天我休息。",
+     "pinyin": "Xīngqīrì. Jīntiān wǒ xiūxi.",
+     "vi": "Chủ nhật. Hôm nay anh được nghỉ."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "明天几号？",
+      "pinyin": "Míngtiān jǐ hào?",
+      "vi": "Ngày mai là ngày mấy?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "明天十月一号。",
+      "pinyin": "Míngtiān shí yuè yī hào.",
+      "vi": "Ngày mai là ngày 1 tháng 10."
+     },
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "明天星期几？",
+      "pinyin": "Míngtiān Xīngqī jǐ?",
+      "vi": "Ngày mai là thứ mấy?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "星期六。明天我们都休息。",
+      "pinyin": "Xīngqīliù. Míngtiān wǒmen dōu xiūxi.",
+      "vi": "Thứ bảy. Ngày mai chúng ta đều được nghỉ."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 43
+   }
+  },
+  {
+   "id": "hsk1-d05-2",
+   "lesson": 5,
+   "no": 2,
+   "title_vi": "Bạn biết nấu ăn không?",
+   "book_page": 30,
+   "setting": "company",
+   "scene_zh": "在公司里，王一雪和杨同乐休息时聊天儿。",
+   "scene_vi": "Ở công ty, Vương Nhất Tuyết và Dương Đồng Lạc trò chuyện lúc nghỉ giải lao.",
+   "speakers": [
+    "王一雪",
+    "杨同乐"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "你会做饭吗？",
+     "pinyin": "Nǐ huì zuò fàn ma?",
+     "vi": "Em biết nấu ăn không?"
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "我会做。",
+     "pinyin": "Wǒ huì zuò.",
+     "vi": "Em biết ạ."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "你会做什么？",
+     "pinyin": "Nǐ huì zuò shénme?",
+     "vi": "Em biết nấu món gì?"
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "我会做面条儿、饺子，也会做一些菜。星期天我也做饭。",
+     "pinyin": "Wǒ huì zuò miàntiáor, jiǎozi, yě huì zuò yìxiē cài. Xīngqītiān wǒ yě zuò fàn.",
+     "vi": "Em biết nấu mì, làm sủi cảo, cũng biết nấu vài món. Chủ nhật em cũng nấu ăn."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "你会做饺子吗？",
+      "pinyin": "Nǐ huì zuò jiǎozi ma?",
+      "vi": "Chị biết làm sủi cảo không?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我不会做饺子，我会做面条儿。",
+      "pinyin": "Wǒ bú huì zuò jiǎozi, wǒ huì zuò miàntiáor.",
+      "vi": "Chị không biết làm sủi cảo, chị biết nấu mì."
+     },
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "星期天你也做饭吗？",
+      "pinyin": "Xīngqītiān nǐ yě zuò fàn ma?",
+      "vi": "Chủ nhật chị cũng nấu ăn à?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "是的，我星期天也做饭。",
+      "pinyin": "Shì de, wǒ Xīngqītiān yě zuò fàn.",
+      "vi": "Ừ, chủ nhật chị cũng nấu ăn."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 45
+   }
+  },
+  {
+   "id": "hsk1-d05-3",
+   "lesson": 5,
+   "no": 3,
+   "title_vi": "Máy tính mới",
+   "book_page": 31,
+   "setting": "company",
+   "scene_zh": "在公司里，王一雪和杨同乐下班时聊天儿。",
+   "scene_vi": "Ở công ty, Vương Nhất Tuyết và Dương Đồng Lạc trò chuyện lúc tan làm.",
+   "speakers": [
+    "王一雪",
+    "杨同乐"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "同乐，下班吗？",
+     "pinyin": "Tónglè, xiàbān ma?",
+     "vi": "Đồng Lạc, em tan làm chưa?"
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "下班。",
+     "pinyin": "Xiàbān.",
+     "vi": "Em tan làm rồi ạ."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "这是你的新电脑吗？",
+     "pinyin": "Zhè shì nǐ de xīn diànnǎo ma?",
+     "vi": "Đây là máy tính mới của em à?"
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "是的，是我的新电脑。",
+     "pinyin": "Shì de, shì wǒ de xīn diànnǎo.",
+     "vi": "Vâng, là máy tính mới của em."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "真好看！",
+     "pinyin": "Zhēn hǎokàn!",
+     "vi": "Đẹp thật!"
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "我也很喜欢它。",
+     "pinyin": "Wǒ yě hěn xǐhuan tā.",
+     "vi": "Em cũng rất thích nó."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "这是你的新手机吗？",
+      "pinyin": "Zhè shì nǐ de xīn shǒujī ma?",
+      "vi": "Đây là điện thoại mới của chị à?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "是的，是我的新手机。",
+      "pinyin": "Shì de, shì wǒ de xīn shǒujī.",
+      "vi": "Ừ, là điện thoại mới của chị."
+     },
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "真好看！",
+      "pinyin": "Zhēn hǎokàn!",
+      "vi": "Đẹp thật!"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "谢谢！我也很喜欢它。",
+      "pinyin": "Xièxie! Wǒ yě hěn xǐhuan tā.",
+      "vi": "Cảm ơn em! Chị cũng rất thích nó."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 46
+   }
+  },
+  {
+   "id": "hsk1-d06-1",
+   "lesson": 6,
+   "no": 1,
+   "title_vi": "Số điện thoại của bạn là bao nhiêu?",
+   "book_page": 36,
+   "setting": "campus",
+   "scene_zh": "在校园里，李文向白家月要手机号。",
+   "scene_vi": "Trong khuôn viên trường, Lý Văn xin số điện thoại của Bạch Gia Nguyệt.",
+   "speakers": [
+    "李文",
+    "白家月"
+   ],
+   "lines": [
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "家月，你的手机号是多少？",
+     "pinyin": "Jiāyuè, nǐ de shǒujīhào shì duōshao?",
+     "vi": "Gia Nguyệt, số điện thoại của bạn là bao nhiêu?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "我的手机号是+33 601493190。",
+     "pinyin": "Wǒ de shǒujīhào shì sān sān liù líng yāo sì jiǔ sān yāo jiǔ líng.",
+     "vi": "Số điện thoại của mình là +33 601493190.",
+     "say": "我的手机号是三三六零幺四九三幺九零。"
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "我的手机号是+86 13552721160。",
+     "pinyin": "Wǒ de shǒujīhào shì bā liù yāo sān wǔ wǔ èr qī èr yāo yāo liù líng.",
+     "vi": "Số điện thoại của mình là +86 13552721160.",
+     "say": "我的手机号是八六幺三五五二七二幺幺六零。"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "好的。",
+     "pinyin": "Hǎo de.",
+     "vi": "Được rồi."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "你的手机号是多少？",
+      "pinyin": "Nǐ de shǒujīhào shì duōshao?",
+      "vi": "Số điện thoại của bạn là bao nhiêu?"
+     },
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "我的手机号是13552721160。",
+      "pinyin": "Wǒ de shǒujīhào shì yāo sān wǔ wǔ èr qī èr yāo yāo liù líng.",
+      "vi": "Số điện thoại của mình là 13552721160.",
+      "say": "我的手机号是幺三五五二七二幺幺六零。"
+     },
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "好的，谢谢！",
+      "pinyin": "Hǎo de, xièxie!",
+      "vi": "Được rồi, cảm ơn bạn!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 51
+   }
+  },
+  {
+   "id": "hsk1-d06-2",
+   "lesson": 6,
+   "no": 2,
+   "title_vi": "Ngày mai bạn đi đâu?",
+   "book_page": 37,
+   "setting": "classroom",
+   "scene_zh": "在教室里，下课后，白家月和陈天中在聊天儿。",
+   "scene_vi": "Trong lớp học, sau giờ học, Bạch Gia Nguyệt và Trần Thiên Trung đang trò chuyện.",
+   "speakers": [
+    "陈天中",
+    "白家月"
+   ],
+   "lines": [
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "家月，明天你去哪儿？",
+     "pinyin": "Jiāyuè, míngtiān nǐ qù nǎr?",
+     "vi": "Gia Nguyệt, ngày mai bạn đi đâu?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "我想去超市买东西。",
+     "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+     "vi": "Mình muốn đi siêu thị mua đồ."
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "你去超市买什么？",
+     "pinyin": "Nǐ qù chāoshì mǎi shénme?",
+     "vi": "Bạn đi siêu thị mua gì?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "我想买些牛奶。",
+     "pinyin": "Wǒ xiǎng mǎi xiē niúnǎi.",
+     "vi": "Mình muốn mua ít sữa."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "明天你去哪儿？",
+      "pinyin": "Míngtiān nǐ qù nǎr?",
+      "vi": "Ngày mai bạn đi đâu?"
+     },
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "我想去书店买书。",
+      "pinyin": "Wǒ xiǎng qù shūdiàn mǎi shū.",
+      "vi": "Mình muốn đi hiệu sách mua sách."
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "你想买什么书？",
+      "pinyin": "Nǐ xiǎng mǎi shénme shū?",
+      "vi": "Bạn muốn mua sách gì?"
+     },
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "我想买一本中文书。",
+      "pinyin": "Wǒ xiǎng mǎi yì běn Zhōngwén shū.",
+      "vi": "Mình muốn mua một quyển sách tiếng Trung."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 52
+   }
+  },
+  {
+   "id": "hsk1-d06-3",
+   "lesson": 6,
+   "no": 3,
+   "title_vi": "Chủ nhật đi đâu ăn tối?",
+   "book_page": 38,
+   "setting": "home",
+   "scene_zh": "在家里，王一雪全家在讨论周末晚餐安排。",
+   "scene_vi": "Ở nhà, cả nhà Vương Nhất Tuyết bàn chuyện ăn tối cuối tuần.",
+   "speakers": [
+    "王一雪",
+    "刘明",
+    "刘小雪",
+    "刘小明"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "星期天我们去哪儿吃晚饭？",
+     "pinyin": "Xīngqītiān wǒmen qù nǎr chī wǎnfàn?",
+     "vi": "Chủ nhật chúng ta đi đâu ăn tối?"
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "我还想去西安饭店。",
+     "pinyin": "Wǒ hái xiǎng qù Xī'ān Fàndiàn.",
+     "vi": "Anh vẫn muốn đến nhà hàng Tây An."
+    },
+    {
+     "speaker": "刘小雪",
+     "voice": "c",
+     "zh": "那边的包子非常好吃，我想吃包子。",
+     "pinyin": "Nàbiān de bāozi fēicháng hǎochī, wǒ xiǎng chī bāozi.",
+     "vi": "Bánh bao ở đó ngon lắm, con muốn ăn bánh bao."
+    },
+    {
+     "speaker": "刘小明",
+     "voice": "c",
+     "zh": "妈妈，我想吃米饭，不想吃包子。",
+     "pinyin": "Māma, wǒ xiǎng chī mǐfàn, bù xiǎng chī bāozi.",
+     "vi": "Mẹ ơi, con muốn ăn cơm, không muốn ăn bánh bao."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "好的。我们怎么去？",
+     "pinyin": "Hǎo de. Wǒmen zěnme qù?",
+     "vi": "Được rồi. Chúng ta đi bằng gì?"
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "坐出租车去。",
+     "pinyin": "Zuò chūzūchē qù.",
+     "vi": "Đi taxi."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "刘小明",
+      "voice": "c",
+      "zh": "妈妈，我们中午吃什么？",
+      "pinyin": "Māma, wǒmen zhōngwǔ chī shénme?",
+      "vi": "Mẹ ơi, trưa nay mình ăn gì ạ?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "吃饺子，好吗？",
+      "pinyin": "Chī jiǎozi, hǎo ma?",
+      "vi": "Ăn sủi cảo, được không con?"
+     },
+     {
+      "speaker": "刘小明",
+      "voice": "c",
+      "zh": "我想吃面条儿。",
+      "pinyin": "Wǒ xiǎng chī miàntiáor.",
+      "vi": "Con muốn ăn mì."
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "好的，我们去饭店吃面条儿。",
+      "pinyin": "Hǎo de, wǒmen qù fàndiàn chī miàntiáor.",
+      "vi": "Được, mình đến nhà hàng ăn mì nhé."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 53
+   }
+  },
+  {
+   "id": "hsk1-d07-1",
+   "lesson": 7,
+   "no": 1,
+   "title_vi": "Bây giờ là mấy giờ?",
+   "book_page": 46,
+   "setting": "phone",
+   "scene_zh": "白家月和安妮在打电话。",
+   "scene_vi": "Bạch Gia Nguyệt và Annie đang nói chuyện điện thoại.",
+   "speakers": [
+    "白家月",
+    "安妮"
+   ],
+   "lines": [
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "现在几点？",
+     "pinyin": "Xiànzài jǐ diǎn?",
+     "vi": "Bây giờ là mấy giờ?"
+    },
+    {
+     "speaker": "安妮",
+     "voice": "f",
+     "zh": "早上八点四十。",
+     "pinyin": "Zǎoshang bā diǎn sìshí.",
+     "vi": "Tám giờ bốn mươi sáng."
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "我上午十点十分有课。",
+     "pinyin": "Wǒ shàngwǔ shí diǎn shí fēn yǒu kè.",
+     "vi": "Mười giờ mười phút sáng nay mình có tiết học."
+    },
+    {
+     "speaker": "安妮",
+     "voice": "f",
+     "zh": "好的，我们下午两点见吧。",
+     "pinyin": "Hǎo de, wǒmen xiàwǔ liǎng diǎn jiàn ba.",
+     "vi": "Được, vậy hai giờ chiều chúng ta gặp nhé."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "现在几点？",
+      "pinyin": "Xiànzài jǐ diǎn?",
+      "vi": "Bây giờ là mấy giờ?"
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "现在下午三点半。",
+      "pinyin": "Xiànzài xiàwǔ sān diǎn bàn.",
+      "vi": "Bây giờ là ba giờ rưỡi chiều."
+     },
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "我们四点见吧。",
+      "pinyin": "Wǒmen sì diǎn jiàn ba.",
+      "vi": "Bốn giờ chúng ta gặp nhau nhé."
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "好的，四点见！",
+      "pinyin": "Hǎo de, sì diǎn jiàn!",
+      "vi": "Được, bốn giờ gặp nhé!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 61
+   }
+  },
+  {
+   "id": "hsk1-d07-2",
+   "lesson": 7,
+   "no": 2,
+   "title_vi": "Đi xem phim không?",
+   "book_page": 48,
+   "setting": "campus",
+   "scene_zh": "在校园里，李文遇到白家月。",
+   "scene_vi": "Trong khuôn viên trường, Lý Văn gặp Bạch Gia Nguyệt.",
+   "speakers": [
+    "李文",
+    "白家月"
+   ],
+   "lines": [
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "下午我想去电影院看电影，你去吗？",
+     "pinyin": "Xiàwǔ wǒ xiǎng qù diànyǐngyuàn kàn diànyǐng, nǐ qù ma?",
+     "vi": "Chiều nay mình muốn đi rạp xem phim, bạn đi không?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "我不想去，下午还有事。",
+     "pinyin": "Wǒ bù xiǎng qù, xiàwǔ hái yǒu shì.",
+     "vi": "Mình không đi đâu, chiều nay mình còn có việc."
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "好的。明天呢？",
+     "pinyin": "Hǎo de. Míngtiān ne?",
+     "vi": "Ừ. Thế ngày mai thì sao?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "我明天下午两点还上课呢，四点半下课。",
+     "pinyin": "Wǒ míngtiān xiàwǔ liǎng diǎn hái shàngkè ne, sì diǎn bàn xiàkè.",
+     "vi": "Hai giờ chiều mai mình còn có tiết học, bốn giờ rưỡi mới tan."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "明天上午你有课吗？",
+      "pinyin": "Míngtiān shàngwǔ nǐ yǒu kè ma?",
+      "vi": "Sáng mai bạn có tiết học không?"
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "有，我九点上课，十一点下课。",
+      "pinyin": "Yǒu, wǒ jiǔ diǎn shàngkè, shíyī diǎn xiàkè.",
+      "vi": "Có, mình vào học lúc chín giờ, mười một giờ tan."
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "下午我们去超市吧。",
+      "pinyin": "Xiàwǔ wǒmen qù chāoshì ba.",
+      "vi": "Chiều mình đi siêu thị nhé."
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "好的。",
+      "pinyin": "Hǎo de.",
+      "vi": "Được."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 63
+   }
+  },
+  {
+   "id": "hsk1-d07-3",
+   "lesson": 7,
+   "no": 3,
+   "title_vi": "Anh đang ở đâu?",
+   "book_page": 50,
+   "setting": "phone",
+   "scene_zh": "王一雪在办公室给刘明打电话。",
+   "scene_vi": "Vương Nhất Tuyết ở văn phòng gọi điện cho Lưu Minh.",
+   "speakers": [
+    "王一雪",
+    "刘明"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "喂，你在哪儿呢？",
+     "pinyin": "Wèi, nǐ zài nǎr ne?",
+     "vi": "A lô, anh đang ở đâu đấy?"
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "我在家里呢。",
+     "pinyin": "Wǒ zài jiā li ne.",
+     "vi": "Anh đang ở nhà."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "我晚上六点半下班。",
+     "pinyin": "Wǒ wǎnshang liù diǎn bàn xiàbān.",
+     "vi": "Sáu rưỡi tối em tan làm."
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "我八点去医院上班。",
+     "pinyin": "Wǒ bā diǎn qù yīyuàn shàngbān.",
+     "vi": "Tám giờ anh đến bệnh viện làm việc."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "好的，你去店里买些菜吧。",
+     "pinyin": "Hǎo de, nǐ qù diàn li mǎi xiē cài ba.",
+     "vi": "Vâng, anh ra cửa hàng mua ít rau nhé."
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "好，我十分钟后去。",
+     "pinyin": "Hǎo, wǒ shí fēnzhōng hòu qù.",
+     "vi": "Được, mười phút nữa anh đi."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "喂，你在哪儿呢？",
+      "pinyin": "Wèi, nǐ zài nǎr ne?",
+      "vi": "A lô, em đang ở đâu đấy?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我在公司呢。",
+      "pinyin": "Wǒ zài gōngsī ne.",
+      "vi": "Em đang ở công ty."
+     },
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "你几点下班？",
+      "pinyin": "Nǐ jǐ diǎn xiàbān?",
+      "vi": "Mấy giờ em tan làm?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我晚上七点下班。",
+      "pinyin": "Wǒ wǎnshang qī diǎn xiàbān.",
+      "vi": "Bảy giờ tối em tan làm."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 65
+   }
+  },
+  {
+   "id": "hsk1-d08-1",
+   "lesson": 8,
+   "no": 1,
+   "title_vi": "Chú mèo nhỏ",
+   "book_page": 55,
+   "setting": "home",
+   "scene_zh": "在王一飞家，白家月和陈天中来做客。",
+   "scene_vi": "Ở nhà Vương Nhất Phi, Bạch Gia Nguyệt và Trần Thiên Trung đến chơi.",
+   "speakers": [
+    "白家月",
+    "陈天中"
+   ],
+   "lines": [
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "房间外有一只小猫。",
+     "pinyin": "Fángjiān wài yǒu yì zhī xiǎo māo.",
+     "vi": "Ngoài phòng có một chú mèo nhỏ."
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "我没看见，它在哪儿呢？",
+     "pinyin": "Wǒ méi kànjiàn, tā zài nǎr ne?",
+     "vi": "Mình không thấy, nó ở đâu vậy?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "它在桌子下呢。",
+     "pinyin": "Tā zài zhuōzi xià ne.",
+     "vi": "Nó đang ở dưới gầm bàn ấy."
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "这只小猫真漂亮！",
+     "pinyin": "Zhè zhī xiǎo māo zhēn piàoliang!",
+     "vi": "Chú mèo nhỏ này đẹp quá!"
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "我的手机在哪儿呢？",
+      "pinyin": "Wǒ de shǒujī zài nǎr ne?",
+      "vi": "Điện thoại của mình đâu rồi nhỉ?"
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "你的手机在桌子上呢。",
+      "pinyin": "Nǐ de shǒujī zài zhuōzi shang ne.",
+      "vi": "Điện thoại của bạn ở trên bàn ấy."
+     },
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "我的书呢？",
+      "pinyin": "Wǒ de shū ne?",
+      "vi": "Còn sách của mình?"
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "你的书在椅子下。",
+      "pinyin": "Nǐ de shū zài yǐzi xià.",
+      "vi": "Sách của bạn ở dưới ghế."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 70
+   }
+  },
+  {
+   "id": "hsk1-d08-2",
+   "lesson": 8,
+   "no": 2,
+   "title_vi": "Chúng ta gặp ở đâu?",
+   "book_page": 56,
+   "setting": "phone",
+   "scene_zh": "在教室里，下课后，白家月给李文打电话。",
+   "scene_vi": "Trong lớp học, sau giờ học, Bạch Gia Nguyệt gọi điện cho Lý Văn.",
+   "speakers": [
+    "白家月",
+    "李文"
+   ],
+   "lines": [
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "我们在哪儿见呢？",
+     "pinyin": "Wǒmen zài nǎr jiàn ne?",
+     "vi": "Chúng ta gặp nhau ở đâu nhỉ?"
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "在学校书店前见吧。",
+     "pinyin": "Zài xuéxiào shūdiàn qián jiàn ba.",
+     "vi": "Gặp ở trước hiệu sách của trường nhé."
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "好的。下午两点你能到吗？",
+     "pinyin": "Hǎo de. Xiàwǔ liǎng diǎn nǐ néng dào ma?",
+     "vi": "Được. Hai giờ chiều bạn đến được không?"
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "我能到。我在学校吃午饭。",
+     "pinyin": "Wǒ néng dào. Wǒ zài xuéxiào chī wǔfàn.",
+     "vi": "Mình đến được. Mình ăn trưa ở trường."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "我们在哪儿见呢？",
+      "pinyin": "Wǒmen zài nǎr jiàn ne?",
+      "vi": "Chúng ta gặp nhau ở đâu nhỉ?"
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "在超市外边见吧。",
+      "pinyin": "Zài chāoshì wàibian jiàn ba.",
+      "vi": "Gặp ở bên ngoài siêu thị nhé."
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "好的。你几点能到？",
+      "pinyin": "Hǎo de. Nǐ jǐ diǎn néng dào?",
+      "vi": "Được. Mấy giờ bạn đến được?"
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "我三点能到。",
+      "pinyin": "Wǒ sān diǎn néng dào.",
+      "vi": "Ba giờ mình đến được."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 71
+   }
+  },
+  {
+   "id": "hsk1-d08-3",
+   "lesson": 8,
+   "no": 3,
+   "title_vi": "Gia đình có hai bác sĩ",
+   "book_page": 58,
+   "setting": "hospital",
+   "scene_zh": "在医院里，刘明和同事胡医生在聊天儿。",
+   "scene_vi": "Trong bệnh viện, Lưu Minh trò chuyện với bác sĩ Hồ, đồng nghiệp của anh.",
+   "speakers": [
+    "刘明",
+    "胡医生"
+   ],
+   "lines": [
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "小胡，还没吃饭呢？",
+     "pinyin": "Xiǎo Hú, hái méi chī fàn ne?",
+     "vi": "Tiểu Hồ, vẫn chưa ăn cơm à?"
+    },
+    {
+     "speaker": "胡医生",
+     "voice": "m",
+     "zh": "没吃呢。",
+     "pinyin": "Méi chī ne.",
+     "vi": "Chưa ăn anh ạ."
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "大医院病人多，医生非常忙。",
+     "pinyin": "Dà yīyuàn bìngrén duō, yīshēng fēicháng máng.",
+     "vi": "Bệnh viện lớn bệnh nhân đông, bác sĩ rất bận."
+    },
+    {
+     "speaker": "胡医生",
+     "voice": "m",
+     "zh": "是的。我爸爸也在医院工作，他也非常忙。",
+     "pinyin": "Shì de. Wǒ bàba yě zài yīyuàn gōngzuò, tā yě fēicháng máng.",
+     "vi": "Vâng. Bố em cũng làm ở bệnh viện, bố em cũng rất bận."
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "你家有两个医生？",
+     "pinyin": "Nǐ jiā yǒu liǎng gè yīshēng?",
+     "vi": "Nhà em có hai bác sĩ à?"
+    },
+    {
+     "speaker": "胡医生",
+     "voice": "m",
+     "zh": "对。",
+     "pinyin": "Duì.",
+     "vi": "Vâng ạ."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "胡医生",
+      "voice": "m",
+      "zh": "你爸爸在哪儿工作？",
+      "pinyin": "Nǐ bàba zài nǎr gōngzuò?",
+      "vi": "Bố anh làm việc ở đâu?"
+     },
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "我爸爸在学校工作，他是老师。",
+      "pinyin": "Wǒ bàba zài xuéxiào gōngzuò, tā shì lǎoshī.",
+      "vi": "Bố anh làm ở trường học, ông là giáo viên."
+     },
+     {
+      "speaker": "胡医生",
+      "voice": "m",
+      "zh": "他忙吗？",
+      "pinyin": "Tā máng ma?",
+      "vi": "Bác ấy có bận không?"
+     },
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "他不太忙。",
+      "pinyin": "Tā bú tài máng.",
+      "vi": "Ông không bận lắm."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 73
+   }
+  },
+  {
+   "id": "hsk1-d09-1",
+   "lesson": 9,
+   "no": 1,
+   "title_vi": "Hẹn đi xem phim",
+   "book_page": 62,
+   "setting": "campus",
+   "scene_zh": "在校园里，李文和白家月在聊天儿。",
+   "scene_vi": "Trong khuôn viên trường, Lý Văn và Bạch Gia Nguyệt đang trò chuyện.",
+   "speakers": [
+    "李文",
+    "白家月"
+   ],
+   "lines": [
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "学校前边有一家电影院。",
+     "pinyin": "Xuéxiào qiánbian yǒu yì jiā diànyǐngyuàn.",
+     "vi": "Phía trước trường có một rạp chiếu phim."
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "对。我们晚上去那个电影院看电影吧。",
+     "pinyin": "Duì. Wǒmen wǎnshang qù nàge diànyǐngyuàn kàn diànyǐng ba.",
+     "vi": "Đúng rồi. Tối nay chúng mình đến rạp đó xem phim nhé."
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "好！我们七点在电影院外边见，好吗？",
+     "pinyin": "Hǎo! Wǒmen qī diǎn zài diànyǐngyuàn wàibian jiàn, hǎo ma?",
+     "vi": "Hay quá! Bảy giờ chúng mình gặp nhau ở ngoài rạp, được không?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "好的，晚上七点见！",
+     "pinyin": "Hǎo de, wǎnshang qī diǎn jiàn!",
+     "vi": "Được, bảy giờ tối gặp nhé!"
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "学校后边有一家超市。",
+      "pinyin": "Xuéxiào hòubian yǒu yì jiā chāoshì.",
+      "vi": "Phía sau trường có một siêu thị."
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "我们下午去那个超市买东西吧。",
+      "pinyin": "Wǒmen xiàwǔ qù nàge chāoshì mǎi dōngxi ba.",
+      "vi": "Chiều nay chúng mình đến siêu thị đó mua đồ nhé."
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "好！我们三点在学校外边见。",
+      "pinyin": "Hǎo! Wǒmen sān diǎn zài xuéxiào wàibian jiàn.",
+      "vi": "Được! Ba giờ chúng mình gặp ở bên ngoài trường."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 77
+   }
+  },
+  {
+   "id": "hsk1-d09-2",
+   "lesson": 9,
+   "no": 2,
+   "title_vi": "Sách của ai?",
+   "book_page": 63,
+   "setting": "classroom",
+   "scene_zh": "在教室里，下课后，白家月和陈天中在对话。",
+   "scene_vi": "Trong lớp học, sau giờ học, Bạch Gia Nguyệt và Trần Thiên Trung nói chuyện với nhau.",
+   "speakers": [
+    "白家月",
+    "陈天中"
+   ],
+   "lines": [
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "椅子上有一本中文书，那是谁的书？",
+     "pinyin": "Yǐzi shang yǒu yì běn Zhōngwén shū, nà shì shuí de shū?",
+     "vi": "Trên ghế có một quyển sách tiếng Trung, đó là sách của ai vậy?"
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "是我的书，谢谢。这是我的第二本中文书。",
+     "pinyin": "Shì wǒ de shū, xièxie. Zhè shì wǒ de dì èr běn Zhōngwén shū.",
+     "vi": "Là sách của mình, cảm ơn bạn. Đây là quyển sách tiếng Trung thứ hai của mình."
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "不客气。你明天上午在哪儿？",
+     "pinyin": "Bú kèqi. Nǐ míngtiān shàngwǔ zài nǎr?",
+     "vi": "Không có gì. Sáng mai bạn ở đâu?"
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "我明天上午在学校学习。",
+     "pinyin": "Wǒ míngtiān shàngwǔ zài xuéxiào xuéxí.",
+     "vi": "Sáng mai mình học ở trường."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "桌子上有一个手机，那是谁的手机？",
+      "pinyin": "Zhuōzi shang yǒu yí gè shǒujī, nà shì shuí de shǒujī?",
+      "vi": "Trên bàn có một chiếc điện thoại, đó là điện thoại của ai vậy?"
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "是我的手机，谢谢！",
+      "pinyin": "Shì wǒ de shǒujī, xièxie!",
+      "vi": "Là điện thoại của mình, cảm ơn bạn!"
+     },
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "不客气。",
+      "pinyin": "Bú kèqi.",
+      "vi": "Không có gì."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 78
+   }
+  },
+  {
+   "id": "hsk1-d09-3",
+   "lesson": 9,
+   "no": 3,
+   "title_vi": "Thứ bảy bạn làm gì?",
+   "book_page": 65,
+   "setting": "office",
+   "scene_zh": "在办公室里，休息时，王一雪和杨同乐谈论周末生活。",
+   "scene_vi": "Trong văn phòng, giờ nghỉ, Vương Nhất Tuyết và Dương Đồng Lạc nói về cuối tuần.",
+   "speakers": [
+    "王一雪",
+    "杨同乐"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "明天星期六，你做什么？",
+     "pinyin": "Míngtiān Xīngqīliù, nǐ zuò shénme?",
+     "vi": "Mai là thứ bảy, em làm gì?"
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "我白天在家里读书，晚上和朋友们去外边唱歌。",
+     "pinyin": "Wǒ báitiān zài jiā li dúshū, wǎnshang hé péngyoumen qù wàibian chàng gē.",
+     "vi": "Ban ngày em ở nhà đọc sách, buổi tối đi hát với bạn bè."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "你唱歌很好听。",
+     "pinyin": "Nǐ chàng gē hěn hǎotīng.",
+     "vi": "Em hát hay lắm."
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "谢谢！您星期六做什么？",
+     "pinyin": "Xièxie! Nín Xīngqīliù zuò shénme?",
+     "vi": "Cảm ơn chị! Thứ bảy chị làm gì ạ?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "我在家里做饭、看电视，和孩子们、小狗玩。",
+     "pinyin": "Wǒ zài jiā li zuò fàn, kàn diànshì, hé háizimen, xiǎo gǒu wán.",
+     "vi": "Chị ở nhà nấu cơm, xem ti vi, chơi với bọn trẻ và con chó nhỏ."
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "我也有一只小狗。",
+     "pinyin": "Wǒ yě yǒu yì zhī xiǎo gǒu.",
+     "vi": "Em cũng có một con chó nhỏ."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "星期天你做什么？",
+      "pinyin": "Xīngqītiān nǐ zuò shénme?",
+      "vi": "Chủ nhật em làm gì?"
+     },
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "我和朋友们去看电影。您呢？",
+      "pinyin": "Wǒ hé péngyoumen qù kàn diànyǐng. Nín ne?",
+      "vi": "Em đi xem phim với bạn bè. Còn chị?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我在家里休息。",
+      "pinyin": "Wǒ zài jiā li xiūxi.",
+      "vi": "Chị ở nhà nghỉ ngơi."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 80
+   }
+  },
+  {
+   "id": "hsk1-d10-1",
+   "lesson": 10,
+   "no": 1,
+   "title_vi": "Mua cốc",
+   "book_page": 71,
+   "setting": "shop",
+   "scene_zh": "在一家小店，王一雪在买杯子。",
+   "scene_vi": "Ở một cửa hàng nhỏ, Vương Nhất Tuyết đang mua cốc.",
+   "speakers": [
+    "王一雪",
+    "售货员"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "请问，有杯子吗？",
+     "pinyin": "Qǐngwèn, yǒu bēizi ma?",
+     "vi": "Cho tôi hỏi, có cốc không?"
+    },
+    {
+     "speaker": "售货员",
+     "voice": "f",
+     "zh": "有，杯子在这边。",
+     "pinyin": "Yǒu, bēizi zài zhèbiān.",
+     "vi": "Có ạ, cốc ở bên này."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "多少钱一个？",
+     "pinyin": "Duōshao qián yí gè?",
+     "vi": "Bao nhiêu tiền một cái?"
+    },
+    {
+     "speaker": "售货员",
+     "voice": "f",
+     "zh": "这些五块钱一个，那些十块钱一个。",
+     "pinyin": "Zhèxiē wǔ kuài qián yí gè, nàxiē shí kuài qián yí gè.",
+     "vi": "Những cái này năm đồng một cái, những cái kia mười đồng một cái."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "我买这个吧。",
+     "pinyin": "Wǒ mǎi zhège ba.",
+     "vi": "Tôi lấy cái này nhé."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "请问，有椅子吗？",
+      "pinyin": "Qǐngwèn, yǒu yǐzi ma?",
+      "vi": "Cho tôi hỏi, có ghế không?"
+     },
+     {
+      "speaker": "售货员",
+      "voice": "f",
+      "zh": "有，椅子在那边。",
+      "pinyin": "Yǒu, yǐzi zài nàbiān.",
+      "vi": "Có ạ, ghế ở bên kia."
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "多少钱一个？",
+      "pinyin": "Duōshao qián yí gè?",
+      "vi": "Bao nhiêu tiền một cái?"
+     },
+     {
+      "speaker": "售货员",
+      "voice": "f",
+      "zh": "一百块钱一个。",
+      "pinyin": "Yìbǎi kuài qián yí gè.",
+      "vi": "Một trăm đồng một cái."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 86
+   }
+  },
+  {
+   "id": "hsk1-d10-2",
+   "lesson": 10,
+   "no": 2,
+   "title_vi": "Mua táo",
+   "book_page": 72,
+   "setting": "market",
+   "scene_zh": "在菜市场，王一雪在买水果。",
+   "scene_vi": "Ở chợ, Vương Nhất Tuyết đang mua hoa quả.",
+   "speakers": [
+    "王一雪",
+    "售货员"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "这儿的水果真不少！",
+     "pinyin": "Zhèr de shuǐguǒ zhēn bù shǎo!",
+     "vi": "Hoa quả ở đây nhiều thật!"
+    },
+    {
+     "speaker": "售货员",
+     "voice": "f",
+     "zh": "您想买什么？",
+     "pinyin": "Nín xiǎng mǎi shénme?",
+     "vi": "Chị muốn mua gì ạ?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "我想买两斤苹果。",
+     "pinyin": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+     "vi": "Tôi muốn mua hai cân táo."
+    },
+    {
+     "speaker": "售货员",
+     "voice": "f",
+     "zh": "苹果三块五一斤。这些七块二，七块钱吧。",
+     "pinyin": "Píngguǒ sān kuài wǔ yì jīn. Zhèxiē qī kuài èr, qī kuài qián ba.",
+     "vi": "Táo ba đồng rưỡi một cân. Chỗ này bảy đồng hai, chị trả bảy đồng thôi."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "好的，这儿的苹果真便宜！",
+     "pinyin": "Hǎo de, zhèr de píngguǒ zhēn piányi!",
+     "vi": "Được, táo ở đây rẻ thật!"
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "这些苹果多少钱一斤？",
+      "pinyin": "Zhèxiē píngguǒ duōshao qián yì jīn?",
+      "vi": "Chỗ táo này bao nhiêu tiền một cân?"
+     },
+     {
+      "speaker": "售货员",
+      "voice": "f",
+      "zh": "五块钱一斤。您要几斤？",
+      "pinyin": "Wǔ kuài qián yì jīn. Nín yào jǐ jīn?",
+      "vi": "Năm đồng một cân. Chị lấy mấy cân?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我要一斤。太贵了！",
+      "pinyin": "Wǒ yào yì jīn. Tài guì le!",
+      "vi": "Tôi lấy một cân. Đắt quá!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 87
+   }
+  },
+  {
+   "id": "hsk1-d10-3",
+   "lesson": 10,
+   "no": 3,
+   "title_vi": "Mua quần áo cho con",
+   "book_page": 74,
+   "setting": "mall",
+   "scene_zh": "在商场里，刘明和王一雪在给孩子买衣服。",
+   "scene_vi": "Trong trung tâm thương mại, Lưu Minh và Vương Nhất Tuyết đang mua quần áo cho con.",
+   "speakers": [
+    "王一雪",
+    "刘明"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "这家商店衣服真多！这件一百元，怎么样？",
+     "pinyin": "Zhè jiā shāngdiàn yīfu zhēn duō! Zhè jiàn yìbǎi yuán, zěnmeyàng?",
+     "vi": "Cửa hàng này nhiều quần áo thật! Cái này một trăm tệ, anh thấy thế nào?"
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "好看，也不贵。",
+     "pinyin": "Hǎokàn, yě bú guì.",
+     "vi": "Đẹp, mà cũng không đắt."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "小雪能穿，买一件吧。",
+     "pinyin": "Xiǎoxuě néng chuān, mǎi yí jiàn ba.",
+     "vi": "Tiểu Tuyết mặc được, mua một cái nhé."
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "好的。小明能穿吗？",
+     "pinyin": "Hǎo de. Xiǎomíng néng chuān ma?",
+     "vi": "Được. Tiểu Minh mặc được không?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "不能。这些是女孩子穿的衣服，男孩子的衣服在那儿。",
+     "pinyin": "Bù néng. Zhèxiē shì nǚ háizi chuān de yīfu, nán háizi de yīfu zài nàr.",
+     "vi": "Không được. Đây là quần áo con gái, quần áo con trai ở đằng kia."
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "好的。",
+     "pinyin": "Hǎo de.",
+     "vi": "Ừ."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "这件衣服怎么样？",
+      "pinyin": "Zhè jiàn yīfu zěnmeyàng?",
+      "vi": "Chiếc áo này thế nào?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "很好看，多少钱？",
+      "pinyin": "Hěn hǎokàn, duōshao qián?",
+      "vi": "Đẹp lắm, bao nhiêu tiền?"
+     },
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "两百元。",
+      "pinyin": "Liǎngbǎi yuán.",
+      "vi": "Hai trăm tệ."
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "太贵了，不买了。",
+      "pinyin": "Tài guì le, bù mǎi le.",
+      "vi": "Đắt quá, thôi không mua nữa."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 89
+   }
+  },
+  {
+   "id": "hsk1-d11-1",
+   "lesson": 11,
+   "no": 1,
+   "title_vi": "Bao giờ em đến?",
+   "book_page": 79,
+   "setting": "phone",
+   "scene_zh": "在路上，李文在找饭店，王一飞给他打电话。",
+   "scene_vi": "Trên đường, Lý Văn đang tìm nhà hàng thì cô Vương Nhất Phi gọi điện.",
+   "speakers": [
+    "王一飞",
+    "李文"
+   ],
+   "lines": [
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "喂，李文，你什么时候能到饭店？",
+     "pinyin": "Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?",
+     "vi": "A lô, Lý Văn, bao giờ em đến được nhà hàng?"
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "还不知道，正在找呢。它是不是在超市后边？",
+     "pinyin": "Hái bú zhīdào, zhèngzài zhǎo ne. Tā shì bu shì zài chāoshì hòubian?",
+     "vi": "Em chưa biết ạ, em đang tìm. Có phải nó ở sau siêu thị không ạ?"
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "是的。你开车没开车？",
+     "pinyin": "Shì de. Nǐ kāichē méi kāichē?",
+     "vi": "Đúng rồi. Em có lái xe không?"
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "我没开车，坐车呢。",
+     "pinyin": "Wǒ méi kāichē, zuò chē ne.",
+     "vi": "Em không lái xe, em đang đi xe ạ."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "王老师，您什么时候能到学校？",
+      "pinyin": "Wáng lǎoshī, nín shénme shíhou néng dào xuéxiào?",
+      "vi": "Cô Vương ơi, bao giờ cô đến trường được ạ?"
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "十点能到。你在学校吗？",
+      "pinyin": "Shí diǎn néng dào. Nǐ zài xuéxiào ma?",
+      "vi": "Mười giờ cô đến được. Em đang ở trường à?"
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "是的，我在书店前边。",
+      "pinyin": "Shì de, wǒ zài shūdiàn qiánbian.",
+      "vi": "Vâng ạ, em đang ở trước hiệu sách."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 94
+   }
+  },
+  {
+   "id": "hsk1-d11-2",
+   "lesson": 11,
+   "no": 2,
+   "title_vi": "Em vẫn đang học đại học à?",
+   "book_page": 80,
+   "setting": "restaurant",
+   "scene_zh": "在饭店里，王一飞和李文见面后聊天儿。",
+   "scene_vi": "Trong nhà hàng, cô Vương Nhất Phi và Lý Văn gặp nhau và trò chuyện.",
+   "speakers": [
+    "王一飞",
+    "李文"
+   ],
+   "lines": [
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "你还在读大学吗？",
+     "pinyin": "Nǐ hái zài dú dàxué ma?",
+     "vi": "Em vẫn đang học đại học à?"
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "对，我读大学呢，还是大学生。",
+     "pinyin": "Duì, wǒ dú dàxué ne, hái shì dàxuéshēng.",
+     "vi": "Vâng, em đang học đại học, vẫn là sinh viên ạ."
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "你们学习忙不忙？",
+     "pinyin": "Nǐmen xuéxí máng bu máng?",
+     "vi": "Các em học có bận không?"
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "非常忙，我学医，我们的课很多。",
+     "pinyin": "Fēicháng máng, wǒ xué yī, wǒmen de kè hěn duō.",
+     "vi": "Rất bận ạ, em học y, chúng em có rất nhiều tiết học."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "王老师，您忙不忙？",
+      "pinyin": "Wáng lǎoshī, nín máng bu máng?",
+      "vi": "Cô Vương ơi, cô có bận không ạ?"
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "很忙，我的学生很多。",
+      "pinyin": "Hěn máng, wǒ de xuéshēng hěn duō.",
+      "vi": "Bận lắm, cô có rất nhiều học sinh."
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "您明天休息吗？",
+      "pinyin": "Nín míngtiān xiūxi ma?",
+      "vi": "Ngày mai cô có nghỉ không ạ?"
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "不休息，我明天也上课。",
+      "pinyin": "Bù xiūxi, wǒ míngtiān yě shàngkè.",
+      "vi": "Không nghỉ, ngày mai cô cũng có tiết dạy."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 95
+   }
+  },
+  {
+   "id": "hsk1-d11-3",
+   "lesson": 11,
+   "no": 3,
+   "title_vi": "Em trai dậy chưa?",
+   "book_page": 82,
+   "setting": "home",
+   "scene_zh": "星期六早上，刘明要去医院加班，出门前和女儿对话。",
+   "scene_vi": "Sáng thứ bảy, Lưu Minh phải đến bệnh viện làm thêm, trước khi ra khỏi nhà anh nói chuyện với con gái.",
+   "speakers": [
+    "刘明",
+    "刘小雪"
+   ],
+   "lines": [
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "弟弟起床没起床呢？",
+     "pinyin": "Dìdi qǐchuáng méi qǐchuáng ne?",
+     "vi": "Em trai dậy chưa con?"
+    },
+    {
+     "speaker": "刘小雪",
+     "voice": "c",
+     "zh": "没起床呢，还在睡觉。",
+     "pinyin": "Méi qǐchuáng ne, hái zài shuìjiào.",
+     "vi": "Chưa dậy ạ, em vẫn đang ngủ."
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "还睡呢？他今天去不去那里？",
+     "pinyin": "Hái shuì ne? Tā jīntiān qù bu qù nàli?",
+     "vi": "Vẫn ngủ à? Hôm nay em có đến đó không?"
+    },
+    {
+     "speaker": "刘小雪",
+     "voice": "c",
+     "zh": "去哪里？",
+     "pinyin": "Qù nǎli?",
+     "vi": "Đến đâu ạ?"
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "去超市。",
+     "pinyin": "Qù chāoshì.",
+     "vi": "Đến siêu thị."
+    },
+    {
+     "speaker": "刘小雪",
+     "voice": "c",
+     "zh": "我昨天问他，他对我说，他不去，他今天要和小朋友玩。",
+     "pinyin": "Wǒ zuótiān wèn tā, tā duì wǒ shuō, tā bú qù, tā jīntiān yào hé xiǎopéngyǒu wán.",
+     "vi": "Hôm qua con hỏi em rồi, em nói với con là em không đi, hôm nay em muốn chơi với các bạn nhỏ."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "小雪起床没起床？",
+      "pinyin": "Xiǎoxuě qǐchuáng méi qǐchuáng?",
+      "vi": "Tiểu Tuyết dậy chưa?"
+     },
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "起床了，她在看书呢。",
+      "pinyin": "Qǐchuáng le, tā zài kàn shū ne.",
+      "vi": "Dậy rồi, con đang đọc sách."
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "小明呢？",
+      "pinyin": "Xiǎomíng ne?",
+      "vi": "Còn Tiểu Minh?"
+     },
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "小明还在睡觉呢。",
+      "pinyin": "Xiǎomíng hái zài shuìjiào ne.",
+      "vi": "Tiểu Minh vẫn đang ngủ."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 97
+   }
+  },
+  {
+   "id": "hsk1-d12-1",
+   "lesson": 12,
+   "no": 1,
+   "title_vi": "Thời tiết hôm nay thế nào?",
+   "book_page": 87,
+   "setting": "phone",
+   "scene_zh": "王一雪给王一飞打电话，询问王一飞那边的情况。",
+   "scene_vi": "Vương Nhất Tuyết gọi điện hỏi thăm tình hình bên chỗ Vương Nhất Phi.",
+   "speakers": [
+    "王一雪",
+    "王一飞"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "今天天气怎么样？",
+     "pinyin": "Jīntiān tiānqì zěnmeyàng?",
+     "vi": "Thời tiết hôm nay thế nào?"
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "这里的天不太好，下雨了。",
+     "pinyin": "Zhèli de tiān bú tài hǎo, xià yǔ le.",
+     "vi": "Thời tiết ở đây không đẹp lắm, trời mưa rồi."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "雨大吗？",
+     "pinyin": "Yǔ dà ma?",
+     "vi": "Mưa có to không?"
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "有点儿大，我觉得很冷。",
+     "pinyin": "Yǒudiǎnr dà, wǒ juéde hěn lěng.",
+     "vi": "Hơi to, em thấy lạnh lắm."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "你那儿天气怎么样？",
+      "pinyin": "Nǐ nàr tiānqì zěnmeyàng?",
+      "vi": "Thời tiết chỗ chị thế nào?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "今天很热。",
+      "pinyin": "Jīntiān hěn rè.",
+      "vi": "Hôm nay nóng lắm."
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "下雨了吗？",
+      "pinyin": "Xià yǔ le ma?",
+      "vi": "Có mưa không?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "没下雨。",
+      "pinyin": "Méi xià yǔ.",
+      "vi": "Không mưa."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 102
+   }
+  },
+  {
+   "id": "hsk1-d12-2",
+   "lesson": 12,
+   "no": 2,
+   "title_vi": "Hôm qua em ốm à?",
+   "book_page": 89,
+   "setting": "company",
+   "scene_zh": "在公司电梯里，王一雪和杨同乐在聊天儿。",
+   "scene_vi": "Trong thang máy công ty, Vương Nhất Tuyết và Dương Đồng Lạc đang trò chuyện.",
+   "speakers": [
+    "王一雪",
+    "杨同乐"
+   ],
+   "lines": [
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "昨天下雪了。",
+     "pinyin": "Zuótiān xià xuě le.",
+     "vi": "Hôm qua tuyết rơi đấy."
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "是的，太冷了。",
+     "pinyin": "Shì de, tài lěng le.",
+     "vi": "Vâng, lạnh quá ạ."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "你昨天没来公司，生病了？",
+     "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?",
+     "vi": "Hôm qua em không đến công ty, em bị ốm à?"
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "对，我昨天去医院看病了。",
+     "pinyin": "Duì, wǒ zuótiān qù yīyuàn kànbìng le.",
+     "vi": "Vâng, hôm qua em đi bệnh viện khám bệnh."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "您昨天去哪儿了？",
+      "pinyin": "Nín zuótiān qù nǎr le?",
+      "vi": "Hôm qua chị đi đâu thế ạ?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我去医院了，小明生病了。",
+      "pinyin": "Wǒ qù yīyuàn le, Xiǎomíng shēngbìng le.",
+      "vi": "Chị đến bệnh viện, Tiểu Minh bị ốm."
+     },
+     {
+      "speaker": "杨同乐",
+      "voice": "m",
+      "zh": "他现在怎么样？",
+      "pinyin": "Tā xiànzài zěnmeyàng?",
+      "vi": "Bây giờ cháu thế nào rồi ạ?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "他现在好了。",
+      "pinyin": "Tā xiànzài hǎo le.",
+      "vi": "Bây giờ cháu khỏe rồi."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 104
+   }
+  },
+  {
+   "id": "hsk1-d12-3",
+   "lesson": 12,
+   "no": 3,
+   "title_vi": "Đi khám bệnh",
+   "book_page": 90,
+   "setting": "hospital",
+   "scene_zh": "昨天在医院，医生给杨同乐看病。",
+   "scene_vi": "Hôm qua ở bệnh viện, bác sĩ khám bệnh cho Dương Đồng Lạc.",
+   "speakers": [
+    "杨同乐",
+    "胡医生"
+   ],
+   "lines": [
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "医生，我病了。",
+     "pinyin": "Yīshēng, wǒ bìng le.",
+     "vi": "Bác sĩ ơi, tôi bị ốm rồi."
+    },
+    {
+     "speaker": "胡医生",
+     "voice": "m",
+     "zh": "我看看。你觉得怎么样？",
+     "pinyin": "Wǒ kànkan. Nǐ juéde zěnmeyàng?",
+     "vi": "Để tôi xem nào. Anh thấy thế nào?"
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "我很冷。",
+     "pinyin": "Wǒ hěn lěng.",
+     "vi": "Tôi thấy rất lạnh."
+    },
+    {
+     "speaker": "胡医生",
+     "voice": "m",
+     "zh": "好的，吃一点儿药，今天休息半天吧。",
+     "pinyin": "Hǎo de, chī yìdiǎnr yào, jīntiān xiūxi bàn tiān ba.",
+     "vi": "Được rồi, uống chút thuốc, hôm nay nghỉ nửa ngày nhé."
+    },
+    {
+     "speaker": "杨同乐",
+     "voice": "m",
+     "zh": "好的。",
+     "pinyin": "Hǎo de.",
+     "vi": "Vâng ạ."
+    },
+    {
+     "speaker": "胡医生",
+     "voice": "m",
+     "zh": "回家后再喝些热水。",
+     "pinyin": "Huí jiā hòu zài hē xiē rè shuǐ.",
+     "vi": "Về nhà rồi uống thêm chút nước nóng."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "刘小明",
+      "voice": "c",
+      "zh": "医生，我不想吃药。",
+      "pinyin": "Yīshēng, wǒ bù xiǎng chī yào.",
+      "vi": "Bác sĩ ơi, cháu không muốn uống thuốc."
+     },
+     {
+      "speaker": "胡医生",
+      "voice": "m",
+      "zh": "吃一点儿药，多喝水，多休息。",
+      "pinyin": "Chī yìdiǎnr yào, duō hē shuǐ, duō xiūxi.",
+      "vi": "Uống một chút thuốc, uống nhiều nước, nghỉ ngơi nhiều vào."
+     },
+     {
+      "speaker": "刘小明",
+      "voice": "c",
+      "zh": "好的，谢谢医生！",
+      "pinyin": "Hǎo de, xièxie yīshēng!",
+      "vi": "Vâng, cháu cảm ơn bác sĩ!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 105
+   }
+  },
+  {
+   "id": "hsk1-d13-1",
+   "lesson": 13,
+   "no": 1,
+   "title_vi": "Em hỏi cô một câu được không?",
+   "book_page": 96,
+   "setting": "classroom",
+   "scene_zh": "在教室里，下课后，白家月问王老师问题。",
+   "scene_vi": "Trong lớp học, sau giờ học, Bạch Gia Nguyệt hỏi cô Vương.",
+   "speakers": [
+    "白家月",
+    "王一飞"
+   ],
+   "lines": [
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "王老师，我可以再问您一个问题吗？",
+     "pinyin": "Wáng lǎoshī, wǒ kěyǐ zài wèn nín yí gè wèntí ma?",
+     "vi": "Cô Vương ơi, em hỏi cô thêm một câu được không ạ?"
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "可以。你有什么问题？",
+     "pinyin": "Kěyǐ. Nǐ yǒu shénme wèntí?",
+     "vi": "Được. Em có câu hỏi gì?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "那个小店卖不卖手机？",
+     "pinyin": "Nàge xiǎo diàn mài bu mài shǒujī?",
+     "vi": "Cửa hàng nhỏ kia có bán điện thoại không ạ?"
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "我不知道。你可以打电话问一下。",
+     "pinyin": "Wǒ bú zhīdào. Nǐ kěyǐ dǎ diànhuà wèn yíxià.",
+     "vi": "Cô không biết. Em có thể gọi điện hỏi thử."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "老师，我可以坐这儿吗？",
+      "pinyin": "Lǎoshī, wǒ kěyǐ zuò zhèr ma?",
+      "vi": "Thưa cô, em ngồi đây được không ạ?"
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "可以，请坐。",
+      "pinyin": "Kěyǐ, qǐng zuò.",
+      "vi": "Được, em ngồi đi."
+     },
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "我可以问您一个问题吗？",
+      "pinyin": "Wǒ kěyǐ wèn nín yí gè wèntí ma?",
+      "vi": "Em hỏi cô một câu được không ạ?"
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "可以，你问吧。",
+      "pinyin": "Kěyǐ, nǐ wèn ba.",
+      "vi": "Được, em hỏi đi."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 111
+   }
+  },
+  {
+   "id": "hsk1-d13-2",
+   "lesson": 13,
+   "no": 2,
+   "title_vi": "Gọi đồ ăn sáng",
+   "book_page": 98,
+   "setting": "cafe",
+   "scene_zh": "在咖啡馆里，王一雪想吃早餐。",
+   "scene_vi": "Trong quán cà phê, Vương Nhất Tuyết muốn ăn sáng.",
+   "speakers": [
+    "服务员",
+    "王一雪"
+   ],
+   "lines": [
+    {
+     "speaker": "服务员",
+     "voice": "f",
+     "zh": "女士，请坐！您喝什么？",
+     "pinyin": "Nǚshì, qǐng zuò! Nín hē shénme?",
+     "vi": "Chị ơi, mời chị ngồi! Chị uống gì ạ?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "我看一下。请给我一杯牛奶。",
+     "pinyin": "Wǒ kàn yíxià. Qǐng gěi wǒ yì bēi niúnǎi.",
+     "vi": "Để tôi xem đã. Cho tôi một cốc sữa."
+    },
+    {
+     "speaker": "服务员",
+     "voice": "f",
+     "zh": "好的。您还要什么？",
+     "pinyin": "Hǎo de. Nín hái yào shénme?",
+     "vi": "Vâng ạ. Chị còn dùng gì nữa không?"
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "我还没吃早饭，再要这个面包和鸡蛋吧。",
+     "pinyin": "Wǒ hái méi chī zǎofàn, zài yào zhège miànbāo hé jīdàn ba.",
+     "vi": "Tôi chưa ăn sáng, lấy thêm bánh mì và trứng này nhé."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "服务员",
+      "voice": "f",
+      "zh": "先生，您喝什么？",
+      "pinyin": "Xiānsheng, nín hē shénme?",
+      "vi": "Anh ơi, anh uống gì ạ?"
+     },
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "请给我一杯茶。",
+      "pinyin": "Qǐng gěi wǒ yì bēi chá.",
+      "vi": "Cho tôi một cốc trà."
+     },
+     {
+      "speaker": "服务员",
+      "voice": "f",
+      "zh": "您还要什么？",
+      "pinyin": "Nín hái yào shénme?",
+      "vi": "Anh còn dùng gì nữa không ạ?"
+     },
+     {
+      "speaker": "刘明",
+      "voice": "m",
+      "zh": "不要了，谢谢。",
+      "pinyin": "Búyào le, xièxie.",
+      "vi": "Thôi, cảm ơn."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 113
+   }
+  },
+  {
+   "id": "hsk1-d13-3",
+   "lesson": 13,
+   "no": 3,
+   "title_vi": "Gọi sủi cảo",
+   "book_page": 99,
+   "setting": "restaurant",
+   "scene_zh": "在餐馆里，刘明在点餐。",
+   "scene_vi": "Trong nhà hàng, Lưu Minh đang gọi món.",
+   "speakers": [
+    "服务员",
+    "刘明"
+   ],
+   "lines": [
+    {
+     "speaker": "服务员",
+     "voice": "f",
+     "zh": "先生，请坐！您要什么？",
+     "pinyin": "Xiānsheng, qǐng zuò! Nín yào shénme?",
+     "vi": "Anh ơi, mời anh ngồi! Anh dùng gì ạ?"
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "我要一斤饺子。",
+     "pinyin": "Wǒ yào yì jīn jiǎozi.",
+     "vi": "Cho tôi một cân sủi cảo."
+    },
+    {
+     "speaker": "服务员",
+     "voice": "f",
+     "zh": "好的。一斤饺子40个。",
+     "pinyin": "Hǎo de. Yì jīn jiǎozi sìshí gè.",
+     "vi": "Vâng. Một cân sủi cảo là 40 cái.",
+     "say": "好的。一斤饺子四十个。"
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "40个太多了，我要一半吧。",
+     "pinyin": "Sìshí gè tài duō le, wǒ yào yíbàn ba.",
+     "vi": "40 cái nhiều quá, tôi lấy một nửa thôi.",
+     "say": "四十个太多了，我要一半吧。"
+    },
+    {
+     "speaker": "服务员",
+     "voice": "f",
+     "zh": "半斤20个。您想喝什么？",
+     "pinyin": "Bàn jīn èrshí gè. Nín xiǎng hē shénme?",
+     "vi": "Nửa cân là 20 cái. Anh muốn uống gì ạ?",
+     "say": "半斤二十个。您想喝什么？"
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "请给我一杯茶吧。",
+     "pinyin": "Qǐng gěi wǒ yì bēi chá ba.",
+     "vi": "Cho tôi một cốc trà nhé."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "服务员",
+      "voice": "f",
+      "zh": "女士，您要什么？",
+      "pinyin": "Nǚshì, nín yào shénme?",
+      "vi": "Chị ơi, chị dùng gì ạ?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "我要一些包子和一杯牛奶。",
+      "pinyin": "Wǒ yào yìxiē bāozi hé yì bēi niúnǎi.",
+      "vi": "Cho tôi ít bánh bao và một cốc sữa."
+     },
+     {
+      "speaker": "服务员",
+      "voice": "f",
+      "zh": "好的。您想喝茶吗？",
+      "pinyin": "Hǎo de. Nín xiǎng hē chá ma?",
+      "vi": "Vâng ạ. Chị có muốn uống trà không?"
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "不要了，谢谢。",
+      "pinyin": "Búyào le, xièxie.",
+      "vi": "Thôi, cảm ơn."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 114
+   }
+  },
+  {
+   "id": "hsk1-d14-1",
+   "lesson": 14,
+   "no": 1,
+   "title_vi": "Trên tàu hỏa",
+   "book_page": 104,
+   "setting": "train",
+   "scene_zh": "在教室里，下课后，白家月和陈天中在谈论上一次课外旅行。",
+   "scene_vi": "Trong lớp học, sau giờ học, Bạch Gia Nguyệt và Trần Thiên Trung nói về chuyến đi ngoại khóa lần trước.",
+   "speakers": [
+    "白家月",
+    "陈天中"
+   ],
+   "lines": [
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "你们上火车后看见王老师了吗？",
+     "pinyin": "Nǐmen shàng huǒchē hòu kànjiàn Wáng lǎoshī le ma?",
+     "vi": "Lên tàu rồi các bạn có thấy cô Vương không?"
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "没看见。中午车开后，有些人在看书，有些人睡觉了。",
+     "pinyin": "Méi kànjiàn. Zhōngwǔ chē kāi hòu, yǒuxiē rén zài kàn shū, yǒuxiē rén shuìjiào le.",
+     "vi": "Không thấy. Trưa tàu chạy rồi, có người đọc sách, có người ngủ."
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "你呢？",
+     "pinyin": "Nǐ ne?",
+     "vi": "Còn bạn?"
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "我看了一个电影。",
+     "pinyin": "Wǒ kànle yí gè diànyǐng.",
+     "vi": "Mình xem một bộ phim."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "昨天你去哪儿了？",
+      "pinyin": "Zuótiān nǐ qù nǎr le?",
+      "vi": "Hôm qua bạn đi đâu thế?"
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "我去了书店，买了两本书。",
+      "pinyin": "Wǒ qùle shūdiàn, mǎile liǎng běn shū.",
+      "vi": "Mình đến hiệu sách, mua hai quyển sách."
+     },
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "你看了吗？",
+      "pinyin": "Nǐ kàn le ma?",
+      "vi": "Bạn đọc chưa?"
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "我看了一本。",
+      "pinyin": "Wǒ kànle yì běn.",
+      "vi": "Mình đọc một quyển rồi."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 119
+   }
+  },
+  {
+   "id": "hsk1-d14-2",
+   "lesson": 14,
+   "no": 2,
+   "title_vi": "Các em biết viết chữ Hán chưa?",
+   "book_page": 106,
+   "setting": "classroom",
+   "scene_zh": "在课堂上，王一飞询问学生们的学习情况。",
+   "scene_vi": "Trên lớp, cô Vương Nhất Phi hỏi về tình hình học tập của các bạn.",
+   "speakers": [
+    "王一飞",
+    "白家月",
+    "陈天中"
+   ],
+   "lines": [
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "你们会说汉语了，也会写汉字了吗？",
+     "pinyin": "Nǐmen huì shuō Hànyǔ le, yě huì xiě Hànzì le ma?",
+     "vi": "Các em biết nói tiếng Trung rồi, cũng biết viết chữ Hán rồi chứ?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "我们都会写了。",
+     "pinyin": "Wǒmen dōu huì xiě le.",
+     "vi": "Chúng em đều biết viết rồi ạ."
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "老师，我听不见。",
+     "pinyin": "Lǎoshī, wǒ tīng bu jiàn.",
+     "vi": "Thưa cô, em không nghe thấy ạ."
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "请大家不要说话！请听老师的问题：你们都会写哪些汉字了？",
+     "pinyin": "Qǐng dàjiā búyào shuōhuà! Qǐng tīng lǎoshī de wèntí: nǐmen dōu huì xiě nǎxiē Hànzì le?",
+     "vi": "Mọi người đừng nói chuyện nữa! Hãy nghe câu hỏi của cô: các em đã biết viết những chữ Hán nào rồi?"
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "我会写这些字了，您看！",
+     "pinyin": "Wǒ huì xiě zhèxiē zì le, nín kàn!",
+     "vi": "Em biết viết những chữ này rồi, cô xem ạ!"
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "你们会写“学”字了吗？",
+      "pinyin": "Nǐmen huì xiě \"xué\" zì le ma?",
+      "vi": "Các em biết viết chữ “学” chưa?"
+     },
+     {
+      "speaker": "学生们",
+      "voice": "f",
+      "zh": "我们都会写了。",
+      "pinyin": "Wǒmen dōu huì xiě le.",
+      "vi": "Chúng em đều biết viết rồi ạ."
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "很好！请写一下。",
+      "pinyin": "Hěn hǎo! Qǐng xiě yíxià.",
+      "vi": "Rất tốt! Các em viết thử nhé."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 121
+   }
+  },
+  {
+   "id": "hsk1-d14-3",
+   "lesson": 14,
+   "no": 3,
+   "title_vi": "Các con đi học",
+   "book_page": 108,
+   "setting": "home",
+   "scene_zh": "在家里，刘明和王一雪在谈论孩子的升学情况。",
+   "scene_vi": "Ở nhà, Lưu Minh và Vương Nhất Tuyết nói về chuyện các con lên lớp.",
+   "speakers": [
+    "刘明",
+    "王一雪"
+   ],
+   "lines": [
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "明年女儿上中学。",
+     "pinyin": "Míngnián nǚ'ér shàng zhōngxué.",
+     "vi": "Sang năm con gái lên trung học rồi."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "对。儿子也上小学了。",
+     "pinyin": "Duì. Érzi yě shàng xiǎoxué le.",
+     "vi": "Vâng. Con trai cũng vào tiểu học rồi."
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "我们家有了一个中学生。",
+     "pinyin": "Wǒmen jiā yǒule yí gè zhōngxuéshēng.",
+     "vi": "Nhà mình có một học sinh trung học rồi."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "还有了一个小学生。",
+     "pinyin": "Hái yǒule yí gè xiǎoxuéshēng.",
+     "vi": "Còn có một học sinh tiểu học nữa."
+    },
+    {
+     "speaker": "刘明",
+     "voice": "m",
+     "zh": "上学后，他们都忙了。",
+     "pinyin": "Shàngxué hòu, tāmen dōu máng le.",
+     "vi": "Đi học rồi, các con đều bận rộn hơn."
+    },
+    {
+     "speaker": "王一雪",
+     "voice": "f",
+     "zh": "是的。太晚了，睡觉吧。",
+     "pinyin": "Shì de. Tài wǎn le, shuìjiào ba.",
+     "vi": "Đúng vậy. Muộn quá rồi, đi ngủ thôi."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "刘小雪",
+      "voice": "c",
+      "zh": "妈妈，我明年上中学了。",
+      "pinyin": "Māma, wǒ míngnián shàng zhōngxué le.",
+      "vi": "Mẹ ơi, sang năm con lên trung học rồi."
+     },
+     {
+      "speaker": "王一雪",
+      "voice": "f",
+      "zh": "是的，你是中学生了。",
+      "pinyin": "Shì de, nǐ shì zhōngxuéshēng le.",
+      "vi": "Ừ, con là học sinh trung học rồi."
+     },
+     {
+      "speaker": "刘小明",
+      "voice": "c",
+      "zh": "我也上小学了！",
+      "pinyin": "Wǒ yě shàng xiǎoxué le!",
+      "vi": "Con cũng vào tiểu học rồi!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 123
+   }
+  },
+  {
+   "id": "hsk1-d15-1",
+   "lesson": 15,
+   "no": 1,
+   "title_vi": "Bữa cơm Trung Quốc",
+   "book_page": 113,
+   "setting": "dinner",
+   "scene_zh": "在李文家，李文邀请陈天中、白家月等朋友品尝中餐。",
+   "scene_vi": "Ở nhà Lý Văn, Lý Văn mời Trần Thiên Trung, Bạch Gia Nguyệt và các bạn thưởng thức món Trung Quốc.",
+   "speakers": [
+    "李文",
+    "白家月",
+    "陈天中"
+   ],
+   "lines": [
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "你们爱吃哪个菜？",
+     "pinyin": "Nǐmen ài chī nǎge cài?",
+     "vi": "Các bạn thích ăn món nào?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "我喜欢这个，也喜欢那个。",
+     "pinyin": "Wǒ xǐhuan zhège, yě xǐhuan nàge.",
+     "vi": "Mình thích món này, cũng thích món kia."
+    },
+    {
+     "speaker": "陈天中",
+     "voice": "m",
+     "zh": "这些菜都好吃，还很好看。",
+     "pinyin": "Zhèxiē cài dōu hǎochī, hái hěn hǎokàn.",
+     "vi": "Mấy món này đều ngon, lại còn rất đẹp mắt."
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "我爱吃中国菜，也喜欢做。大家多吃点儿。",
+     "pinyin": "Wǒ ài chī Zhōngguó cài, yě xǐhuan zuò. Dàjiā duō chī diǎnr.",
+     "vi": "Mình rất thích ăn món Trung Quốc, cũng thích nấu. Mọi người ăn nhiều vào nhé."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "这个菜叫什么名字？",
+      "pinyin": "Zhège cài jiào shénme míngzi?",
+      "vi": "Món này tên là gì vậy?"
+     },
+     {
+      "speaker": "李文",
+      "voice": "m",
+      "zh": "这个菜叫饺子。",
+      "pinyin": "Zhège cài jiào jiǎozi.",
+      "vi": "Món này là sủi cảo."
+     },
+     {
+      "speaker": "白家月",
+      "voice": "f",
+      "zh": "真好吃！我也想学做饺子。",
+      "pinyin": "Zhēn hǎochī! Wǒ yě xiǎng xué zuò jiǎozi.",
+      "vi": "Ngon thật! Mình cũng muốn học làm sủi cảo."
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文1",
+    "pdf_page": 128
+   }
+  },
+  {
+   "id": "hsk1-d15-2",
+   "lesson": 15,
+   "no": 2,
+   "title_vi": "Kỳ nghỉ đi đâu?",
+   "book_page": 114,
+   "setting": "dinner",
+   "scene_zh": "在李文家，大家边吃饭边谈论假期计划。",
+   "scene_vi": "Ở nhà Lý Văn, mọi người vừa ăn cơm vừa bàn kế hoạch kỳ nghỉ.",
+   "speakers": [
+    "李文",
+    "安妮",
+    "白家月"
+   ],
+   "lines": [
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "你们都想去哪儿？",
+     "pinyin": "Nǐmen dōu xiǎng qù nǎr?",
+     "vi": "Các bạn đều muốn đi đâu?"
+    },
+    {
+     "speaker": "安妮",
+     "voice": "f",
+     "zh": "去年我和男朋友去了西安，今年我想去北京。",
+     "pinyin": "Qùnián wǒ hé nánpéngyou qùle Xī'ān, jīnnián wǒ xiǎng qù Běijīng.",
+     "vi": "Năm ngoái mình và bạn trai đi Tây An, năm nay mình muốn đi Bắc Kinh."
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "前几年我去了西安，非常好玩儿。今年我也想去北京。",
+     "pinyin": "Qián jǐ nián wǒ qùle Xī'ān, fēicháng hǎowánr. Jīnnián wǒ yě xiǎng qù Běijīng.",
+     "vi": "Mấy năm trước mình đã đi Tây An, rất vui. Năm nay mình cũng muốn đi Bắc Kinh."
+    },
+    {
+     "speaker": "李文",
+     "voice": "m",
+     "zh": "我和王老师都是北京人，北京非常漂亮。",
+     "pinyin": "Wǒ hé Wáng lǎoshī dōu shì Běijīng rén, Běijīng fēicháng piàoliang.",
+     "vi": "Mình và cô Vương đều là người Bắc Kinh, Bắc Kinh rất đẹp."
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "今年你想去哪儿？",
+      "pinyin": "Jīnnián nǐ xiǎng qù nǎr?",
+      "vi": "Năm nay bạn muốn đi đâu?"
+     },
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "我想去北京。你呢？",
+      "pinyin": "Wǒ xiǎng qù Běijīng. Nǐ ne?",
+      "vi": "Mình muốn đi Bắc Kinh. Còn bạn?"
+     },
+     {
+      "speaker": "陈天中",
+      "voice": "m",
+      "zh": "我也想去北京！",
+      "pinyin": "Wǒ yě xiǎng qù Běijīng!",
+      "vi": "Mình cũng muốn đi Bắc Kinh!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文2",
+    "pdf_page": 129
+   }
+  },
+  {
+   "id": "hsk1-d15-3",
+   "lesson": 15,
+   "no": 3,
+   "title_vi": "Hẹn gặp ở sân bay",
+   "book_page": 116,
+   "setting": "airport",
+   "scene_zh": "在教室外，白家月、安妮和王老师在谈论去北京旅游的事。",
+   "scene_vi": "Bên ngoài lớp học, Bạch Gia Nguyệt, Annie và cô Vương nói về chuyến du lịch Bắc Kinh.",
+   "speakers": [
+    "王一飞",
+    "白家月",
+    "安妮"
+   ],
+   "lines": [
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "你们的飞机到北京要几个小时？",
+     "pinyin": "Nǐmen de fēijī dào Běijīng yào jǐ gè xiǎoshí?",
+     "vi": "Máy bay của các em đến Bắc Kinh mất mấy tiếng?"
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "九个小时。",
+     "pinyin": "Jiǔ gè xiǎoshí.",
+     "vi": "Chín tiếng ạ."
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "我家人都在北京，星期天我姐姐也有时间，她可以去机场接你们，你们也可以住我家。",
+     "pinyin": "Wǒ jiārén dōu zài Běijīng, Xīngqītiān wǒ jiějie yě yǒu shíjiān, tā kěyǐ qù jīchǎng jiē nǐmen, nǐmen yě kěyǐ zhù wǒ jiā.",
+     "vi": "Gia đình cô đều ở Bắc Kinh. Chủ nhật chị gái cô cũng rảnh, chị ấy có thể ra sân bay đón các em, các em cũng có thể ở nhà cô."
+    },
+    {
+     "speaker": "安妮",
+     "voice": "f",
+     "zh": "我们星期日早上八点到大兴机场，早不早？",
+     "pinyin": "Wǒmen Xīngqīrì zǎoshang bā diǎn dào Dàxīng Jīchǎng, zǎo bu zǎo?",
+     "vi": "Tám giờ sáng chủ nhật chúng em đến sân bay Đại Hưng, có sớm quá không ạ?"
+    },
+    {
+     "speaker": "王一飞",
+     "voice": "f",
+     "zh": "不早。",
+     "pinyin": "Bù zǎo.",
+     "vi": "Không sớm đâu."
+    },
+    {
+     "speaker": "白家月",
+     "voice": "f",
+     "zh": "谢谢老师！那我们和您姐姐在大兴机场见！",
+     "pinyin": "Xièxie lǎoshī! Nà wǒmen hé nín jiějie zài Dàxīng Jīchǎng jiàn!",
+     "vi": "Cảm ơn cô ạ! Vậy chúng em hẹn gặp chị gái cô ở sân bay Đại Hưng nhé!"
+    }
+   ],
+   "variant": {
+    "lines": [
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "老师，我们坐飞机去北京要几个小时？",
+      "pinyin": "Lǎoshī, wǒmen zuò fēijī qù Běijīng yào jǐ gè xiǎoshí?",
+      "vi": "Thưa cô, chúng em đi máy bay đến Bắc Kinh mất mấy tiếng ạ?"
+     },
+     {
+      "speaker": "王一飞",
+      "voice": "f",
+      "zh": "三个小时。",
+      "pinyin": "Sān gè xiǎoshí.",
+      "vi": "Ba tiếng."
+     },
+     {
+      "speaker": "安妮",
+      "voice": "f",
+      "zh": "谢谢老师！北京见！",
+      "pinyin": "Xièxie lǎoshī! Běijīng jiàn!",
+      "vi": "Cảm ơn cô ạ! Hẹn gặp ở Bắc Kinh!"
+     }
+    ],
+    "review": {
+     "status": "draft",
+     "author": "AI (Claude) - biên soạn theo mẫu câu của bài, chờ duyệt"
+    }
+   },
+   "source": {
+    "book": "新HSK教程1",
+    "text": "课文3",
+    "pdf_page": 131
+   }
+  }
+ ],
+ "phrases": [
+  {
+   "id": "greet",
+   "name": "Chào hỏi, làm quen",
+   "items": [
+    {
+     "zh": "AI小语，你好！",
+     "pinyin": "AI Xiǎoyǔ, nǐ hǎo!",
+     "vi": "Chào Tiểu Ngữ AI!",
+     "from": "hsk1-d01-1",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "王老师，你好！",
+     "pinyin": "Wáng lǎoshī, nǐ hǎo!",
+     "vi": "Chào cô Vương!",
+     "from": "hsk1-d01-1",
+     "line": 1,
+     "voice": "f"
+    },
+    {
+     "zh": "大家好！",
+     "pinyin": "Dàjiā hǎo!",
+     "vi": "Chào cả lớp!",
+     "from": "hsk1-d01-2",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "老师，您好！",
+     "pinyin": "Lǎoshī, nín hǎo!",
+     "vi": "Chúng em chào cô ạ!",
+     "from": "hsk1-d01-2",
+     "line": 1,
+     "voice": "f"
+    },
+    {
+     "zh": "你们好！",
+     "pinyin": "Nǐmen hǎo!",
+     "vi": "Chào các bạn!",
+     "from": "hsk1-d01-2",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "你好，小语！",
+     "pinyin": "Nǐ hǎo, Xiǎoyǔ!",
+     "vi": "Chào Tiểu Ngữ!",
+     "from": "hsk1-d01-2",
+     "line": 3,
+     "voice": "f"
+    },
+    {
+     "zh": "同学们，再见！",
+     "pinyin": "Tóngxuémen, zàijiàn!",
+     "vi": "Tạm biệt các em!",
+     "from": "hsk1-d01-3",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "老师，再见！",
+     "pinyin": "Lǎoshī, zàijiàn!",
+     "vi": "Chúng em chào cô ạ!",
+     "from": "hsk1-d01-3",
+     "line": 3,
+     "voice": "f"
+    },
+    {
+     "zh": "请问，你叫什么名字？",
+     "pinyin": "Qǐngwèn, nǐ jiào shénme míngzi?",
+     "vi": "Cho cô hỏi, em tên là gì?",
+     "from": "hsk1-d02-1",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "我叫陈天中。",
+     "pinyin": "Wǒ jiào Chén Tiānzhōng.",
+     "vi": "Em tên là Trần Thiên Trung.",
+     "from": "hsk1-d02-1",
+     "line": 1,
+     "voice": "m"
+    },
+    {
+     "zh": "你好，安妮！",
+     "pinyin": "Nǐ hǎo, Ānnī!",
+     "vi": "Chào Annie!",
+     "from": "hsk1-d02-2",
+     "line": 0,
+     "voice": "m"
+    },
+    {
+     "zh": "你好！我叫李文。",
+     "pinyin": "Nǐ hǎo! Wǒ jiào Lǐ Wén.",
+     "vi": "Chào bạn! Mình tên là Lý Văn.",
+     "from": "hsk1-d02-3",
+     "line": 0,
+     "voice": "m"
+    },
+    {
+     "zh": "你好！我叫白家月。",
+     "pinyin": "Nǐ hǎo! Wǒ jiào Bái Jiāyuè.",
+     "vi": "Chào bạn! Mình tên là Bạch Gia Nguyệt.",
+     "from": "hsk1-d02-3",
+     "line": 1,
+     "voice": "f"
+    },
+    {
+     "zh": "很高兴认识你。",
+     "pinyin": "Hěn gāoxìng rènshi nǐ.",
+     "vi": "Rất vui được làm quen với bạn.",
+     "from": "hsk1-d02-3",
+     "line": 2,
+     "voice": "m"
+    }
+   ]
+  },
+  {
+   "id": "thanks",
+   "name": "Cảm ơn, xin lỗi",
+   "items": [
+    {
+     "zh": "谢谢！",
+     "pinyin": "Xièxie!",
+     "vi": "Cảm ơn!",
+     "from": "hsk1-d01-3",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "不客气！",
+     "pinyin": "Bú kèqi!",
+     "vi": "Không có gì!",
+     "from": "hsk1-d01-3",
+     "line": 1,
+     "voice": "f"
+    },
+    {
+     "zh": "对不起！",
+     "pinyin": "Duìbuqǐ!",
+     "vi": "Xin lỗi nhé!",
+     "from": "hsk1-d02-2",
+     "line": 2,
+     "voice": "m"
+    },
+    {
+     "zh": "没关系！",
+     "pinyin": "Méi guānxi!",
+     "vi": "Không sao đâu!",
+     "from": "hsk1-d02-2",
+     "line": 3,
+     "voice": "f"
+    },
+    {
+     "zh": "不客气。你明天上午在哪儿？",
+     "pinyin": "Bú kèqi. Nǐ míngtiān shàngwǔ zài nǎr?",
+     "vi": "Không có gì. Sáng mai bạn ở đâu?",
+     "from": "hsk1-d09-2",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "谢谢！您星期六做什么？",
+     "pinyin": "Xièxie! Nín Xīngqīliù zuò shénme?",
+     "vi": "Cảm ơn chị! Thứ bảy chị làm gì ạ?",
+     "from": "hsk1-d09-3",
+     "line": 3,
+     "voice": "m"
+    }
+   ]
+  },
+  {
+   "id": "ask",
+   "name": "Hỏi thông tin",
+   "items": [
+    {
+     "zh": "你女朋友是哪国人？",
+     "pinyin": "Nǐ nǚpéngyou shì nǎ guó rén?",
+     "vi": "Bạn gái bạn là người nước nào?",
+     "from": "hsk1-d03-2",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "你家有几口人？",
+     "pinyin": "Nǐ jiā yǒu jǐ kǒu rén?",
+     "vi": "Nhà em có mấy người?",
+     "from": "hsk1-d04-2",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "您儿子几岁？",
+     "pinyin": "Nín érzi jǐ suì?",
+     "vi": "Con trai chị mấy tuổi rồi ạ?",
+     "from": "hsk1-d04-3",
+     "line": 2,
+     "voice": "m"
+    },
+    {
+     "zh": "您女儿多大？",
+     "pinyin": "Nín nǚ'ér duō dà?",
+     "vi": "Con gái chị bao nhiêu tuổi ạ?",
+     "from": "hsk1-d04-3",
+     "line": 4,
+     "voice": "m"
+    },
+    {
+     "zh": "今天几号？",
+     "pinyin": "Jīntiān jǐ hào?",
+     "vi": "Hôm nay ngày mấy?",
+     "from": "hsk1-d05-1",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "星期几？",
+     "pinyin": "Xīngqī jǐ?",
+     "vi": "Thứ mấy vậy?",
+     "from": "hsk1-d05-1",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "家月，你的手机号是多少？",
+     "pinyin": "Jiāyuè, nǐ de shǒujīhào shì duōshao?",
+     "vi": "Gia Nguyệt, số điện thoại của bạn là bao nhiêu?",
+     "from": "hsk1-d06-1",
+     "line": 0,
+     "voice": "m"
+    },
+    {
+     "zh": "家月，明天你去哪儿？",
+     "pinyin": "Jiāyuè, míngtiān nǐ qù nǎr?",
+     "vi": "Gia Nguyệt, ngày mai bạn đi đâu?",
+     "from": "hsk1-d06-2",
+     "line": 0,
+     "voice": "m"
+    },
+    {
+     "zh": "星期天我们去哪儿吃晚饭？",
+     "pinyin": "Xīngqītiān wǒmen qù nǎr chī wǎnfàn?",
+     "vi": "Chủ nhật chúng ta đi đâu ăn tối?",
+     "from": "hsk1-d06-3",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "现在几点？",
+     "pinyin": "Xiànzài jǐ diǎn?",
+     "vi": "Bây giờ là mấy giờ?",
+     "from": "hsk1-d07-1",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "喂，你在哪儿呢？",
+     "pinyin": "Wèi, nǐ zài nǎr ne?",
+     "vi": "A lô, anh đang ở đâu đấy?",
+     "from": "hsk1-d07-3",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "我没看见，它在哪儿呢？",
+     "pinyin": "Wǒ méi kànjiàn, tā zài nǎr ne?",
+     "vi": "Mình không thấy, nó ở đâu vậy?",
+     "from": "hsk1-d08-1",
+     "line": 1,
+     "voice": "m"
+    },
+    {
+     "zh": "我们在哪儿见呢？",
+     "pinyin": "Wǒmen zài nǎr jiàn ne?",
+     "vi": "Chúng ta gặp nhau ở đâu nhỉ?",
+     "from": "hsk1-d08-2",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "喂，李文，你什么时候能到饭店？",
+     "pinyin": "Wèi, Lǐ Wén, nǐ shénme shíhou néng dào fàndiàn?",
+     "vi": "A lô, Lý Văn, bao giờ em đến được nhà hàng?",
+     "from": "hsk1-d11-1",
+     "line": 0,
+     "voice": "f"
+    }
+   ]
+  },
+  {
+   "id": "shop",
+   "name": "Mua sắm, gọi món",
+   "items": [
+    {
+     "zh": "我想去超市买东西。",
+     "pinyin": "Wǒ xiǎng qù chāoshì mǎi dōngxi.",
+     "vi": "Mình muốn đi siêu thị mua đồ.",
+     "from": "hsk1-d06-2",
+     "line": 1,
+     "voice": "f"
+    },
+    {
+     "zh": "你去超市买什么？",
+     "pinyin": "Nǐ qù chāoshì mǎi shénme?",
+     "vi": "Bạn đi siêu thị mua gì?",
+     "from": "hsk1-d06-2",
+     "line": 2,
+     "voice": "m"
+    },
+    {
+     "zh": "我想买些牛奶。",
+     "pinyin": "Wǒ xiǎng mǎi xiē niúnǎi.",
+     "vi": "Mình muốn mua ít sữa.",
+     "from": "hsk1-d06-2",
+     "line": 3,
+     "voice": "f"
+    },
+    {
+     "zh": "好的，你去店里买些菜吧。",
+     "pinyin": "Hǎo de, nǐ qù diàn li mǎi xiē cài ba.",
+     "vi": "Vâng, anh ra cửa hàng mua ít rau nhé.",
+     "from": "hsk1-d07-3",
+     "line": 4,
+     "voice": "f"
+    },
+    {
+     "zh": "多少钱一个？",
+     "pinyin": "Duōshao qián yí gè?",
+     "vi": "Bao nhiêu tiền một cái?",
+     "from": "hsk1-d10-1",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "这些五块钱一个，那些十块钱一个。",
+     "pinyin": "Zhèxiē wǔ kuài qián yí gè, nàxiē shí kuài qián yí gè.",
+     "vi": "Những cái này năm đồng một cái, những cái kia mười đồng một cái.",
+     "from": "hsk1-d10-1",
+     "line": 3,
+     "voice": "f"
+    },
+    {
+     "zh": "我买这个吧。",
+     "pinyin": "Wǒ mǎi zhège ba.",
+     "vi": "Tôi lấy cái này nhé.",
+     "from": "hsk1-d10-1",
+     "line": 4,
+     "voice": "f"
+    },
+    {
+     "zh": "您想买什么？",
+     "pinyin": "Nín xiǎng mǎi shénme?",
+     "vi": "Chị muốn mua gì ạ?",
+     "from": "hsk1-d10-2",
+     "line": 1,
+     "voice": "f"
+    },
+    {
+     "zh": "我想买两斤苹果。",
+     "pinyin": "Wǒ xiǎng mǎi liǎng jīn píngguǒ.",
+     "vi": "Tôi muốn mua hai cân táo.",
+     "from": "hsk1-d10-2",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "小雪能穿，买一件吧。",
+     "pinyin": "Xiǎoxuě néng chuān, mǎi yí jiàn ba.",
+     "vi": "Tiểu Tuyết mặc được, mua một cái nhé.",
+     "from": "hsk1-d10-3",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "女士，请坐！您喝什么？",
+     "pinyin": "Nǚshì, qǐng zuò! Nín hē shénme?",
+     "vi": "Chị ơi, mời chị ngồi! Chị uống gì ạ?",
+     "from": "hsk1-d13-2",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "我看一下。请给我一杯牛奶。",
+     "pinyin": "Wǒ kàn yíxià. Qǐng gěi wǒ yì bēi niúnǎi.",
+     "vi": "Để tôi xem đã. Cho tôi một cốc sữa.",
+     "from": "hsk1-d13-2",
+     "line": 1,
+     "voice": "f"
+    },
+    {
+     "zh": "好的。您还要什么？",
+     "pinyin": "Hǎo de. Nín hái yào shénme?",
+     "vi": "Vâng ạ. Chị còn dùng gì nữa không?",
+     "from": "hsk1-d13-2",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "先生，请坐！您要什么？",
+     "pinyin": "Xiānsheng, qǐng zuò! Nín yào shénme?",
+     "vi": "Anh ơi, mời anh ngồi! Anh dùng gì ạ?",
+     "from": "hsk1-d13-3",
+     "line": 0,
+     "voice": "f"
+    }
+   ]
+  },
+  {
+   "id": "plan",
+   "name": "Hẹn gặp, kế hoạch",
+   "items": [
+    {
+     "zh": "我还想去西安饭店。",
+     "pinyin": "Wǒ hái xiǎng qù Xī'ān Fàndiàn.",
+     "vi": "Anh vẫn muốn đến nhà hàng Tây An.",
+     "from": "hsk1-d06-3",
+     "line": 1,
+     "voice": "m"
+    },
+    {
+     "zh": "好的，我们下午两点见吧。",
+     "pinyin": "Hǎo de, wǒmen xiàwǔ liǎng diǎn jiàn ba.",
+     "vi": "Được, vậy hai giờ chiều chúng ta gặp nhé.",
+     "from": "hsk1-d07-1",
+     "line": 3,
+     "voice": "f"
+    },
+    {
+     "zh": "下午我想去电影院看电影，你去吗？",
+     "pinyin": "Xiàwǔ wǒ xiǎng qù diànyǐngyuàn kàn diànyǐng, nǐ qù ma?",
+     "vi": "Chiều nay mình muốn đi rạp xem phim, bạn đi không?",
+     "from": "hsk1-d07-2",
+     "line": 0,
+     "voice": "m"
+    },
+    {
+     "zh": "我不想去，下午还有事。",
+     "pinyin": "Wǒ bù xiǎng qù, xiàwǔ hái yǒu shì.",
+     "vi": "Mình không đi đâu, chiều nay mình còn có việc.",
+     "from": "hsk1-d07-2",
+     "line": 1,
+     "voice": "f"
+    },
+    {
+     "zh": "在学校书店前见吧。",
+     "pinyin": "Zài xuéxiào shūdiàn qián jiàn ba.",
+     "vi": "Gặp ở trước hiệu sách của trường nhé.",
+     "from": "hsk1-d08-2",
+     "line": 1,
+     "voice": "m"
+    },
+    {
+     "zh": "好的。下午两点你能到吗？",
+     "pinyin": "Hǎo de. Xiàwǔ liǎng diǎn nǐ néng dào ma?",
+     "vi": "Được. Hai giờ chiều bạn đến được không?",
+     "from": "hsk1-d08-2",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "我能到。我在学校吃午饭。",
+     "pinyin": "Wǒ néng dào. Wǒ zài xuéxiào chī wǔfàn.",
+     "vi": "Mình đến được. Mình ăn trưa ở trường.",
+     "from": "hsk1-d08-2",
+     "line": 3,
+     "voice": "m"
+    },
+    {
+     "zh": "好的，晚上七点见！",
+     "pinyin": "Hǎo de, wǎnshang qī diǎn jiàn!",
+     "vi": "Được, bảy giờ tối gặp nhé!",
+     "from": "hsk1-d09-1",
+     "line": 3,
+     "voice": "f"
+    }
+   ]
+  },
+  {
+   "id": "feel",
+   "name": "Sức khỏe, thời tiết",
+   "items": [
+    {
+     "zh": "星期日。今天我休息。",
+     "pinyin": "Xīngqīrì. Jīntiān wǒ xiūxi.",
+     "vi": "Chủ nhật. Hôm nay anh được nghỉ.",
+     "from": "hsk1-d05-1",
+     "line": 3,
+     "voice": "m"
+    },
+    {
+     "zh": "大医院病人多，医生非常忙。",
+     "pinyin": "Dà yīyuàn bìngrén duō, yīshēng fēicháng máng.",
+     "vi": "Bệnh viện lớn bệnh nhân đông, bác sĩ rất bận.",
+     "from": "hsk1-d08-3",
+     "line": 2,
+     "voice": "m"
+    },
+    {
+     "zh": "这里的天不太好，下雨了。",
+     "pinyin": "Zhèli de tiān bú tài hǎo, xià yǔ le.",
+     "vi": "Thời tiết ở đây không đẹp lắm, trời mưa rồi.",
+     "from": "hsk1-d12-1",
+     "line": 1,
+     "voice": "f"
+    },
+    {
+     "zh": "有点儿大，我觉得很冷。",
+     "pinyin": "Yǒudiǎnr dà, wǒ juéde hěn lěng.",
+     "vi": "Hơi to, em thấy lạnh lắm.",
+     "from": "hsk1-d12-1",
+     "line": 3,
+     "voice": "f"
+    },
+    {
+     "zh": "昨天下雪了。",
+     "pinyin": "Zuótiān xià xuě le.",
+     "vi": "Hôm qua tuyết rơi đấy.",
+     "from": "hsk1-d12-2",
+     "line": 0,
+     "voice": "f"
+    },
+    {
+     "zh": "是的，太冷了。",
+     "pinyin": "Shì de, tài lěng le.",
+     "vi": "Vâng, lạnh quá ạ.",
+     "from": "hsk1-d12-2",
+     "line": 1,
+     "voice": "m"
+    },
+    {
+     "zh": "你昨天没来公司，生病了？",
+     "pinyin": "Nǐ zuótiān méi lái gōngsī, shēngbìng le?",
+     "vi": "Hôm qua em không đến công ty, em bị ốm à?",
+     "from": "hsk1-d12-2",
+     "line": 2,
+     "voice": "f"
+    },
+    {
+     "zh": "对，我昨天去医院看病了。",
+     "pinyin": "Duì, wǒ zuótiān qù yīyuàn kànbìng le.",
+     "vi": "Vâng, hôm qua em đi bệnh viện khám bệnh.",
+     "from": "hsk1-d12-2",
+     "line": 3,
+     "voice": "m"
+    },
+    {
+     "zh": "医生，我病了。",
+     "pinyin": "Yīshēng, wǒ bìng le.",
+     "vi": "Bác sĩ ơi, tôi bị ốm rồi.",
+     "from": "hsk1-d12-3",
+     "line": 0,
+     "voice": "m"
+    },
+    {
+     "zh": "我很冷。",
+     "pinyin": "Wǒ hěn lěng.",
+     "vi": "Tôi thấy rất lạnh.",
+     "from": "hsk1-d12-3",
+     "line": 2,
+     "voice": "m"
+    },
+    {
+     "zh": "回家后再喝些热水。",
+     "pinyin": "Huí jiā hòu zài hē xiē rè shuǐ.",
+     "vi": "Về nhà rồi uống thêm chút nước nóng.",
+     "from": "hsk1-d12-3",
+     "line": 5,
+     "voice": "m"
+    }
+   ]
+  }
+ ]
+}
