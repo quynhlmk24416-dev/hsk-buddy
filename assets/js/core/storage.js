@@ -57,6 +57,13 @@ export async function set(key, value) {
   catch { lsSet(key, value); }
 }
 
+export async function remove(key) {
+  try { localStorage.removeItem(LS_PREFIX + key); } catch { /* bỏ qua */ }
+  const db = await openDB();
+  if (!db) return;
+  try { await tx(db, 'readwrite', s => s.delete(key)); } catch { /* bỏ qua */ }
+}
+
 /** Toàn bộ tiến độ dưới dạng object (dùng cho xuất file sao lưu). */
 export async function dumpAll() {
   const out = {};

@@ -4,6 +4,8 @@ import { icon } from '../core/icons.js';
 import { MODULES, READY } from '../core/modules.js';
 import { checkForUpdate, localDataInfo } from '../core/update.js';
 import * as store from '../core/storage.js';
+import * as P from '../core/progress.js';
+import { loadData } from '../core/data.js';
 
 const $ = (s) => document.querySelector(s);
 const LEVEL_HAN = ['一级', '二级', '三级', '四级', '五级', '六级'];
@@ -25,7 +27,7 @@ async function init() {
 
   renderLevels(manifest);
   renderLearn(manifest);
-  await Promise.all([renderProgress(manifest), renderReview(), renderRecent(), renderDataPanel(manifest)]);
+  await Promise.all([renderProgress(manifest), renderRecent(), renderDataPanel(manifest)]);
 
   if (!(await localDataInfo())) {
     try { await checkForUpdate(); renderDataPanel(manifest); } catch { /* không chặn trang */ }
@@ -33,30 +35,32 @@ async function init() {
 }
 
 async function renderProgress(m) {
-  const total = m.levels.find(l => l.level === 1)?.files?.vocabulary?.count ?? 0;
-  const learned = (await store.get('vocab:learned:1', [])).length;
-  const exercises = (await store.get('exercise:history', [])).length;
-  const exams = (await store.get('exam:history', [])).length;
-  const days = await store.get('study:days', []);
-  const streak = calcStreak(days);
+  const lv = m.levels.find(l => l.level === 1);
+  let sum = { learned: 0, total: lv?.files?.vocabulary?.count ?? 0, due: 0, review: 0 };
+  try { const vocab = await loadData(1, 'vocabulary'); sum = await P.vocabSummary(1, vocab.items); } catch { /* vẫn hiện trạng thái trống */ }
+  const exercises = (await P.history('exercise')).length;
+  const exams = (await P.history('exam')).length;
+  const days = await P.studyDays();
+  const streak = P.streak(days);
+  renderReview(sum);
 
-  if (!learned && !exercises && !exams && !days.length) {
+  if (!sum.learned && !exercises && !exams && !days.length) {
     $('#progress-body').innerHTML = emptyState({
       face: 'excited',
       title: 'Bạn chưa bắt đầu học — cùng Baozi học bài đầu tiên nhé!',
-      text: `HSK 1 có ${total} mục từ trong 15 bài. Tiến độ sẽ hiện ở đây ngay khi bạn bắt đầu.`,
-      action: `<a class="btn btn-primary btn-sm" href="${href('pages/hsk1.html')}">Bắt đầu với HSK 1 ${icon('arrow-right', { size: 18 })}</a>`,
+      text: `HSK 1 có ${sum.total} mục từ trong 15 bài. Tiến độ sẽ hiện ở đây ngay khi bạn bắt đầu.`,
+      action: `<a class="btn btn-primary btn-sm" href="${href('pages/hsk1.html#flashcard?lesson=1')}">Học flashcard bài 1 ${icon('arrow-right', { size: 18 })}</a>`,
     });
     return;
   }
   const cards = [
-    { cls: '', ico: 'book-open', n: `${learned}<small class="muted" style="font-size:15px;font-weight:700"> / ${total}</small>`, label: 'Từ vựng đã học' },
-    { cls: 'mint', ico: 'clipboard-list', n: exercises, label: 'Bài tập hoàn thành' },
+    { cls: '', ico: 'book-open', n: `${sum.learned}<small class="muted" style="font-size:15px;font-weight:700"> / ${sum.total}</small>`, label: 'Từ vựng đã học' },
+    { cls: 'mint', ico: 'clipboard-list', n: exercises, label: 'Lượt bài tập' },
     { cls: 'butter', ico: 'graduation-cap', n: exams, label: 'Đề đã làm' },
     { cls: '', ico: 'flame', n: `${streak} <small class="muted" style="font-size:15px;font-weight:700">ngày</small>`, label: 'Chuỗi ngày học' },
   ];
   $('#progress-body').innerHTML = `<div class="progress-grid">${cards.map(c => `
-    <div class="card progress-card ${c.cls}"><span class="p-ico">${icon(c.ico)}</span><div><b>${c.n}</b><span>${c.label}</span></div></div>`).join('')}</div>`;
+    <a class="card progress-card ${c.cls}" href="${href('pages/hsk1.html#progress')}" style="color:inherit;text-decoration:none"><span class="p-ico">${icon(c.ico)}</span><div><b>${c.n}</b><span>${c.label}</span></div></a>`).join('')}</div>`;
 }
 
 function calcStreak(days) {
@@ -68,14 +72,15 @@ function calcStreak(days) {
   return n;
 }
 
-async function renderReview() {
-  const review = await store.get('vocab:review:1', []);
-  if (!review.length) return; // không có dữ liệu thì ẩn hẳn khu vực
+function renderReview(sum) {
+  const n = (sum.due || 0) + (sum.review || 0);
+  if (!n) return; // không có dữ liệu thì ẩn hẳn khu vực
   $('#review').hidden = false;
   $('#review-body').innerHTML = `
     <div class="card mascot-panel">
       <img src="${href('assets/images/mascot/baozi-thinking.png')}" alt="">
-      <div><b>Có ${review.length} từ đang chờ bạn ôn lại</b><p class="muted">Ôn đúng lúc giúp nhớ lâu hơn.</p></div>
+      <div style="flex:1"><b>${sum.due ? `${sum.due} thẻ đến hạn ôn hôm nay` : ''}${sum.due && sum.review ? ' · ' : ''}${sum.review ? `${sum.review} từ đánh dấu cần ôn` : ''}</b><p class="muted">Ôn đúng lúc giúp nhớ lâu hơn (lịch ôn SM-2).</p></div>
+      <a class="btn btn-primary btn-sm" href="${href('pages/hsk1.html#flashcard')}">Ôn ngay</a>
     </div>`;
 }
 
@@ -97,12 +102,13 @@ function renderLevels(m) {
 function renderLearn(m) {
   const lv = m.levels.find(l => l.level === 1);
   const list = MODULES.filter(x => x.id !== 'progress' && x.id !== 'sentences');
+  P.startStudyTimer();
   $('#learn-grid').innerHTML = list.map(x => {
     const ready = READY.has(x.id);
     const hasData = !x.data || (lv?.files?.[x.data]?.count ?? 1) > 0;
     const badge = ready ? '<span class="badge is-done">Mở</span>' : `<span class="badge">${hasData ? 'Sắp mở' : 'Chờ dữ liệu'}</span>`;
     return `
-      <a class="card module${ready ? '' : ' is-locked'}" href="${href(`pages/hsk1.html#modules`)}">
+      <a class="card module${ready ? '' : ' is-locked'}" href="${href(`pages/hsk1.html#${x.id}`)}">
         <span class="m-ico">${icon(x.icon)}</span>
         <div class="m-body"><h3>${x.name}</h3><p>${x.desc}</p>${badge}</div>
       </a>`;

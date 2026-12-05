@@ -30,6 +30,7 @@ export function stop() {
 function playUrl(url) {
   return new Promise((resolve, reject) => {
     const el = new Audio();
+    el.crossOrigin = 'anonymous'; // cho phép service worker lưu bản ghi để nghe lại khi mất mạng
     current = el;
     const timer = setTimeout(() => reject(new Error('timeout')), 6000);
     el.addEventListener('playing', () => { clearTimeout(timer); resolve(); }, { once: true });

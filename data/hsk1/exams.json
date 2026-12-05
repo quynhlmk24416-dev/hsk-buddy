@@ -2,6 +2,17 @@
  "level": 1,
  "standard": "HSK 3.0",
  "count": 0,
- "items": [],
- "note": "Chưa có dữ liệu — sẽ tạo ở Giai đoạn 4/5 sau khi duyệt."
+ "sets": [],
+ "schema": {
+  "id": "hsk1-exam-01",
+  "title": "Tên đề",
+  "kind": "official | curated",
+  "status": "draft | approved",
+  "minutes": 40,
+  "questions": [
+   "id câu hỏi trong ngân hàng (vd: hsk1-gx-02, v_meaning:hsk1-v012)"
+  ],
+  "source": "nguồn đề"
+ },
+ "note": "Chưa có đề cố định. Chỉ đề có status=approved mới hiện trên website. Không trộn cấu trúc đề HSK 2.0 và 3.0."
 }

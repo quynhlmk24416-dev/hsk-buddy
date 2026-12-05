@@ -15,7 +15,15 @@ const LEVELS = [1, 2, 3, 4, 5, 6];
  * Header. active: 'home' | 'learn' | 'exams' | 'stats'; level: số cấp độ đang xem (nếu có).
  * Nút "Cập nhật dữ liệu" phát sự kiện 'hsk:update' — trang chủ xử lý, trang khác chuyển về trang chủ.
  */
+let swRegistered = false;
+function registerSW() {
+  if (swRegistered || !('serviceWorker' in navigator) || location.protocol === 'file:') return;
+  swRegistered = true;
+  navigator.serviceWorker.register(href('sw.js')).catch(() => { /* không bắt buộc */ });
+}
+
 export function renderHeader(active, level = null, manifest = null) {
+  registerSW();
   const header = document.querySelector('[data-site-header]');
   if (!header) return;
   header.className = 'site-header';
@@ -38,8 +46,8 @@ export function renderHeader(active, level = null, manifest = null) {
             }).join('')}
           </div>
         </div>
-        <a href="${href('pages/hsk1.html#modules')}"${active === 'exams' ? ' aria-current="page"' : ''}>Luyện đề</a>
-        <a href="${href('index.html#progress')}"${active === 'stats' ? ' aria-current="page"' : ''}>Thống kê</a>
+        <a href="${href('pages/hsk1.html#exams')}"${active === 'exams' ? ' aria-current="page"' : ''}>Luyện đề</a>
+        <a href="${href('pages/hsk1.html#progress')}"${active === 'stats' ? ' aria-current="page"' : ''}>Thống kê</a>
       </nav>
       <div class="header-actions">
         <button class="btn btn-primary btn-sm" type="button" data-update-btn>${icon('refresh-cw', { size: 18 })}<span class="btn-update-label">Cập nhật dữ liệu</span></button>

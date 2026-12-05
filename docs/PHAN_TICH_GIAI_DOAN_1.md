@@ -83,3 +83,18 @@ Mã nguồn website giống nhau ở cả 3 phương án (chỉ là file tĩnh),
 ## Cập nhật 04/12/2026 — Triển khai
 - Sau khi bỏ audio trích từ PowerPoint, người dùng chọn **repo public + GitHub Pages** (đúng đề bài gốc). Bỏ Cloudflare Pages và lớp khóa mật khẩu (`functions/_middleware.js`).
 - Website vẫn đặt `noindex` để không xuất hiện trên công cụ tìm kiếm. Hướng dẫn: `docs/TRIEN_KHAI_GITHUB_PAGES.md`.
+
+## Cập nhật 05/12/2026 — Bỏ nghĩa tiếng Anh, thêm âm Hán Việt
+- Bỏ toàn bộ nội dung tiếng Anh chép từ giáo trình: `meaning_en` (từ vựng), `title_en` (tên bài), `name_en` (ngữ pháp). Giữ nguyên các trường khác.
+- Thêm `han_viet` cho cả 319 mục từ, tra theo **Thiều Chửu, Hán Việt tự điển (1942)**: chọn âm khớp với pinyin của từng chữ.
+- 5 chữ (爸, 妹, 哪, 你, 她) không có trong bản dữ liệu Thiều Chửu nên lấy từ bảng phiên âm của cộng đồng dịch thuật; mục từ có ghi nguồn này.
+- 23 chữ được chuẩn hoá sang âm hiện đại thông dụng vì Thiều Chửu ghi nhiều âm hoặc dùng chính tả cũ (生 sanh→sinh, 机 ky→cơ, 上 thướng→thượng, 只 zhī→chích, 说→thuyết, 读→độc, 觉→giác, 要→yếu, 么→ma…). Mỗi mục từ ghi rõ thay đổi trong `han_viet_normalized`.
+- `verified.han_viet = false`: người dùng cần duyệt.
+
+## Cập nhật 05/12/2026 — Hoàn thành Giai đoạn 3–7
+- Ngữ pháp: 40 điểm có công thức, ý nghĩa, cách dùng, vị trí, 2–3 ví dụ, lỗi sai, bài tập. Đây là **bản nháp AI biên soạn**. Mọi câu đều được kiểm tra tự động để chỉ dùng chữ trong từ vựng HSK 1 (kể cả tên nhân vật của giáo trình).
+- Pinyin câu ví dụ được ghép từ pinyin đã đối chiếu với giáo trình, có áp dụng biến điệu 一/不. Riêng chữ 班 trong 下了班 lấy từ thư viện pypinyin.
+- 6 bài đọc ngắn kèm 12 câu hỏi (bản nháp). 166/319 mục từ có câu ví dụ lấy từ các câu này. Những từ còn lại để trống, không tạo câu giả.
+- Bộ thủ: số nét, vị trí thường gặp và chữ ví dụ HSK 1 (58/69 bộ có ví dụ) được tính từ Make Me a Hanzi. Phần chữ của PowerPoint giữ nguyên.
+- Ngân hàng câu hỏi có 2.395 câu: từ vựng 1.535, phát âm 256, bộ thủ 191, luyện câu 321, ngữ pháp 80, đọc hiểu 12. Đề ngẫu nhiên không lặp câu và báo rõ khi thiếu.
+- Đề cố định: chưa có. `exams.json` đã có sẵn cấu trúc; chỉ đề có `status: approved` mới hiển thị.

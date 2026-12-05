@@ -6,8 +6,8 @@
   "license_url": "https://github.com/hugolpz/audio-cmn",
   "fallback": "tts"
  },
- "data_version": "0.1.1-draft",
- "updated_at": "2026-12-04T22:30:00+07:00",
+ "data_version": "1.0.0-draft",
+ "updated_at": "2026-12-05T08:00:00+07:00",
  "note": "Tăng data_version mỗi khi cập nhật file JSON để website nhận ra có dữ liệu mới.",
  "levels": [
   {
@@ -37,11 +37,15 @@
     },
     "exercises": {
      "file": "exercises.json",
-     "count": 0
+     "count": 173
     },
     "exams": {
      "file": "exams.json",
      "count": 0
+    },
+    "strokes": {
+     "file": "strokes.json",
+     "count": 335
     }
    }
   },
