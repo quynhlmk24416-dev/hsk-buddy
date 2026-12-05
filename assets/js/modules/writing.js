@@ -1,6 +1,7 @@
 // Phân hệ Luyện viết chữ Hán (4 chế độ). Thứ tự nét: Hanzi Writer + dữ liệu Make Me a Hanzi (đã tải sẵn, chạy offline).
 import { esc, href } from '../core/ui.js';
 import { icon } from '../core/icons.js';
+import { baozi } from '../core/baozi.js';
 import * as P from '../core/progress.js';
 import { speak } from '../core/audio.js';
 import { $, lessonOptions, segButtons, onSeg, loadScript, shuffle } from '../core/util.js';
@@ -124,33 +125,58 @@ export async function render(root, ctx) {
       begin();
       return;
     }
-    // free & recall: vùng vẽ tự do + tự đánh giá
+    // free & recall: viết không có nét mờ, máy chấm tự động từng nét (hình dạng, hướng viết, thứ tự nét)
     const recall = m === 'recall';
+    const total = strokes.chars[state.char].strokes.length;
     st.innerHTML = `${infoHtml(ci, recall)}
-      ${recall ? '<p style="margin:0;font-weight:700">Viết chữ Hán tương ứng vào ô dưới đây</p>' : ''}
-      <div class="grid-box">${GUIDE}<div class="hw-target" style="opacity:0;transition:opacity .2s"></div><canvas aria-label="Vùng viết chữ"></canvas></div>
+      ${recall ? '<p style="margin:0;font-weight:700">Nhớ lại và viết chữ Hán tương ứng vào ô dưới đây</p>' : ''}
+      <div class="grid-box">${GUIDE}<div class="hw-target"></div></div>
+      <div class="w-score" id="w-score" aria-live="polite"><span>Nét <b id="w-n">0</b>/${total}</span><span>Lỗi <b id="w-err">0</b></span></div>
       <div class="btn-row" style="justify-content:center">
-        <button class="btn btn-secondary btn-sm" data-a="undo" type="button">Xoá nét cuối</button>
-        <button class="btn btn-secondary btn-sm" data-a="clear" type="button">Xoá hết</button>
-        <button class="btn btn-primary btn-sm" data-a="answer" type="button">Xem đáp án</button></div>
-      <div id="w-self" hidden style="text-align:center"><p style="margin:0 0 8px;font-weight:700">Bạn tự đánh giá:</p>
-        <div class="btn-row" style="justify-content:center"><button class="btn btn-good btn-sm" data-a="ok" type="button">Viết đúng</button><button class="btn btn-again btn-sm" data-a="bad" type="button">Chưa đúng</button></div></div>
-      <p class="muted" style="font-size:13px;margin:0">Viết bằng chuột hoặc ngón tay. Không có chấm điểm tự động, bạn so với đáp án và tự đánh giá.</p>`;
-    const target = $('.hw-target', st);
-    writer = makeWriter(target, { showCharacter: true, showOutline: false, strokeColor: 'rgba(201,54,54,.55)' });
-    canvasApi = drawPad($('canvas', st));
+        <button class="btn btn-secondary btn-sm" data-a="restart" type="button">${icon('repeat', { size: 16 })}<span>Viết lại</span></button>
+        <button class="btn btn-secondary btn-sm" data-a="giveup" type="button">${icon('eye', { size: 16 })}<span>Xem đáp án</span></button></div>
+      <div id="w-result"></div>
+      <p class="muted" style="font-size:13px;margin:0">Viết bằng chuột hoặc ngón tay. Máy tự chấm từng nét theo hình dạng, hướng viết và thứ tự nét; nét sai sẽ không được nhận. Sai 3 lần ở một nét thì nét đó được gợi ý (tính là lỗi).</p>`;
+    let mistakes = 0, done = 0, finished = false;
+    const result = async (ok, msg, gaveUp = false) => {
+      finished = true;
+      await P.recordWriting(ctx.level, state.char, ok, m); listChars();
+      const face = ok ? (mistakes === 0 ? 'celebrate' : 'happy') : gaveUp ? 'think' : 'try';
+      $('#w-result', st).innerHTML = `<div class="feedback ${ok ? 'ok' : 'no'}">${baozi(face, { size: 64, cls: 'bz-play' })}<div><b>${msg}</b>
+        <p>Chữ <span class="hanzi" style="font-size:20px">${esc(ci.char)}</span> có ${total} nét. Kết quả đã được lưu.</p>
+        <div class="btn-row" style="margin-top:8px"><button class="btn btn-secondary btn-sm" data-a="restart" type="button">${icon('repeat', { size: 16 })}<span>Viết lại</span></button>
+        <button class="btn btn-primary btn-sm" data-a="next" type="button"><span>Chữ tiếp theo</span>${icon('arrow-right', { size: 16 })}</button></div></div></div>`;
+    };
+    const begin = () => {
+      mistakes = 0; done = 0; finished = false;
+      $('#w-n', st).textContent = '0'; $('#w-err', st).textContent = '0'; $('#w-result', st).innerHTML = '';
+      const target = $('.hw-target', st); target.innerHTML = '';
+      writer = makeWriter(target, { showOutline: false, showCharacter: false });
+      writer.quiz({
+        showHintAfterMisses: 3,
+        highlightOnComplete: true,
+        onMistake: () => { mistakes++; $('#w-err', st).textContent = String(mistakes); },
+        onCorrectStroke: () => { done++; $('#w-n', st).textContent = String(done); },
+        onComplete: (s) => {
+          mistakes = s.totalMistakes;
+          const limit = Math.max(1, Math.floor(total / 4));
+          const ok = mistakes <= limit;
+          result(ok, ok ? (mistakes ? `Đạt! Bạn viết đúng với ${mistakes} lỗi nhỏ.` : 'Xuất sắc! Đúng tất cả các nét ngay lần đầu.') : `Chưa đạt: ${mistakes} lỗi (tối đa ${limit} lỗi để đạt). Hãy xem lại thứ tự nét rồi viết lại nhé.`);
+        },
+      });
+    };
     st.onclick = async (e) => {
       const a = e.target.closest('[data-a]')?.dataset.a;
-      if (a === 'undo') canvasApi.undo();
-      if (a === 'clear') { canvasApi.clear(); target.style.opacity = 0; $('#w-self', st).hidden = true; }
-      if (a === 'answer') { target.style.opacity = 1; $('#w-self', st).hidden = false; if (recall) st.querySelector('.prompt-card').insertAdjacentHTML('afterbegin', `<div class="big">${ci.char}</div>`); }
-      if (a === 'ok' || a === 'bad') {
-        await P.recordWriting(ctx.level, state.char, a === 'ok', m); listChars();
-        $('#w-self', st).innerHTML = `<p style="margin:0" class="${a === 'ok' ? '' : 'muted'}">${a === 'ok' ? 'Tuyệt! Đã lưu kết quả.' : 'Đã lưu. Hãy xem lại chế độ Quan sát rồi viết lại nhé.'}</p>
-          <button class="btn btn-secondary btn-sm" data-a="next" type="button" style="margin-top:8px"><span>Chữ tiếp theo</span>${icon('arrow-right', { size: 18 })}</button>`;
+      if (a === 'restart') begin();
+      if (a === 'giveup' && !finished) {
+        writer.cancelQuiz?.();
+        writer.showCharacter(); writer.animateCharacter();
+        if (recall) st.querySelector('.prompt-card')?.insertAdjacentHTML('afterbegin', `<div class="big">${ci.char}</div>`);
+        result(false, 'Đây là đáp án. Hãy xem cách viết rồi bấm "Viết lại" để tự viết.', true);
       }
       if (a === 'next') nextChar();
     };
+    begin();
   }
 
   function nextChar() {

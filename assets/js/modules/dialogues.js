@@ -71,7 +71,7 @@ export async function render(root, ctx) {
           <h3>${esc(t.name)}</h3>
           <div class="dl-phrases">${t.items.map((p, k) => `
             <div class="card dl-phrase">
-              <button type="button" class="btn-icon speak-btn" data-t="${t.id}" data-k="${k}" aria-label="Nghe">${icon('audio-lines', { size: 18 })}</button>
+              <button type="button" class="btn btn-icon speak-btn" data-t="${t.id}" data-k="${k}" aria-label="Nghe">${icon('audio-lines', { size: 18 })}</button>
               <div><div class="hanzi zh">${esc(p.zh)}</div><div class="pinyin">${esc(p.pinyin)}</div><div class="muted">${esc(p.vi)}</div></div>
               <a class="dl-link" href="#dialogues?id=${p.from}">Xem hội thoại ${icon('arrow-right', { size: 14 })}</a>
             </div>`).join('')}</div>
@@ -150,7 +150,7 @@ export async function render(root, ctx) {
             ${view.vi ? `<div class="vi">${esc(l.vi)}</div>` : ''}
           </div>
         </div>
-        <button type="button" class="btn-icon speak-btn" data-play="${i}" aria-label="Nghe câu này">${icon('audio-lines', { size: 18 })}</button>
+        <button type="button" class="btn btn-icon speak-btn" data-play="${i}" aria-label="Nghe câu này">${icon('audio-lines', { size: 18 })}</button>
       </div>`;
     }).join('');
     const drawChat = () => {

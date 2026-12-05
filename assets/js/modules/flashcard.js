@@ -88,7 +88,7 @@ export async function render(root, ctx) {
         <div class="pinyin" style="font-size:20px">${esc(it.pinyin)}</div>
         <div style="font-weight:700">${esc(it.meaning_vi)}</div>
         <div class="hint">Hán Việt: ${esc(it.han_viet)} · Bài ${it.lessons.join(', ')}</div>
-        ${it.example ? `<div class="hint" style="margin-top:6px"><span class="hanzi">${esc(it.example.zh)}</span><br>${esc(it.example.vi)}</div>` : ''}`;
+        ${it.example ? `<div class="fc-ex"><span class="hanzi">${esc(it.example.zh)}</span><br>${esc(it.example.vi)}</div>` : ''}`;
     }
 
     function show() {

@@ -7,7 +7,9 @@ import { runPractice } from '../core/practice.js';
 import { $, segButtons, onSeg, shuffle, sample } from '../core/util.js';
 
 // Âm tiết minh hoạ (dạng viết pinyin, khoá trong audio-syllables của gói âm thanh)
-const INI_EX = { b: 'ba', p: 'pa', m: 'ma', f: 'fa', d: 'da', t: 'ta', n: 'na', l: 'la', g: 'ge', k: 'ke', h: 'he', j: 'ji', q: 'qi', x: 'xi', zh: 'zhi', ch: 'chi', sh: 'shi', r: 'ri', z: 'zi', c: 'ci', s: 'si' };
+// Cách đọc chuẩn khi dạy thanh mẫu (呼读音): b p m f + o (bo, po, mo, fo - nghe gần "bua"),
+// d t n l / g k h + e (de, te... - nghe gần "tưa"), j q x + i, zh ch sh r / z c s + -i.
+const INI_EX = { b: 'bo', p: 'po', m: 'mo', f: 'fo', d: 'de', t: 'te', n: 'ne', l: 'le', g: 'ge', k: 'ke', h: 'he', j: 'ji', q: 'qi', x: 'xi', zh: 'zhi', ch: 'chi', sh: 'shi', r: 'ri', z: 'zi', c: 'ci', s: 'si' };
 const FIN_EX = { a: 'a', o: 'o', e: 'e', i: 'yi', u: 'wu', 'ü': 'yu', '-i[ɿ]': 'zi', '-i[ʅ]': 'zhi', er: 'er', ai: 'ai', ei: 'ei', ao: 'ao', ou: 'ou', ia: 'ya', ie: 'ye', iao: 'yao', 'iou(iu)': 'you', ua: 'wa', uo: 'wo', uai: 'wai', 'uei(ui)': 'wei', 'üe': 'yue',
   an: 'an', en: 'en', ang: 'ang', eng: 'deng', ong: 'dong', ian: 'yan', in: 'yin', iang: 'yang', ing: 'ying', iong: 'yong', uan: 'wan', 'uen(un)': 'wen', uang: 'wang', ueng: 'weng', 'üan': 'yuan', 'ün': 'yun' };
 const MARK = { a: 'āáǎà', e: 'ēéěè', i: 'īíǐì', o: 'ōóǒò', u: 'ūúǔù', v: 'ǖǘǚǜ' };
@@ -49,7 +51,7 @@ export async function render(root, ctx) {
     if (tab === 'initials') {
       const groups = {};
       for (const i of pron.initials) (groups[i.group] ??= []).push(i.symbol);
-      body.innerHTML = `<p class="muted" style="margin:0 0 14px">21 thanh mẫu (phụ âm đầu). Bấm để nghe âm tiết minh hoạ (thanh 1).</p>
+      body.innerHTML = `<p class="muted" style="margin:0 0 14px">21 thanh mẫu (phụ âm đầu). Khi đọc riêng, mỗi thanh mẫu được ghép với một vận mẫu theo cách dạy chuẩn: b p m f đọc kèm <b>o</b> (bō pō mō fō, nghe gần như "bua"), d t n l và g k h đọc kèm <b>e</b> (dē tē…, nghe gần như "tưa"), j q x đọc kèm <b>i</b>, zh ch sh r và z c s đọc kèm <b>-i</b>. Bấm để nghe.</p>
         <div style="display:grid;gap:16px">${Object.entries(groups).map(([g, list]) => `<div class="card"><b>Âm ${esc(g)}</b>
           <div class="py-table" style="margin-top:10px">${list.map(s => sylBtn(s, INI_EX[s], s === 'r' ? 4 : 1, mark(INI_EX[s], s === 'r' ? 4 : 1))).join('')}</div></div>`).join('')}</div>`;
     } else if (tab === 'finals') {

@@ -748,3 +748,25 @@ select.input { width: 100%; padding-right: 34px; text-overflow: clip; }
 .talk-line .pinyin { font-size: 14px; }
 .talk-line .muted { font-size: 13.5px; }
 @media (max-width: 760px) { .talk-card { grid-template-columns: 1fr; } }
+
+/* Nút icon luôn căn giữa (kể cả khi không có lớp .btn) */
+.btn-icon { display: inline-grid; place-items: center; cursor: pointer; flex: none; line-height: 0; }
+.btn-icon .ico { top: 0; }
+.dl-line .speak-btn { align-self: center; margin-top: 0; }
+
+/* Flashcard: hai mặt xếp chồng trong cùng một ô lưới nên thẻ tự cao theo nội dung, không tràn ra ngoài */
+.fc-inner { display: grid; min-height: 320px; }
+.fc-face { position: relative; inset: auto; grid-area: 1 / 1; min-height: 320px; padding: 22px 20px; gap: 6px; overflow-wrap: anywhere; }
+.fc-face .pic { width: 64px; height: 64px; margin-bottom: 0; }
+.fc-back .big { font-size: clamp(44px, 10vw, 64px) !important; }
+.fc-face .hint { max-width: 100%; }
+.fc-face .fc-ex { margin-top: 6px; padding: 8px 12px; border-radius: 12px; background: var(--color-bg-warm); font-size: 14px; color: var(--color-text-muted); line-height: 1.5; }
+.fc-face .fc-ex .hanzi { font-size: 18px; color: var(--color-text); letter-spacing: .04em; }
+
+/* Luyện viết: điểm số */
+.w-score { display: flex; gap: 16px; justify-content: center; font-weight: 700; color: var(--color-text-muted); }
+.w-score b { color: var(--color-text); font-size: 18px; }
+#w-result .feedback { text-align: left; }
+
+.speak-btn.btn-icon { justify-content: center; }
+@media (max-width: 480px) { .rate-row .btn { font-size: 14px; padding: 8px 6px; min-height: 56px; } .rate-row .btn small { font-size: 11px; } }
