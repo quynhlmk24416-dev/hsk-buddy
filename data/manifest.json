@@ -7,8 +7,8 @@
     "tts_url": "https://github.com/k2-fsa/sherpa-onnx",
     "fallback": "browser-tts"
   },
-  "data_version": "1.3.0-draft",
-  "updated_at": "2026-12-05T17:00:00+07:00",
+  "data_version": "1.3.1-draft",
+  "updated_at": "2026-12-06T22:30:00+07:00",
   "note": "Tăng data_version mỗi khi cập nhật file JSON để website nhận ra có dữ liệu mới.",
   "levels": [
     {
